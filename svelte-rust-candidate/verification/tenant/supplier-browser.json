@@ -1,0 +1,81 @@
+{
+  "layouts": [
+    {
+      "width": 1440,
+      "percent": 100,
+      "regionWidth": 1228.8125,
+      "documentWidth": 1440,
+      "viewport": 1440,
+      "font": "16px",
+      "overflows": [],
+      "shortestControl": 44
+    },
+    {
+      "width": 390,
+      "percent": 100,
+      "regionWidth": 358,
+      "documentWidth": 390,
+      "viewport": 390,
+      "font": "16px",
+      "overflows": [],
+      "shortestControl": 44
+    },
+    {
+      "width": 320,
+      "percent": 100,
+      "regionWidth": 288,
+      "documentWidth": 320,
+      "viewport": 320,
+      "font": "16px",
+      "overflows": [],
+      "shortestControl": 44
+    },
+    {
+      "width": 320,
+      "percent": 200,
+      "regionWidth": 256,
+      "documentWidth": 320,
+      "viewport": 320,
+      "font": "32px",
+      "overflows": [],
+      "shortestControl": 85.375
+    }
+  ],
+  "audits": [
+    {
+      "width": 1440,
+      "percent": 100,
+      "violations": [],
+      "passes": 15
+    },
+    {
+      "width": 390,
+      "percent": 100,
+      "violations": [],
+      "passes": 15
+    },
+    {
+      "width": 320,
+      "percent": 100,
+      "violations": [],
+      "passes": 15
+    },
+    {
+      "width": 320,
+      "percent": 200,
+      "violations": [],
+      "passes": 15
+    }
+  ],
+  "routes": [
+    "/os/wirausaha-os",
+    "/os/wirausaha-os?view=b",
+    "/os/wirausaha-os/catalog",
+    "/os/wirausaha-os/contact"
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "156.0.8078.79",
+  "invalid": 422,
+  "created": 200
+}

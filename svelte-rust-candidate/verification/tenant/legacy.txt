@@ -1,0 +1,11 @@
+$ node tests/legacy-sources.mjs ../scratch/sources
+(node:65437) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS personal-brand-os 12 tables 20 rows, preserved 4 extra tables, legacy ID fields for review 0 remapped occurrences 0
+PASS riset-kit 11 tables 12 rows, preserved 8 extra tables, legacy ID fields for review 9 remapped occurrences 9
+PASS wirausaha-os 15 tables 17 rows, preserved 6 extra tables, legacy ID fields for review 9 remapped occurrences 11
+PASS konsultan-os 11 tables 13 rows, preserved 7 extra tables, legacy ID fields for review 10 remapped occurrences 12
+PASS agency-studio-os 13 tables 16 rows, preserved 3 extra tables, legacy ID fields for review 1 remapped occurrences 1
+PASS kreator-studio-os 19 tables 22 rows, preserved 8 extra tables, legacy ID fields for review 1 remapped occurrences 1
+PASS saas-marketing-os 12 tables 15 rows, preserved 7 extra tables, legacy ID fields for review 1 remapped occurrences 1
+PASS notion-page-clone-os 2 tables 4 rows, preserved 1 extra tables, legacy ID fields for review 0 remapped occurrences 0

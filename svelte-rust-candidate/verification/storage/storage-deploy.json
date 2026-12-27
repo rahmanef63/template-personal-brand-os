@@ -1,0 +1,158 @@
+{
+  "repo": "rahmanef63/templates-portal",
+  "pr": 1,
+  "base": "aa5a91bb711954389acca6a4f4e64fbddc76e9f1",
+  "tree": "669ed4cef44ae09ef489c5ec8226c799a306c092",
+  "head": "e69cb02119803e819290aee97a23e5b0c3326511",
+  "files": [
+    "app/sitemap.ts",
+    "app/t/[slug]/page.tsx",
+    "public/personal-brand-assets.html",
+    "tools/personal-brand-assets/App.svelte",
+    "tools/personal-brand-assets/README.md",
+    "tools/personal-brand-assets/build.mjs",
+    "tools/personal-brand-assets/gallery-presets.json",
+    "tools/personal-brand-assets/main.js",
+    "tools/personal-brand-assets/map.js",
+    "tools/personal-brand-assets/style.css"
+  ],
+  "merge": "537854ef87bf64cf2a9c4a4b0f80a83fa3826318",
+  "main": "537854ef87bf64cf2a9c4a4b0f80a83fa3826318",
+  "merged": true,
+  "status": [
+    [
+      "Vercel",
+      "success"
+    ]
+  ],
+  "preview": {
+    "id": "dpl_E9ufujPgQBc1zUzJGk495tzbTKJb",
+    "name": "free-template",
+    "state": "READY",
+    "project": "prj_t9rtggsGnCC5vct2ZPQRdWzP0AkJ",
+    "sha": "e69cb02119803e819290aee97a23e5b0c3326511",
+    "ref": "feat/personal-brand-assets-669ed4c",
+    "url": "free-template-hwx2edutr-rahmanef63s-projects.vercel.app",
+    "alias": [
+      "free-template-git-feat-personal-bra-722704-rahmanef63s-projects.vercel.app"
+    ],
+    "target": null,
+    "created": 1798293468281,
+    "start": 1798293469521,
+    "ready": 1798293508460
+  },
+  "previewResponse": {
+    "url": "https://free-template-hwx2edutr-rahmanef63s-projects.vercel.app/personal-brand-assets.html",
+    "sourceLength": 108354,
+    "responseLength": 108354,
+    "match": true,
+    "sameBody": true
+  },
+  "prod": {
+    "id": "dpl_2PeLRuHaGyoRM1kxGR5k9eyj2U8x",
+    "name": "free-template",
+    "state": "READY",
+    "project": "prj_t9rtggsGnCC5vct2ZPQRdWzP0AkJ",
+    "sha": "537854ef87bf64cf2a9c4a4b0f80a83fa3826318",
+    "ref": "main",
+    "url": "free-template-83o1bg3do-rahmanef63s-projects.vercel.app",
+    "alias": [
+      "free-template.rahmanef.com",
+      "free-template-kappa.vercel.app",
+      "free-template-rahmanef63s-projects.vercel.app",
+      "free-template-git-main-rahmanef63s-projects.vercel.app"
+    ],
+    "target": "production",
+    "created": 1798293579796,
+    "start": 1798293580796,
+    "ready": 1798293617645
+  },
+  "framework": "Next.js",
+  "before": {
+    "url": "https://free-template-kappa.vercel.app/t/personal-brand-os",
+    "status": 200,
+    "length": 36342,
+    "bodyDetected": true,
+    "tool": false,
+    "linked": false,
+    "CSP": false,
+    "title": "Personal Brand OS — Free Templates"
+  },
+  "published": [
+    {
+      "url": "https://free-template-kappa.vercel.app/personal-brand-assets.html",
+      "status": 200,
+      "length": 108354,
+      "bodyDetected": true,
+      "tool": true,
+      "linked": false,
+      "CSP": true,
+      "title": "Pindahkan aset lama · Personal Brand OS"
+    },
+    {
+      "url": "https://free-template-kappa.vercel.app/t/personal-brand-os",
+      "status": 200,
+      "length": 37746,
+      "bodyDetected": true,
+      "tool": false,
+      "linked": true,
+      "CSP": false,
+      "title": "Personal Brand OS — Free Templates"
+    },
+    {
+      "url": "https://free-template-kappa.vercel.app/sitemap.xml",
+      "status": 200,
+      "length": 753,
+      "bodyDetected": false,
+      "tool": false,
+      "linked": true,
+      "CSP": false
+    },
+    {
+      "url": "https://free-template-kappa.vercel.app/",
+      "status": 200,
+      "length": 69194,
+      "bodyDetected": true,
+      "tool": false,
+      "linked": false,
+      "CSP": false,
+      "title": "Free Templates"
+    }
+  ],
+  "productionResponse": {
+    "url": "https://free-template-kappa.vercel.app/personal-brand-assets.html",
+    "sourceLength": 108354,
+    "responseLength": 108354,
+    "match": true,
+    "sameBody": true
+  },
+  "custom": [
+    {
+      "url": "https://free-template.rahmanef.com/personal-brand-assets.html",
+      "status": 522,
+      "length": 7294,
+      "bodyDetected": false,
+      "tool": false,
+      "linked": false,
+      "CSP": false,
+      "title": "rahmanef.com | 522: Connection timed out"
+    },
+    {
+      "url": "https://free-template.rahmanef.com/t/personal-brand-os",
+      "status": 522,
+      "length": 7295,
+      "bodyDetected": false,
+      "tool": false,
+      "linked": false,
+      "CSP": false,
+      "title": "rahmanef.com | 522: Connection timed out"
+    }
+  ],
+  "domain": {
+    "misconfigured": true,
+    "verified": true
+  },
+  "runtimeErrorsLast10m": 0,
+  "drains": 0,
+  "checked": "2026-12-26 14:03:03 UTC"
+}

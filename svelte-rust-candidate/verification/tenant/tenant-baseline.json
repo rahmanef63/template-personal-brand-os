@@ -1,0 +1,89 @@
+{
+  "name": "baseline",
+  "profiles": [
+    {
+      "slug": "personal-brand-os",
+      "marked": false,
+      "foreignCheck": 200,
+      "foreignImport": 200,
+      "unchanged": false,
+      "sha": "05587a034c5b23f43cd6408cd40da06dd4d27be24522abf658e28b9449dad093",
+      "tables": 16
+    },
+    {
+      "slug": "riset-kit",
+      "marked": false,
+      "foreignCheck": 200,
+      "foreignImport": 200,
+      "unchanged": false,
+      "sha": "4f18964ae5081e95e26fd89882fa52a67f134713697ce3a6bc4da7b752f08e07",
+      "tables": 19
+    },
+    {
+      "slug": "wirausaha-os",
+      "marked": false,
+      "foreignCheck": 200,
+      "foreignImport": 200,
+      "unchanged": false,
+      "sha": "c874a739d155bfa52e7c52cfa02a8f31110d9da0e39550409607ff25de599c1d",
+      "tables": 21
+    },
+    {
+      "slug": "konsultan-os",
+      "marked": false,
+      "foreignCheck": 200,
+      "foreignImport": 200,
+      "unchanged": false,
+      "sha": "833c13be26b4bf0290b172ef0dc72845a9cc5a8178e2ea410190e9357e459053",
+      "tables": 18
+    },
+    {
+      "slug": "agency-studio-os",
+      "marked": false,
+      "foreignCheck": 200,
+      "foreignImport": 200,
+      "unchanged": false,
+      "sha": "c0c7583894f649f857ebf7fe30f73241f3a9f2c7e2a296acf5018c233d358bb4",
+      "tables": 16
+    },
+    {
+      "slug": "kreator-studio-os",
+      "marked": false,
+      "foreignCheck": 200,
+      "foreignImport": 200,
+      "unchanged": false,
+      "sha": "7f645d6e24e28476e6936dfcbae36888d447b27c0fb5e9e744b69ad72fa01a67",
+      "tables": 27
+    },
+    {
+      "slug": "saas-marketing-os",
+      "marked": false,
+      "foreignCheck": 200,
+      "foreignImport": 200,
+      "unchanged": false,
+      "sha": "cff1b97a5ab35be5bcbdaa67aa6615f1ce89538af625fbbc9864ad2763ce913d",
+      "tables": 19
+    },
+    {
+      "slug": "notion-page-clone-os",
+      "marked": false,
+      "foreignCheck": 200,
+      "foreignImport": 200,
+      "unchanged": false,
+      "sha": "02dd06957f7281112de38a980eef5d755a7ffe06c8064c80b75e413f293f4287",
+      "tables": 3
+    }
+  ],
+  "shots": [
+    {
+      "file": "baseline-personal-brand-os.jpg",
+      "sha": "f3ff11a5ac10250c2082fba2a05c27d04121349762795fb184d0be6a6633fa9e"
+    },
+    {
+      "file": "baseline-agency-studio-os.jpg",
+      "sha": "eaa7f7fc580ce60337b512e84ba81d8c681dc8f84eca2f52120b6d4826f9254a"
+    }
+  ],
+  "errors": [],
+  "external": []
+}

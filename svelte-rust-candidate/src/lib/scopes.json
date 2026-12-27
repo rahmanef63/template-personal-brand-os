@@ -1,0 +1,205 @@
+{
+  "personal-brand-os": {
+    "repo": "template-personal-brand-os",
+    "commit": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+    "tables": [
+      "posts",
+      "portfolio",
+      "services",
+      "resources",
+      "leads",
+      "comments",
+      "subscribers",
+      "chatSessions",
+      "chatMessages",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncovered": [
+      "pbOrders",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ]
+  },
+  "riset-kit": {
+    "repo": "template-riset-kit",
+    "commit": "28df5e436823b8a1920fb46f4331b281b2e154b2",
+    "tables": [
+      "risetDocuments",
+      "risetNotes",
+      "risetCitations",
+      "risetLitReviews",
+      "risetAiSessions",
+      "risetProjects",
+      "risetDatasets",
+      "risetCollaborators",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncovered": [
+      "risetPublications",
+      "risetInsights",
+      "risetReadingList",
+      "subscribers",
+      "risetAboutPrinciples",
+      "risetAboutTimeline",
+      "comment_threads",
+      "notion_docs"
+    ]
+  },
+  "wirausaha-os": {
+    "repo": "template-wirausaha-os",
+    "commit": "0d923daabf0bcdee3e22cf3048bcc2a03f7e6f1e",
+    "tables": [
+      "wirausahaBusinesses",
+      "wirausahaProducts",
+      "wirausahaOrders",
+      "wirausahaCustomers",
+      "wirausahaFinance",
+      "wirausahaStaff",
+      "wirausahaCatalog",
+      "wirausahaStores",
+      "wirausahaJournal",
+      "wirausahaReviews",
+      "wirausahaPromotions",
+      "wirausahaSuppliers",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncovered": [
+      "subscribers",
+      "wirausahaLeads",
+      "comment_threads",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ]
+  },
+  "konsultan-os": {
+    "repo": "template-konsultan-os",
+    "commit": "fb4fbbadbc700e8cf1256e37319dc81cb3d751fc",
+    "tables": [
+      "konsultanClients",
+      "konsultanProposals",
+      "konsultanContracts",
+      "konsultanProjects",
+      "konsultanInvoices",
+      "konsultanDocuments",
+      "konsultanCalendarEvents",
+      "konsultanKbArticles",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncovered": [
+      "konsultanServices",
+      "konsultanTeam",
+      "konsultanFaqs",
+      "subscribers",
+      "konsultanContactSubmissions",
+      "comment_threads",
+      "notion_docs"
+    ]
+  },
+  "agency-studio-os": {
+    "repo": "template-agency-studio-os",
+    "commit": "6c55123f8bb4cf4f17f8a8c902d8f56221fa1966",
+    "tables": [
+      "agencyProjects",
+      "agencyClients",
+      "agencyServices",
+      "agencyLeads",
+      "agencyArticles",
+      "agencyTeam",
+      "agencyComments",
+      "agencySubscribers",
+      "agencyNewsletters",
+      "agencyAiConfig",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncovered": [
+      "agencyProcessSteps",
+      "comment_threads",
+      "notion_docs"
+    ]
+  },
+  "kreator-studio-os": {
+    "repo": "template-kreator-studio-os",
+    "commit": "3c314e62a5883ef8c17fea033cf2e30b2b487223",
+    "tables": [
+      "kreatorContents",
+      "kreatorVoices",
+      "kreatorScripts",
+      "kreatorCarousels",
+      "kreatorAssets",
+      "kreatorNewsletters",
+      "kreatorPerformance",
+      "kreatorComments",
+      "kreatorPackages",
+      "kreatorShowcase",
+      "kreatorJournal",
+      "kreatorTestimonials",
+      "kreatorFeaturedClients",
+      "kreatorMonetizationSources",
+      "kreatorMonetizationMonths",
+      "kreatorPayouts",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncovered": [
+      "kreatorOrders",
+      "kreatorPrinciples",
+      "kreatorTimeline",
+      "subscribers",
+      "comment_threads",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ]
+  },
+  "saas-marketing-os": {
+    "repo": "template-saas-marketing-os",
+    "commit": "1406f247cb1ea865cfbdbc11fa31fa93a22c1a20",
+    "tables": [
+      "saasPricing",
+      "saasFeatures",
+      "saasPosts",
+      "saasChangelog",
+      "saasCustomers",
+      "saasSubscriptions",
+      "saasLeads",
+      "saasIntegrations",
+      "saasAnalytics",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncovered": [
+      "saasFeatureMatrix",
+      "saasUseCases",
+      "saasPricingMatrix",
+      "saasPricingFaq",
+      "subscribers",
+      "comment_threads",
+      "notion_docs"
+    ]
+  },
+  "notion-page-clone-os": {
+    "repo": "template-notion-page-clone-os",
+    "commit": "30dcf8eac2731aa91d2d0a5b5c919e5b7f374d1d",
+    "tables": [
+      "siteSettings",
+      "notion_docs"
+    ],
+    "uncovered": [
+      "comment_threads"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "personal-brand-svelte-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.5.0",
+  "scripts": {
+    "build": "vite build",
+    "preview:local": "node scripts/local.mjs",
+    "test:browser": "node tests/flow.mjs",
+    "test:contracts": "bun test tests/contracts.test.js tests/gallery-art.test.js tests/storage-map.test.js",
+    "test:api": "cargo test --manifest-path backend/Cargo.toml --locked -j1",
+    "build:all": "cargo build --manifest-path backend/Cargo.toml --locked -j2 && bun run build:assets && bun run build",
+    "test:fleet": "node tests/fleet.mjs",
+    "test:all": "bun run test:api && bun run test:contracts && bun run build:all && bun run test:browser && bun run test:fleet && bun run test:variants && bun run test:discussion && bun run test:media && bun run test:layers && bun run test:storage && bun run test:tenant && bun run test:extensions",
+    "test:layers": "node tests/layers.mjs",
+    "test:layers-source": "node tests/layers-source.mjs",
+    "test:media": "node tests/media.mjs",
+    "test:variants": "node tests/qa-business.mjs && node tests/studios-browser.mjs && node tests/research-browser.mjs",
+    "test:legacy": "node tests/legacy-sources.mjs",
+    "test:discussion": "node tests/agency-discussion.mjs",
+    "build:assets": "bun tools/personal-brand-assets/build.mjs static",
+    "test:storage-source": "node tests/storage-source.mjs",
+    "test:storage": "node tests/storage.mjs",
+    "test:tenant": "node tests/tenant.mjs",
+    "test:extensions": "node tests/notion-view.mjs && node tests/recovery-ui.mjs && node tests/riset-import.mjs && node tests/wirausaha-supplier.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "6.0.7",
+    "@sveltejs/kit": "3.5.3",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "svelte": "5.61.1",
+    "vite": "8.4.4",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1"
+  }
+}

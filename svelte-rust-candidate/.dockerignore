@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+node_modules
+.svelte-kit
+.vite
+build
+backend/target
+evidence
+verification
+*.patch
+*.log

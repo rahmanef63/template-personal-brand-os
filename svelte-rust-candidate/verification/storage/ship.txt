@@ -1,0 +1,10 @@
+$ node tests/storage.mjs
+fixture caeb3aae268ed8dda6597e8dae4dd7a616871092ad7fcee212ca2f627d66eb98
+PASS Alat luring menolak hash sumber yang salah, lalu menghasilkan lima WebP untuk 16 referensi.
+preview {"assets":5,"counts":{"chatMessages":1,"chatSessions":1,"comments":1,"landingSections":1,"leads":1,"pages":2,"portfolio":3,"posts":4,"resources":2,"services":3,"siteSettings":1,"subscribers":1},"images":5,"legacy":true,"manual":["pbOrders","notion_docs","paymentOrders","paymentWebhookEvents"],"manualImages":1,"mapped":16,"ok":true,"records":21,"revision":1,"storageFormat":"pb-assets-1","tables":12,"templateId":"perso
+PASS Pemetaan manual dan daftar yang disediakan menghasilkan WebP yang sama tanpa permintaan jaringan.
+PASS Penolakan peran, template, versi, tenant, ID, alias, berkas dan konfirmasi tetap atomik.
+PASS Hanya 16 bidang gambar berubah. Empat tabel tambahan, video, satu gambar eksternal dan lapisan privat tetap terlindungi.
+PASS Dua proses terpisah menolak sesi, paket, v2 dan URL lintas tenant, termasuk setelah pemulihan byte yang sama.
+PASS Arsip v2, lima WebP dan delapan tangkapan layar identik di proses baru. Kedua rollback mengembalikan byte semula.
+PASS 47 HTTP 38 layouts 13 axe

@@ -1,0 +1,13 @@
+node_modules/
+.svelte-kit/
+.vite/
+build/
+backend/target/
+evidence/
+.env*
+*.log
+*.tmp
+.DS_Store
+
+!.env.example
+!deploy/templates/*/.env.example

@@ -1,0 +1,42 @@
+$ bun test tests/contracts.test.js tests/gallery-art.test.js
+bun test v1.5.0 (9749a871a)
+
+tests/contracts.test.js:
+(pass) personal-brand-os / scope only, never grants cutover [0.49ms]
+(pass) personal-brand-os / rejects seven foreign scopes, bad versions and missing tables [0.31ms]
+(pass) riset-kit / scope only, never grants cutover [0.06ms]
+(pass) riset-kit / rejects seven foreign scopes, bad versions and missing tables [0.06ms]
+(pass) wirausaha-os / scope only, never grants cutover [0.33ms]
+(pass) wirausaha-os / rejects seven foreign scopes, bad versions and missing tables [0.75ms]
+(pass) konsultan-os / scope only, never grants cutover [0.04ms]
+(pass) konsultan-os / rejects seven foreign scopes, bad versions and missing tables [0.09ms]
+(pass) agency-studio-os / scope only, never grants cutover [0.01ms]
+(pass) agency-studio-os / rejects seven foreign scopes, bad versions and missing tables [0.06ms]
+(pass) kreator-studio-os / scope only, never grants cutover [0.30ms]
+(pass) kreator-studio-os / rejects seven foreign scopes, bad versions and missing tables [0.09ms]
+(pass) saas-marketing-os / scope only, never grants cutover [0.04ms]
+(pass) saas-marketing-os / rejects seven foreign scopes, bad versions and missing tables [0.09ms]
+(pass) notion-page-clone-os / scope only, never grants cutover
+(pass) notion-page-clone-os / rejects seven foreign scopes, bad versions and missing tables [0.05ms]
+(pass) Personal Brand fixture and scope match [0.13ms]
+(pass) No fabricated data on empty, failed or custom portal reads [0.33ms]
+(pass) Keep baseline slug order, demo + repo links, offer all eight local pilots and roll back without reseeding [0.78ms]
+(pass) Covers are image paths on this host [0.70ms]
+(pass) Personal Brand v1 synthetic reverse mapping preserves both references and every row [1.35ms]
+(pass) Reverse-mapping simulation reports orphans before loss [0.54ms]
+(pass) Brand Kit permits sparse legacy strings, rejects wrong socials, keys and colors [0.47ms]
+(pass) Local update review never treats a mixed version, prerelease or deploy hook as an upgrade [0.32ms]
+(pass) Offline v1 reconciliation repairs a known child only once and leaves the source untouched [1.07ms]
+(pass) An incomplete, ambiguous or cross-table receipt cannot authorize ID replacement [15.58ms]
+(pass) An unresolved alias or ID in a free text field needs manual inspection [0.31ms]
+
+tests/gallery-art.test.js:
+(pass) offline gallery art > keeps source order and assigns a distinct asset and localized label to each preset [0.36ms]
+(pass) offline gallery art > draws each asset without external subresources [0.88ms]
+(pass) offline gallery art > uses the source colors and renders the diagonal in user units [0.38ms]
+(pass) offline gallery art > passes managed media paths and fails closed for unknown values [0.15ms]
+
+ 31 pass
+ 0 fail
+ 486 expect() calls
+Ran 31 tests across 2 files. [45.00ms]

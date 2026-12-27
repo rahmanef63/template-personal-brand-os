@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "personal-brand-os",
+    "title": "Personal Brand OS",
+    "vertical": "Personal brand / portfolio",
+    "blurb": "Personal brand & portfolio — blog, case-study portfolio, services with DOKU checkout, and gated resources.",
+    "demo": "https://personal-brand-os-ten.vercel.app",
+    "repo": "https://github.com/rahmanef63/template-personal-brand-os",
+    "thumb": "/thumbs/personal-brand-os.webp",
+    "features": [
+      "Blog + posts",
+      "Portfolio case-study",
+      "Services + pricing",
+      "DOKU guest checkout",
+      "Gated resources",
+      "Testimonials",
+      "FAQ",
+      "Contact form"
+    ]
+  },
+  {
+    "slug": "agency-studio-os",
+    "title": "Agency Studio OS",
+    "vertical": "Creative agency studio",
+    "blurb": "Creative agency studio — portfolio case-studies, services, team, and a writing journal with AI chat.",
+    "demo": "https://agency-studio-os.vercel.app",
+    "repo": "https://github.com/rahmanef63/template-agency-studio-os",
+    "thumb": "/thumbs/agency-studio-os.webp",
+    "features": [
+      "Portfolio case-study",
+      "Journal / essays",
+      "Services + pricing",
+      "Process timeline",
+      "Team + bios",
+      "AI chat",
+      "Article comments",
+      "Contact form"
+    ]
+  },
+  {
+    "slug": "konsultan-os",
+    "title": "Konsultan OS",
+    "vertical": "Consultant / advisory",
+    "blurb": "Consultant / advisory — case studies, services, team expertise, insights, and AI chat intake.",
+    "demo": "https://konsultan-os.vercel.app",
+    "repo": "https://github.com/rahmanef63/template-konsultan-os",
+    "thumb": "/thumbs/konsultan-os.webp",
+    "features": [
+      "Case studies",
+      "Services + pricing",
+      "Team + expertise",
+      "Insights / articles",
+      "FAQ",
+      "AI chat intake",
+      "Comments",
+      "Contact form"
+    ]
+  },
+  {
+    "slug": "kreator-studio-os",
+    "title": "Kreator Studio OS",
+    "vertical": "Content creator studio",
+    "blurb": "Content creator studio — posts, showcase gallery, pricing with DOKU checkout, testimonials, and a journal.",
+    "demo": "https://kreator-studio-os.vercel.app",
+    "repo": "https://github.com/rahmanef63/template-kreator-studio-os",
+    "thumb": "/thumbs/kreator-studio-os.webp",
+    "features": [
+      "Posts + newsletter",
+      "Showcase gallery",
+      "Pricing + DOKU checkout",
+      "Testimonials",
+      "Journal / essays",
+      "AI chat",
+      "Comments",
+      "About page"
+    ]
+  },
+  {
+    "slug": "riset-kit",
+    "title": "Riset Kit",
+    "vertical": "Research / data toolkit",
+    "blurb": "Research workspace — document library, citation manager, publications, reading list, and an AI research reader.",
+    "demo": "https://riset-kit.vercel.app",
+    "repo": "https://github.com/rahmanef63/template-riset-kit",
+    "thumb": "/thumbs/riset-kit.webp",
+    "features": [
+      "Document library",
+      "Citation manager",
+      "Publications",
+      "Reading list",
+      "Insights / methodology",
+      "AI research chat",
+      "Comments",
+      "About page"
+    ]
+  },
+  {
+    "slug": "saas-marketing-os",
+    "title": "SaaS Marketing OS",
+    "vertical": "SaaS marketing site",
+    "blurb": "SaaS marketing site — feature showcase, pricing, changelog, blog, and logo cloud to launch your product.",
+    "demo": "https://saas-marketing-os-omega.vercel.app",
+    "repo": "https://github.com/rahmanef63/template-saas-marketing-os",
+    "thumb": "/thumbs/saas-marketing-os.webp",
+    "features": [
+      "Feature showcase",
+      "Pricing + FAQ",
+      "Changelog / releases",
+      "Blog + posts",
+      "Logo cloud",
+      "AI chat",
+      "Comments",
+      "Contact form"
+    ]
+  },
+  {
+    "slug": "wirausaha-os",
+    "title": "Wirausaha OS",
+    "vertical": "Entrepreneur / e-commerce",
+    "blurb": "Wirausaha / UKM commerce — katalog produk, multi-toko, layanan, dan checkout DOKU dalam satu situs.",
+    "demo": "https://wirausaha-os.vercel.app",
+    "repo": "https://github.com/rahmanef63/template-wirausaha-os",
+    "thumb": "/thumbs/wirausaha-os.webp",
+    "features": [
+      "Katalog + harga",
+      "Toko & outlet",
+      "Layanan & jasa",
+      "Checkout + DOKU",
+      "Fitur unggulan",
+      "Testimoni",
+      "AI chat",
+      "Contact form"
+    ]
+  },
+  {
+    "slug": "convex-starter",
+    "title": "Blank Project",
+    "vertical": "Blank starter",
+    "blurb": "The bare foundation — Next.js 16 + Convex wired end to end: auth, a live dashboard, and auto-deploy on every build. Nothing opinionated. Clone it and build your idea on top.",
+    "demo": "https://template-convex-starter.vercel.app",
+    "repo": "https://github.com/rahmanef63/template-convex-starter",
+    "thumb": "/thumbs/convex-starter.png",
+    "features": [
+      "Convex Cloud wired",
+      "Auth (Password)",
+      "Live dashboard",
+      "Notes CRUD",
+      "Auto-deploy on build",
+      "Set 4 env vars"
+    ]
+  }
+]

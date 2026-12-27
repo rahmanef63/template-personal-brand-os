@@ -1,0 +1,87 @@
+{
+  "captures": [
+    {
+      "key": "home1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/os/personal-brand-os?variant=a",
+      "status": 200,
+      "sha256": "3bc8dcf1734af762ae904091f9d720661540410f1fa864d1cfc0c010e37d335e",
+      "file": "before-home1280.jpg",
+      "images": 0
+    },
+    {
+      "key": "home390",
+      "width": 390,
+      "height": 844,
+      "route": "/os/personal-brand-os?variant=a",
+      "status": 200,
+      "sha256": "f973ec8a5c723243df9b93fdec16c6ff2475d6fdefb693aed369ae3f31251f4a",
+      "file": "before-home390.jpg",
+      "images": 0
+    },
+    {
+      "key": "koleksi1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/koleksi",
+      "status": 200,
+      "sha256": "0b68db05a8e0cb5491ead0413491f77c50c5e1d1433e14b9417fd1fefe248afe",
+      "file": "before-koleksi1280.jpg",
+      "images": 0
+    },
+    {
+      "key": "koleksi390",
+      "width": 390,
+      "height": 844,
+      "route": "/koleksi",
+      "status": 200,
+      "sha256": "6239271a004befbea8890dc680615f5d43d7cfb7c432a5ebd6a8aefe06deba91",
+      "file": "before-koleksi390.jpg",
+      "images": 0
+    },
+    {
+      "key": "about1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/about",
+      "status": 200,
+      "sha256": "b3e804f3f16185202de530eb6837b97990d3dc902bd30a2cad08af9958d12487",
+      "file": "before-about1280.jpg",
+      "images": 0
+    },
+    {
+      "key": "about390",
+      "width": 390,
+      "height": 844,
+      "route": "/about",
+      "status": 200,
+      "sha256": "8f58b4755bc5104dd218fd41269a62bf7f654a92bb253de3b0043d3eff1e30ac",
+      "file": "before-about390.jpg",
+      "images": 0
+    },
+    {
+      "key": "post1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/blog/mulai-dari-percakapan",
+      "status": 200,
+      "sha256": "f15e4a8954a88b9c7cb636a3ac553592dfba90c1935f152edcc3e72e6f2702d1",
+      "file": "before-post1280.jpg",
+      "images": 0
+    },
+    {
+      "key": "post390",
+      "width": 390,
+      "height": 844,
+      "route": "/blog/mulai-dari-percakapan",
+      "status": 200,
+      "sha256": "1f2e1540768c6389ecb62634261313b555a0d1a3714c2e223c1254cd5145c224",
+      "file": "before-post390.jpg",
+      "images": 0
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "snapshotSha256": "caeb3aae268ed8dda6597e8dae4dd7a616871092ad7fcee212ca2f627d66eb98"
+}

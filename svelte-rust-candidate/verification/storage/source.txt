@@ -1,0 +1,4 @@
+$ node tests/storage-source.mjs ../scratch/sources/personal-brand-os
+(node:57596) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS 7 storage behavior checks, 13 source associations, 18 pinned blobs

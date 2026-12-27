@@ -1,0 +1,132 @@
+{
+  "commit": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+  "tree": "270047e800ccc49196ddaab6ee5251f12014bb6d",
+  "blobs": {
+    "components/image-field.tsx": "e5bcb9b00d746ea9c697aac8828f4ac199a15853",
+    "components/image-picker/components/image-picker/UploadTab.tsx": "c4a83bb51f0dab5e9a7833edae538a2982ed9218",
+    "components/image-picker/components/ImageBanner.tsx": "95825e513e61485a558fbe5f4adee4dced47e326",
+    "frontend/slices/_shared/crud/CrudFieldInput.tsx": "729c6d6a48c316ca3a9bdcfdd903d53e44ec1e27",
+    "frontend/slices/_shared/landing/hero-layers-field.tsx": "581c445925dcc027ae96043cd63f5a3007279546",
+    "frontend/slices/admin/posts/PostEditorSidebar.tsx": "851e2998ad60b42e6a6fe1a0cc306bee71d035de",
+    "frontend/slices/admin/portfolio/PortfolioEditor.tsx": "628bc721e7fc14dc9590daa659a3e51b1e665f6a",
+    "frontend/slices/admin/settings/SiteSettingsForm.tsx": "fab3ef1301e383f081ae4cd96c4fc924d3e83393",
+    "frontend/slices/onboarding-wizard/components/step-branding.tsx": "9c468308a8c712d94f04bced2f787cbb6fe3a3a7",
+    "convex/schema.ts": "5858ad94f3a8051545722cae1ce824a33c240308",
+    "frontend/slices/blog/BlogDetail.tsx": "1c22ba5610f22f27ff02e96735ec8832568f1394",
+    "next.config.mjs": "14d93431a03f5b9b33b90f28f9e4b5542e8d5acc",
+    "components/admin/backup-card.tsx": "7d28b4b8b17e7752d343311380a90a9c17564f10",
+    "convex/_shared/auth.ts": "4dde8e639fa64f384f0a57d0681ef7c541c63d5a",
+    "convex/files.ts": "1006476e9c7e20fcebbbffbd3ac904d6d52bde95",
+    "components/image-picker/lib/parseImage.ts": "1535d42335b4266385009c7e567cb3509c5b8fb7",
+    "components/image-picker/lib/imageStyle.ts": "fe68ea4bec47ebae71ae21251c53525bd13c7d6f",
+    "convex/backup.ts": "eb14b195cfccab0dc53e6256cac80a8e2994f1c8"
+  },
+  "checks": [
+    "Both file mutations deny guests before invoking storage; getUrl declares a _storage ID argument",
+    "Signed-in upload returns the upload URL, a second identity can resolve the same storage id, and a missing id returns null",
+    "A persisted served URL parses as a normal link and reaches the CSS URL unchanged without a FileRef",
+    "A raw storage: string remains a link; a typed upload preserves its FileRef and consumes an explicitly resolved URL",
+    "Legacy export and import deny guests before accessing content",
+    "Legacy v1 JSON exports all five verified media-bearing content shapes with exact URL strings, excluding storage metadata, bytes, and auth rows",
+    "Legacy restore re-inserts content media strings unchanged, ignores injected unlisted storage/auth entries, and never accesses the storage API"
+  ],
+  "simulated": [
+    "getAuthUserId",
+    "ConvexError",
+    "query",
+    "mutation",
+    "v.id",
+    "v.any",
+    "ctx.storage",
+    "ctx.db"
+  ],
+  "associations": [
+    {
+      "file": "components/image-field.tsx",
+      "use": "Translates an upload response storage id to a served URL, then passes the picker value string to the editor"
+    },
+    {
+      "file": "components/image-picker/components/image-picker/UploadTab.tsx",
+      "use": "Portable picker receives the host upload return value and emits it as a structured upload with filename metadata"
+    },
+    {
+      "file": "components/image-picker/components/ImageBanner.tsx",
+      "use": "Banner parses the stored value and takes an optional host-provided resolved URL"
+    },
+    {
+      "file": "frontend/slices/_shared/crud/CrudFieldInput.tsx",
+      "use": "CRUD image flow optimizes bytes, resolves the id to the served URL, and stores the plain value"
+    },
+    {
+      "file": "frontend/slices/_shared/landing/hero-layers-field.tsx",
+      "use": "Hero editor resolves its uploaded storage id and stores the picker value in the layer URL field"
+    },
+    {
+      "file": "frontend/slices/admin/posts/PostEditorSidebar.tsx",
+      "use": "Post cover consumes the picker as a string field"
+    },
+    {
+      "file": "frontend/slices/admin/portfolio/PortfolioEditor.tsx",
+      "use": "Portfolio cover consumes the picker as a string field"
+    },
+    {
+      "file": "frontend/slices/admin/settings/SiteSettingsForm.tsx",
+      "use": "Profile, logo, and favicon store the URL passed by ImageField"
+    },
+    {
+      "file": "frontend/slices/onboarding-wizard/components/step-branding.tsx",
+      "use": "Onboarding logo and favicon store the same URL fields"
+    },
+    {
+      "file": "convex/schema.ts",
+      "use": "Cover and branding validators accept strings, with arbitrary page and landing payloads"
+    },
+    {
+      "file": "frontend/slices/blog/BlogDetail.tsx",
+      "use": "Blog detail uses the persisted post cover as its image src"
+    },
+    {
+      "file": "next.config.mjs",
+      "use": "Next remote image configuration accepts HTTPS Convex storage URLs whose paths start with /api/storage/"
+    },
+    {
+      "file": "components/admin/backup-card.tsx",
+      "use": "Admin downloads legacy snapshot as application/json"
+    }
+  ],
+  "evidence": {
+    "snapshotVersion": 1,
+    "snapshotTableCount": 12,
+    "testedMediaTables": [
+      "posts",
+      "portfolio",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "testedExcludedTables": [
+      "_storage",
+      "users",
+      "authAccounts"
+    ],
+    "importedRows": 5,
+    "mediaStorageCalls": [
+      [
+        "generateUploadUrl"
+      ],
+      [
+        "getUrl",
+        "synthetic-storage-id"
+      ],
+      [
+        "getUrl",
+        "synthetic-storage-id"
+      ],
+      [
+        "getUrl",
+        "synthetic-missing-id"
+      ]
+    ],
+    "legacyStorageCalls": 0
+  }
+}

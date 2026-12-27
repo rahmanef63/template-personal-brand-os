@@ -1,0 +1,12 @@
+$ node tests/flow.mjs
+PASS Published SSR routes, metadata, dynamic sitemap, private posts and missing-slug 404s
+PASS Cookie boundary, untrusted origin, media type, bad login and guest denial
+PASS Personal Brand A/B, skip link, responsive public pages, mobile menu Escape/focus, resource inquiry
+PASS Contact and newsletter accepted locally and absent from public data
+PASS Catalog A/B same nine destinations at two widths, keyboard selection, source href, baseline eight
+PASS Editor drafts only, no backup or setup, unpublished 404, session revocation
+PASS Owner setup, lead inbox, publishing, escaped text, CMS-only article appears in sitemap
+PASS Brand Kit round trip, no contact or logo requests, offline version review
+PASS Real download, rejected partial file, confirmed import and byte-identical rollback of all 16 tables
+PASS 320 px small screens; no observed external request, page error or hydration warning
+PASS No axe violations in 7 sampled states; manual checks remain

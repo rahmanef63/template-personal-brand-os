@@ -1,0 +1,72 @@
+{
+  "personal-brand-os": {
+    "repo": "template-personal-brand-os",
+    "commit": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+    "blobs": {
+      "convex/backup.ts": "eb14b195cfccab0dc53e6256cac80a8e2994f1c8",
+      "convex/schema.ts": "5858ad94f3a8051545722cae1ce824a33c240308"
+    }
+  },
+  "riset-kit": {
+    "repo": "template-riset-kit",
+    "commit": "28df5e436823b8a1920fb46f4331b281b2e154b2",
+    "blobs": {
+      "convex/backup.ts": "585a2342cadba76aa852b2fd3d90bc79dde920c0",
+      "convex/schema.ts": "cceeef05df1a2aba3cb3c6f5c1ccd3bb89af90d3",
+      "convex/documents.ts": "b32b4d9861d661832e035f9a88da79408eb301b4",
+      "frontend/slices/admin/documents/DocumentEditorView.tsx": "ecfdc851df5688b684d08054477d9df3a75d2c4c"
+    }
+  },
+  "wirausaha-os": {
+    "repo": "template-wirausaha-os",
+    "commit": "0d923daabf0bcdee3e22cf3048bcc2a03f7e6f1e",
+    "blobs": {
+      "convex/backup.ts": "22c8193941ce83b1f958dab0f7e1e833f5bc6d08",
+      "convex/schema.ts": "39fc426961e04ab609cf36f3264c96cc76af6c5e",
+      "convex/suppliers.ts": "e5be7af87aa2add46198f33387b224aace49c880",
+      "frontend/slices/admin/suppliers/SupplierEditorView.tsx": "c270de094119a3d383c3772e18ea53668981191c"
+    }
+  },
+  "konsultan-os": {
+    "repo": "template-konsultan-os",
+    "commit": "fb4fbbadbc700e8cf1256e37319dc81cb3d751fc",
+    "blobs": {
+      "convex/backup.ts": "82a4d38de688e2b29e2566cc0e43748063511ddf",
+      "convex/schema.ts": "bae8bcb717a4a2c3da49164057b92592b939bc19"
+    }
+  },
+  "agency-studio-os": {
+    "repo": "template-agency-studio-os",
+    "commit": "6c55123f8bb4cf4f17f8a8c902d8f56221fa1966",
+    "blobs": {
+      "convex/backup.ts": "602832b8408dbc587569b3215116b19b0b71d2d4",
+      "convex/schema.ts": "918c868209bb882371a9bb1c1dfa187db9d8e0d7"
+    }
+  },
+  "kreator-studio-os": {
+    "repo": "template-kreator-studio-os",
+    "commit": "3c314e62a5883ef8c17fea033cf2e30b2b487223",
+    "blobs": {
+      "convex/backup.ts": "93f24a2c0ec4e6ec40b3f71462fa13a554fd6659",
+      "convex/schema.ts": "97c6568e70859735b2a87ba87a194ec11e705c81"
+    }
+  },
+  "saas-marketing-os": {
+    "repo": "template-saas-marketing-os",
+    "commit": "1406f247cb1ea865cfbdbc11fa31fa93a22c1a20",
+    "blobs": {
+      "convex/backup.ts": "be3e15124266d18ab6c609cf59156a53d37658b0",
+      "convex/schema.ts": "66bb692424c0ae714267454d55f9fcf4f902b561"
+    }
+  },
+  "notion-page-clone-os": {
+    "repo": "template-notion-page-clone-os",
+    "commit": "30dcf8eac2731aa91d2d0a5b5c919e5b7f374d1d",
+    "blobs": {
+      "convex/backup.ts": "b1ec6cf8cb716a902bd721d313332fd3d56001a7",
+      "convex/schema.ts": "ac61e784960b287809961bb9b768cdf95c3ee702",
+      "components/templates/notion-page-clone/shared/seed.ts": "0e20776fb8bcdcf76382305f688abf7e8cda0747",
+      "components/templates/notion-page-clone/shared/notion-db-reducer.ts": "58cc030ba177eff32b2ae82e093f7ba65889d595"
+    }
+  }
+}

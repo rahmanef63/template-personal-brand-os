@@ -1,0 +1,13 @@
+{
+  "repo": "rahmanef63/template-personal-brand-os",
+  "slug": "personal-brand-os",
+  "foreignSlug": "agency-studio-os",
+  "title": "Personal Brand OS",
+  "baseMainSha": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+  "candidateSourceCommit": "8c2741f",
+  "branch": "staging",
+  "additivePath": "svelte-rust-candidate",
+  "licenseAdded": false,
+  "priorCandidate": "043d80a2360fc769e73992bfffd690813e2882ef",
+  "repositoryId": 1256521855
+}

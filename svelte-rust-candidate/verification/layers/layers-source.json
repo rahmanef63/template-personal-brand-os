@@ -1,0 +1,294 @@
+{
+  "commit": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+  "tree": "270047e800ccc49196ddaab6ee5251f12014bb6d",
+  "blobs": {
+    "frontend/slices/_app/seed.ts": "75e15bc4734ea48da03e3c12a09e5b880621b578",
+    "convex/landing.ts": "fea12b50900261effdabb55b46e363ec538974e9",
+    "convex/_shared/auth.ts": "4dde8e639fa64f384f0a57d0681ef7c541c63d5a",
+    "convex/schema.ts": "5858ad94f3a8051545722cae1ce824a33c240308",
+    "components/image-picker/lib/galleryPresets.ts": "539aa7237a21e4648e738dd227c36416fe0e392d",
+    "components/image-picker/lib/parseImage.ts": "1535d42335b4266385009c7e567cb3509c5b8fb7",
+    "components/image-picker/lib/imageStyle.ts": "fe68ea4bec47ebae71ae21251c53525bd13c7d6f",
+    "components/image-picker/components/image-picker/GalleryTab.tsx": "3b8c2373977cbf6b8586fef6c142b23a1ed8810a",
+    "components/image-picker/components/ImagePickerDialog.tsx": "578cad6de916a3df5bf13036999ebc40b0c67ec8",
+    "components/image-picker/components/ImageBanner.tsx": "95825e513e61485a558fbe5f4adee4dced47e326",
+    "frontend/slices/_shared/landing/hero-layers-field.tsx": "581c445925dcc027ae96043cd63f5a3007279546",
+    "frontend/slices/_shared/landing/landing-fields.ts": "c2bf25e04d1ac5666b09a5f625bcfd07eaae45eb",
+    "frontend/slices/_shared/landing/HeroLayers.tsx": "42c3165a66dc05e47da21df588282be9d1096544",
+    "frontend/slices/home/LandingRenderer.tsx": "72880c9b0793ceafa71aa7f7f8bef6d2fe7d605d",
+    "frontend/slices/home/Hero.tsx": "c190065ecdfb74e7cd84d60477c46e27ce258d6f",
+    "frontend/slices/_shared/ui/hero-block.tsx": "296ec0d88197450de421c623b1375ce039cf7492",
+    "frontend/slices/_app/store.tsx": "26a549ec37fbc0742f0c6f5b89e7e4ad2a16d473",
+    "frontend/slices/_app/store-dispatch.tsx": "372c463720466870399e3ca5fa4e9aedeabe52e1",
+    "frontend/slices/_app/store-dispatch-cases.tsx": "e2d8a1ebf5d24bdc78bc097f333b57fb991ca135",
+    "convex/pages.ts": "a0c5b972411107eff7df14b37e5aa0cdb07f1121",
+    "frontend/slices/_shared/pages/types.ts": "4d0ce03463fcc445e45ac66fb5a322ab2dd9894d",
+    "frontend/slices/_shared/pages/block-forms-rich.tsx": "2c3168875e29d4db4eabac8a810a65a1973774f2",
+    "frontend/slices/_shared/pages/block-renderer.tsx": "a3f8d2d56265e1da1e8c0bec4fd3559891fe3836",
+    "app/(public)/[...slug]/page.tsx": "b14c65630865a777b9610202319a8dec7b181b5f",
+    "app/(public)/[...slug]/catch-all-renderer.tsx": "75156e5d6de78563714ce8c7a696426311f8535f"
+  },
+  "simulated": [
+    "getAuthUserId",
+    "db",
+    "mutation",
+    "query",
+    "v"
+  ],
+  "associations": [
+    {
+      "file": "convex/schema.ts",
+      "use": "Keyed landing row stores section data as an opaque value"
+    },
+    {
+      "file": "frontend/slices/_app/store.tsx",
+      "use": "App store reads the landing list into landingSections"
+    },
+    {
+      "file": "frontend/slices/_app/store-dispatch.tsx",
+      "use": "App dispatch binds landing mutations"
+    },
+    {
+      "file": "frontend/slices/_app/store-dispatch-cases.tsx",
+      "use": "Upsert passes the entire section as data; delete passes the section id"
+    },
+    {
+      "file": "frontend/slices/_shared/landing/landing-fields.ts",
+      "use": "Hero-only landing field mounts the structured layers editor"
+    },
+    {
+      "file": "frontend/slices/_shared/landing/hero-layers-field.tsx",
+      "use": "Layer picker stores the chosen value in url, discarding picker type and position"
+    },
+    {
+      "file": "frontend/slices/home/LandingRenderer.tsx",
+      "use": "Home landing renderer supplies the section layer array to its hero"
+    },
+    {
+      "file": "frontend/slices/home/Hero.tsx",
+      "use": "Hero renders layers in background and foreground bands"
+    },
+    {
+      "file": "frontend/slices/_shared/ui/hero-block.tsx",
+      "use": "Hero renders layers in background and foreground bands"
+    },
+    {
+      "file": "frontend/slices/_shared/landing/HeroLayers.tsx",
+      "use": "Hero renderer filters by enabled/placement, uses an image element for image layers, and supports an image fallback"
+    },
+    {
+      "file": "components/image-picker/components/ImagePickerDialog.tsx",
+      "use": "Picker dialog sends gallery selections through its normal selection callback"
+    },
+    {
+      "file": "components/image-picker/components/image-picker/GalleryTab.tsx",
+      "use": "Gallery renders both groups through imageStyle and passes the whole preset to onSelect"
+    },
+    {
+      "file": "components/image-picker/components/ImageBanner.tsx",
+      "use": "ImageBanner parses stored values, uses imageStyle, and writes clamped focal position"
+    },
+    {
+      "file": "convex/schema.ts",
+      "use": "Page rows use separate indexes for entry id and slug, with opaque page data"
+    },
+    {
+      "file": "frontend/slices/_app/store.tsx",
+      "use": "Public catch-all consumes the pages slice populated by the Convex pages list"
+    },
+    {
+      "file": "frontend/slices/_shared/pages/types.ts",
+      "use": "Image gallery is a page block with optional heading and an ordered array of src/alt objects"
+    },
+    {
+      "file": "frontend/slices/_shared/pages/block-forms-rich.tsx",
+      "use": "Gallery form updates src and alt independently by index, appends, and removes without changing other gallery fields"
+    },
+    {
+      "file": "frontend/slices/_shared/pages/block-renderer.tsx",
+      "use": "Gallery renders images in stored order with exact src and alt in a responsive 4:3 grid"
+    },
+    {
+      "file": "app/(public)/[...slug]/page.tsx",
+      "use": "Server catch-all joins nested slug segments for the page lookup and calls the client renderer"
+    },
+    {
+      "file": "app/(public)/[...slug]/catch-all-renderer.tsx",
+      "use": "Client catch-all renders the ordered blocks of published custom pages and guards missing matches"
+    }
+  ],
+  "checks": [
+    "Guest upsert rejects before touching the database",
+    "Guest remove rejects before touching the database",
+    "Authenticated insert stores the exact hero payload, including nested layer and extra fields",
+    "Guest list exposes stored section data in order and omits database wrapper fields",
+    "Second signed-in identity patches by sectionId, preserving row identity, other section fields and exact layer strings",
+    "Patch and signed-in list preserve the unrelated section exactly",
+    "Authenticated remove deletes only the matching section",
+    "Repeated remove is a no-op and leaves the remaining row available",
+    "Gallery groups 12 colors and 8 gradients together, followed by 8 textures",
+    "All 28 choices store unique source strings and default positionY 50",
+    "All 28 presets survive object parsing unchanged; raw strings and CSS preserve their exact source values",
+    "Legacy parser trims only outer whitespace, recognizes CSS and URL strings, and returns null for blank input",
+    "URL styles preserve 0% and 100% focal positions, default to 50%, and prefer a resolved upload URL; CSS uses background alone",
+    "Page block factory exposes Image gallery with one placeholder src and empty alt",
+    "Page upsert and remove both reject guest mutations before database access",
+    "Page insert and list preserve every gallery src/alt string and array order",
+    "Page bySlug returns a draft to guests at the storage handler and null for an unknown slug",
+    "Page upsert changes status, slug, and gallery order under the same entry id; bySlug follows the new value",
+    "Page update preserves both neighboring blocks supplied by the caller and leaves the other page unchanged",
+    "Page remove uses entry id, is idempotent, and leaves the unrelated page available"
+  ],
+  "groups": [
+    {
+      "label": "Color & Gradient",
+      "count": 20
+    },
+    {
+      "label": "Textures",
+      "count": 8
+    }
+  ],
+  "presets": [
+    {
+      "type": "color",
+      "value": "#1f2937",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#3b82f6",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#14b8a6",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#22c55e",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#eab308",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#f97316",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#ef4444",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#ec4899",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#a855f7",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#0ea5e9",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#111827",
+      "positionY": 50
+    },
+    {
+      "type": "color",
+      "value": "#f3f4f6",
+      "positionY": 50
+    },
+    {
+      "type": "gradient",
+      "value": "linear-gradient(135deg,#667eea 0%,#764ba2 100%)",
+      "positionY": 50
+    },
+    {
+      "type": "gradient",
+      "value": "linear-gradient(135deg,#f093fb 0%,#f5576c 100%)",
+      "positionY": 50
+    },
+    {
+      "type": "gradient",
+      "value": "linear-gradient(135deg,#4facfe 0%,#00f2fe 100%)",
+      "positionY": 50
+    },
+    {
+      "type": "gradient",
+      "value": "linear-gradient(135deg,#43e97b 0%,#38f9d7 100%)",
+      "positionY": 50
+    },
+    {
+      "type": "gradient",
+      "value": "linear-gradient(135deg,#fa709a 0%,#fee140 100%)",
+      "positionY": 50
+    },
+    {
+      "type": "gradient",
+      "value": "linear-gradient(135deg,#30cfd0 0%,#330867 100%)",
+      "positionY": 50
+    },
+    {
+      "type": "gradient",
+      "value": "linear-gradient(135deg,#a8edea 0%,#fed6e3 100%)",
+      "positionY": 50
+    },
+    {
+      "type": "gradient",
+      "value": "linear-gradient(135deg,#ff9a9e 0%,#fecfef 100%)",
+      "positionY": 50
+    },
+    {
+      "type": "texture",
+      "value": "https://www.notion.so/images/page-cover/woodcuts_1.jpg",
+      "positionY": 50
+    },
+    {
+      "type": "texture",
+      "value": "https://www.notion.so/images/page-cover/woodcuts_3.jpg",
+      "positionY": 50
+    },
+    {
+      "type": "texture",
+      "value": "https://www.notion.so/images/page-cover/woodcuts_5.jpg",
+      "positionY": 50
+    },
+    {
+      "type": "texture",
+      "value": "https://www.notion.so/images/page-cover/met_canaletto.jpg",
+      "positionY": 50
+    },
+    {
+      "type": "texture",
+      "value": "https://www.notion.so/images/page-cover/met_william_morris.jpg",
+      "positionY": 50
+    },
+    {
+      "type": "texture",
+      "value": "https://www.notion.so/images/page-cover/gradients_8.png",
+      "positionY": 50
+    },
+    {
+      "type": "texture",
+      "value": "https://www.notion.so/images/page-cover/gradients_10.jpg",
+      "positionY": 50
+    },
+    {
+      "type": "texture",
+      "value": "https://www.notion.so/images/page-cover/solid_beige.png",
+      "positionY": 50
+    }
+  ]
+}

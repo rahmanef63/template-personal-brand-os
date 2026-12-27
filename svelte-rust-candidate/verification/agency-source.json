@@ -1,0 +1,18 @@
+{
+  "repo": "rahmanef63/template-agency-studio-os",
+  "commit": "6c55123f8bb4cf4f17f8a8c902d8f56221fa1966",
+  "tree": "509810ad3b183a0b01a889bc1d65559b3d9c5376",
+  "blobs": {
+    "convex/comments.ts": "d300938a22b8c4ad732768559b15d70f9c4f9391",
+    "convex/features/comments/_schema.ts": "922ea5e0fb23806ec2ab7ed4f7714b998eccd54e",
+    "convex/features/comments/query.ts": "92a0b0679f6622b65ec7b4609dcf83d666fb5895",
+    "convex/features/comments/public.ts": "b61fd18f8db1f95a19d810906d764ccf8b1206e4",
+    "convex/features/comments/mutation.ts": "6213ecadfc29183ded14c16d8494e88ffe2f66dd",
+    "convex/seed.ts": "f0d7972e90bf94deb3370090bec7f887cb42e4d0",
+    "frontend/slices/admin/comments/CommentsView.tsx": "669bc4b535e6acd0c8b5fdd1005422c8ac329b69",
+    "frontend/slices/admin/comments/ReplyDialog.tsx": "c9b04e52cfe73b3f11df7db72278487aa5b00005",
+    "frontend/slices/_app/comments-section.tsx": "efaaa2cc9646900792d68574e1f445c6ddfbdcdf",
+    "frontend/slices/portfolio/PortfolioDetailPage.tsx": "0e9dc62ae1c297f247d9301610839daa566231f7",
+    "frontend/slices/journal/JournalDetailPage.tsx": "949d3ed014063758df484fbacccbf0df52d2164c"
+  }
+}

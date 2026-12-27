@@ -1,0 +1,305 @@
+{
+  "kreatorContents": [
+    {
+      "_id": "agenda-amatan",
+      "title": "Merekam ritme pasar pagi",
+      "channel": "instagram",
+      "status": "published",
+      "hook": "Suara apa yang terdengar lebih dulu ketika pasar baru buka?",
+      "body": "Tiga lapis suara menjadi panduan untuk merekam satu putaran pasar tanpa memotong suasananya.",
+      "scheduledAt": 1714204800000,
+      "views": 1250,
+      "likes": 75
+    },
+    {
+      "_id": "agenda-draf",
+      "title": "KREATOR_RENCANA_PRIVAT",
+      "channel": "youtube",
+      "status": "draft",
+      "hook": "Belum disunting",
+      "body": "KREATOR_NASKAH_PRIVAT",
+      "scheduledAt": 0,
+      "views": 0,
+      "likes": 0
+    }
+  ],
+  "kreatorVoices": [
+    {
+      "name": "Suara studio",
+      "description": "Hangat dan jelas",
+      "doExamples": [
+        "Tunjukkan pengamatan"
+      ],
+      "dontExamples": [
+        "Janji tanpa bukti"
+      ],
+      "tone": "percakapan",
+      "trainedAt": 1714300000000
+    }
+  ],
+  "kreatorScripts": [
+    {
+      "title": "Pasar pagi",
+      "channel": "youtube",
+      "durationSec": 60,
+      "hook": "Suara pasar",
+      "beats": [
+        "Pembuka",
+        "Bunyi sekitar"
+      ],
+      "cta": "Dengarkan",
+      "updatedAt": 1714300000000
+    }
+  ],
+  "kreatorCarousels": [
+    {
+      "title": "Catatan lapangan",
+      "slides": [
+        {
+          "heading": "Dengarkan",
+          "body": "Cari detail kecil."
+        }
+      ],
+      "channel": "instagram",
+      "updatedAt": 1714300000000
+    }
+  ],
+  "kreatorAssets": [
+    {
+      "title": "Rekaman simulasi",
+      "kind": "audio",
+      "url": "/contoh-suara",
+      "fileLabel": "contoh.wav",
+      "uploadedAt": 1714300000000
+    }
+  ],
+  "kreatorNewsletters": [
+    {
+      "subject": "Surat dari pasar pagi",
+      "preview": "Satu pagi, tiga pedagang, dan satu teknik merekam suara lingkungan.",
+      "status": "sent",
+      "scheduledAt": 1714204800000,
+      "recipients": 32,
+      "openRate": 50
+    },
+    {
+      "subject": "BUKAN_SURAT_PUBLIK",
+      "preview": "Jangan tampilkan edisi praterbit.",
+      "status": "scheduled",
+      "scheduledAt": 4102444800000,
+      "recipients": 0,
+      "openRate": 0
+    }
+  ],
+  "kreatorPerformance": [
+    {
+      "channel": "instagram",
+      "period": "2024-04",
+      "views": 1250,
+      "followers": 400,
+      "engagementRate": 6
+    }
+  ],
+  "kreatorComments": [
+    {
+      "channel": "instagram",
+      "postRef": "agenda-amatan",
+      "comment": "Komentar lokal",
+      "reply": "BALASAN_PRIVAT",
+      "status": "draft",
+      "ts": 1714300000000
+    }
+  ],
+  "kreatorPackages": [
+    {
+      "name": "Paket cerita pendek",
+      "tagline": "Video pendek dari pengamatan lapangan sampai potongan akhir.",
+      "price": "Rp2.500.000",
+      "period": "per produksi",
+      "bullets": [
+        "Satu video vertikal",
+        "Satu putaran revisi"
+      ],
+      "turnaroundDays": 7,
+      "featured": true,
+      "slug": "cerita-pendek",
+      "priceNumber": 2500000
+    }
+  ],
+  "kreatorShowcase": [
+    {
+      "title": "Suara Pasar",
+      "kind": "video",
+      "client": "Koperasi Pagi",
+      "blurb": "Potret pasar tradisional melalui rekaman pedagang sebelum kios dibuka.",
+      "metric": "Tiga cerita pedagang",
+      "gradient": "blue",
+      "emoji": "",
+      "publishedAt": 1714204800000
+    }
+  ],
+  "kreatorJournal": [
+    {
+      "slug": "satu-pagi-satu-cerita",
+      "title": "Satu pagi, satu cerita",
+      "excerpt": "Cara menyunting rekaman lapangan ketika semua suara terasa penting.",
+      "body": "Saya menyiapkan daftar pertanyaan, tetapi percakapan terbaik dimulai saat pedagang membuka kios.\n\nDalam suntingan pertama, saya menyimpan tiga lapis suara. Bunyi palang kios menjadi pembuka, langkah pengunjung memberi ritme, dan percakapan singkat menutup cerita.",
+      "category": "behind-the-scenes",
+      "readMinutes": 2,
+      "publishedAt": 1714300000000
+    },
+    {
+      "slug": "catatan-esok",
+      "title": "Catatan esok",
+      "excerpt": "Edisi mendatang.",
+      "body": "JURNAL_MASA_DEPAN",
+      "category": "lesson",
+      "readMinutes": 1,
+      "publishedAt": 4102444800000
+    }
+  ],
+  "kreatorTestimonials": [
+    {
+      "author": "Dian P.",
+      "role": "Editor",
+      "company": "Koperasi Pagi",
+      "quote": "Tim kami bisa mengikuti keputusan produksi dari rekaman pertama sampai tayang.",
+      "rating": 5,
+      "channel": "client",
+      "avatar": "",
+      "gradient": "blue",
+      "featured": true,
+      "receivedAt": 1714300000000
+    }
+  ],
+  "kreatorFeaturedClients": [
+    {
+      "name": "Koperasi Pagi",
+      "initial": "KP",
+      "gradient": "blue"
+    }
+  ],
+  "kreatorMonetizationSources": [
+    {
+      "kind": "product",
+      "label": "Paket cerita pendek",
+      "amountIdr": 2500000,
+      "share": 100,
+      "growth": 0
+    }
+  ],
+  "kreatorMonetizationMonths": [
+    {
+      "period": "2024-04",
+      "amountIdr": 2500000
+    }
+  ],
+  "kreatorPayouts": [
+    {
+      "source": "PAYOUT_PRIVAT",
+      "kind": "product",
+      "amountIdr": 2500000,
+      "status": "scheduled",
+      "dueAt": 1714300000000
+    }
+  ],
+  "pages": [],
+  "landingSections": [],
+  "siteSettings": [
+    {
+      "siteName": "Kreator Studio",
+      "tagline": "Cerita lintas kanal dari meja produksi.",
+      "aboutHeadline": "Praktik bercerita dari Indonesia.",
+      "seoDescription": "Kreator Studio mencatat proses produksi, menerbitkan buletin, dan merancang cerita bersama mitra kreatif."
+    }
+  ],
+  "kreatorOrders": [
+    {
+      "orderId": "fixture-order-ks",
+      "buyer": {
+        "name": "Pembeli simulasi",
+        "email": "buyer@example.invalid"
+      },
+      "items": [
+        {
+          "slug": "cerita-pendek",
+          "name": "Paket cerita pendek",
+          "qty": 1,
+          "price": 2500000,
+          "priceLabel": "Rp2.500.000"
+        }
+      ],
+      "totalLabel": "Rp2.500.000",
+      "status": "pending",
+      "ts": 1714300000000
+    }
+  ],
+  "kreatorPrinciples": [
+    {
+      "text": "Minta izin sebelum merekam.",
+      "order": 1
+    },
+    {
+      "text": "Berikan ruang untuk suara lingkungan.",
+      "order": 2
+    }
+  ],
+  "kreatorTimeline": [
+    {
+      "year": "2024",
+      "milestone": "Mengarsipkan cerita audio dari pasar tradisional."
+    }
+  ],
+  "subscribers": [
+    {
+      "email": "newsletter@example.invalid",
+      "status": "confirmed",
+      "source": "fixture",
+      "ts": 1714300000000
+    }
+  ],
+  "comment_threads": [
+    {
+      "tenantId": null,
+      "actorId": "visitor-fixture",
+      "targetKind": "journal",
+      "targetId": "satu-pagi-satu-cerita",
+      "body": "Tanggapan simulasi",
+      "createdAt": 1714300000000,
+      "updatedAt": 1714300000000
+    }
+  ],
+  "notion_docs": [
+    {
+      "slug": "catatan-kreator",
+      "kind": "page",
+      "data": {
+        "title": "Catatan produksi",
+        "blocks": []
+      },
+      "updatedAt": 1714300000000
+    }
+  ],
+  "paymentOrders": [
+    {
+      "orderId": "fixture-order-ks",
+      "amount": 2500000,
+      "currency": "IDR",
+      "provider": "doku",
+      "status": "pending",
+      "createdAt": 1714300000000
+    }
+  ],
+  "paymentWebhookEvents": [
+    {
+      "provider": "doku",
+      "eventType": "synthetic",
+      "requestId": "fixture-ks-event",
+      "payload": {
+        "synthetic": true
+      },
+      "receivedAt": 1714300000000,
+      "processed": false
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+$ bun test tests/contracts.test.js tests/gallery-art.test.js tests/storage-map.test.js
+bun test v1.5.0 (9749a871a)
+
+tests/contracts.test.js:
+(pass) personal-brand-os / scope only, never grants cutover [0.69ms]
+(pass) personal-brand-os / rejects seven foreign scopes, bad versions and missing tables [0.43ms]
+(pass) riset-kit / scope only, never grants cutover [0.07ms]
+(pass) riset-kit / rejects seven foreign scopes, bad versions and missing tables [0.05ms]
+(pass) wirausaha-os / scope only, never grants cutover [1.62ms]
+(pass) wirausaha-os / rejects seven foreign scopes, bad versions and missing tables [0.39ms]
+(pass) konsultan-os / scope only, never grants cutover [0.04ms]
+(pass) konsultan-os / rejects seven foreign scopes, bad versions and missing tables [0.22ms]
+(pass) agency-studio-os / scope only, never grants cutover [0.01ms]
+(pass) agency-studio-os / rejects seven foreign scopes, bad versions and missing tables [0.06ms]
+(pass) kreator-studio-os / scope only, never grants cutover [0.10ms]
+(pass) kreator-studio-os / rejects seven foreign scopes, bad versions and missing tables [0.09ms]
+(pass) saas-marketing-os / scope only, never grants cutover [0.05ms]
+(pass) saas-marketing-os / rejects seven foreign scopes, bad versions and missing tables [0.82ms]
+(pass) notion-page-clone-os / scope only, never grants cutover [0.06ms]
+(pass) notion-page-clone-os / rejects seven foreign scopes, bad versions and missing tables [0.05ms]
+(pass) Personal Brand fixture and scope match [0.63ms]
+(pass) No fabricated data on empty, failed or custom portal reads [0.37ms]
+(pass) Keep baseline slug order, demo + repo links, offer all eight local pilots and roll back without reseeding [0.47ms]
+(pass) Covers are image paths on this host [0.46ms]
+(pass) Personal Brand v1 synthetic reverse mapping preserves both references and every row [0.64ms]
+(pass) Reverse-mapping simulation reports orphans before loss [0.58ms]
+(pass) Brand Kit permits sparse legacy strings, rejects wrong socials, keys and colors [0.26ms]
+(pass) Local update review never treats a mixed version, prerelease or deploy hook as an upgrade [2.27ms]
+(pass) Offline v1 reconciliation repairs a known child only once and leaves the source untouched [1.45ms]
+(pass) An incomplete, ambiguous or cross-table receipt cannot authorize ID replacement [19.89ms]
+(pass) An unresolved alias or ID in a free text field needs manual inspection [0.39ms]
+
+tests/gallery-art.test.js:
+(pass) offline gallery art > keeps source order and assigns a distinct asset and localized label to each preset [0.41ms]
+(pass) offline gallery art > draws each asset without external subresources [0.62ms]
+(pass) offline gallery art > uses the source colors and renders the diagonal in user units [0.26ms]
+(pass) offline gallery art > passes managed media paths and fails closed for unknown values [0.31ms]
+
+tests/storage-map.test.js:
+(pass) Personal Brand image reference scan > accepts the authentic v1 and scoped v2 fixtures [1.59ms]
+(pass) Personal Brand image reference scan > visits cover, settings, section, image-layer and gallery slots only [1.35ms]
+(pass) Personal Brand image reference scan > skips all 28 source presets, the bundled hero and a same-tenant media path [0.51ms]
+(pass) Personal Brand image reference scan > rejects a foreign media ref and a v2 archive branded for another tenant [1.96ms]
+(pass) Personal Brand migration planning > maps every exact alias and both implicit storage-id spellings without changing caller input [0.44ms]
+(pass) Personal Brand migration planning > validates aliases by exact value without URL decoding or URL-host normalization [0.21ms]
+(pass) Personal Brand migration planning > rejects two assets claiming the same alias even if both ids occur in the snapshot [0.45ms]
+(pass) Personal Brand migration planning > rejects an asset row unused by every image occurrence [0.33ms]
+(pass) Personal Brand migration planning > rejects an unmapped Convex served URL [0.50ms]
+(pass) Personal Brand migration planning > rejects an unmapped explicit storage ref [0.18ms]
+(pass) Personal Brand migration planning > rejects a manifest with wrong format [0.10ms]
+(pass) Personal Brand migration planning > rejects a manifest with wrong tenant [0.10ms]
+(pass) Personal Brand migration planning > rejects a manifest with invalid storage id [0.17ms]
+(pass) Personal Brand migration planning > rejects a manifest with short digest [0.03ms]
+(pass) Personal Brand migration planning > rejects a manifest with non-hex digest [0.02ms]
+
+ 46 pass
+ 0 fail
+ 512 expect() calls
+Ran 46 tests across 3 files. [62.00ms]

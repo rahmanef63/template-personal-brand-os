@@ -1,0 +1,36 @@
+$ bun test tests/contracts.test.js
+bun test v1.5.0 (9749a871a)
+
+tests/contracts.test.js:
+(pass) personal-brand-os / scope only, never grants cutover [1.12ms]
+(pass) personal-brand-os / rejects seven foreign scopes, bad versions and missing tables [0.41ms]
+(pass) riset-kit / scope only, never grants cutover [0.05ms]
+(pass) riset-kit / rejects seven foreign scopes, bad versions and missing tables [0.05ms]
+(pass) wirausaha-os / scope only, never grants cutover [0.46ms]
+(pass) wirausaha-os / rejects seven foreign scopes, bad versions and missing tables [0.21ms]
+(pass) konsultan-os / scope only, never grants cutover [0.03ms]
+(pass) konsultan-os / rejects seven foreign scopes, bad versions and missing tables [0.05ms]
+(pass) agency-studio-os / scope only, never grants cutover [0.01ms]
+(pass) agency-studio-os / rejects seven foreign scopes, bad versions and missing tables [0.06ms]
+(pass) kreator-studio-os / scope only, never grants cutover [0.10ms]
+(pass) kreator-studio-os / rejects seven foreign scopes, bad versions and missing tables [0.09ms]
+(pass) saas-marketing-os / scope only, never grants cutover [0.01ms]
+(pass) saas-marketing-os / rejects seven foreign scopes, bad versions and missing tables [0.15ms]
+(pass) notion-page-clone-os / scope only, never grants cutover [0.07ms]
+(pass) notion-page-clone-os / rejects seven foreign scopes, bad versions and missing tables [0.08ms]
+(pass) Personal Brand fixture and scope match [0.08ms]
+(pass) No fabricated data on empty, failed or custom portal reads [0.16ms]
+(pass) Keep baseline slug order, demo + repo links, offer all eight local pilots and roll back without reseeding [0.86ms]
+(pass) Covers are image paths on this host [0.40ms]
+(pass) Personal Brand v1 synthetic reverse mapping preserves both references and every row [0.67ms]
+(pass) Reverse-mapping simulation reports orphans before loss [0.32ms]
+(pass) Brand Kit permits sparse legacy strings, rejects wrong socials, keys and colors [0.30ms]
+(pass) Local update review never treats a mixed version, prerelease or deploy hook as an upgrade [0.27ms]
+(pass) Offline v1 reconciliation repairs a known child only once and leaves the source untouched [1.35ms]
+(pass) An incomplete, ambiguous or cross-table receipt cannot authorize ID replacement [9.52ms]
+(pass) An unresolved alias or ID in a free text field needs manual inspection [0.22ms]
+
+ 27 pass
+ 0 fail
+ 229 expect() calls
+Ran 27 tests across 1 file. [52.00ms]

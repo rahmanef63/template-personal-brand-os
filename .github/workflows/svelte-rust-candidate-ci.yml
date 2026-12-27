@@ -1,0 +1,80 @@
+name: CI — Svelte/Rust Candidate (Personal Brand OS)
+
+on:
+  pull_request:
+    paths:
+      - 'svelte-rust-candidate/**'
+      - '.github/workflows/svelte-rust-candidate-ci.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: svelte-rust-candidate-personal-brand-os-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PILOT_TEMPLATE: personal-brand-os
+
+jobs:
+  rust-and-contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: svelte-rust-candidate
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install libwebp7 runtime dependency and Rust components
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libwebp7
+          rustup component add rustfmt clippy
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: svelte-rust-candidate/package.json
+      - name: Verify Rust formatting, lints, and locked tests
+        run: |
+          cargo fmt --check --manifest-path backend/Cargo.toml
+          cargo clippy --locked --manifest-path backend/Cargo.toml --all-targets -- -D warnings
+          cargo test --locked --manifest-path backend/Cargo.toml
+      - name: Install frozen JS dependencies, build, and run scoped readiness & contract tests
+        run: |
+          bun install --frozen-lockfile
+          bun run test:contracts
+          bun run build:all
+          PILOT_TEMPLATE=personal-brand-os bun test tests/release-readiness.test.js
+
+  browser-smoke:
+    needs: rust-and-contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: svelte-rust-candidate
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install libwebp7 runtime dependency
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libwebp7
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: svelte-rust-candidate/package.json
+      - name: Build and run tenant isolation + Personal Brand E2E flow
+        run: |
+          bun install --frozen-lockfile
+          bunx playwright install --with-deps chromium
+          bun run build:all
+          EVIDENCE=qa-artifacts/tenant node tests/tenant.mjs
+          EVIDENCE=qa-artifacts/flow node tests/flow.mjs
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: personal-brand-os-ci-evidence
+          path: svelte-rust-candidate/qa-artifacts

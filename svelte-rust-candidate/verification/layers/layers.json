@@ -1,0 +1,838 @@
+{
+  "checks": [
+    "28 pilihan tampil luring, Escape mengembalikan fokus dan pembatalan menjaga arsip.",
+    "Empat lapisan tersimpan setelah galat 503, urutan dan opasitas tepat, satu gambar nonaktif privat.",
+    "Galeri enam gambar melalui draf, terbit, penarikan, terbit ulang. Sitemap dan izin WebP mengikuti publikasi.",
+    "Dua beranda, tautan utama dan galeri 1–3 kolom pada lima lebar. Pembesar diuji dengan sentuh dan papan ketik.",
+    "Dua tenant terpisah menolak sesi, jalur, referensi dan impor silang, termasuk salinan gambar identik.",
+    "Pemulihan identik untuk 16 tabel, tiga WebP dan tiga tangkapan layar. Rollback mengembalikan arsip awal.",
+    "Isi teks profil dan karya sama di A/B pada lima lebar. Beranda tanpa hero menampilkan karya yang sama.",
+    "Latar cadangan, peneduh, penonaktifan dan penghapusan terkonfirmasi mempertahankan halaman induk."
+  ],
+  "http": [
+    {
+      "name": "Tamu · lapisan nonaktif",
+      "status": 404
+    },
+    {
+      "name": "Pemilik · lapisan nonaktif",
+      "status": 200
+    },
+    {
+      "name": "Tamu · latar aktif",
+      "status": 200
+    },
+    {
+      "name": "Halaman draf",
+      "status": 404
+    },
+    {
+      "name": "WebP galeri draf",
+      "status": 404
+    },
+    {
+      "name": "WebP galeri terbit",
+      "status": 200
+    },
+    {
+      "name": "Halaman setelah ditarik",
+      "status": 404
+    },
+    {
+      "name": "Gambar setelah ditarik",
+      "status": 404
+    },
+    {
+      "name": "Tamu mengubah hero",
+      "status": 401
+    },
+    {
+      "name": "Editor mengubah hero",
+      "status": 403
+    },
+    {
+      "name": "Editor menerbitkan galeri",
+      "status": 403
+    },
+    {
+      "name": "Editor membaca aset hero privat",
+      "status": 404
+    },
+    {
+      "name": "Editor memakai ulang aset privat",
+      "status": 422
+    },
+    {
+      "name": "B membaca latar A",
+      "status": 404
+    },
+    {
+      "name": "B membaca gambar galeri A",
+      "status": 404
+    },
+    {
+      "name": "B menulis sebagai A",
+      "status": 403
+    },
+    {
+      "name": "B merujuk latar A",
+      "status": 422
+    },
+    {
+      "name": "B merujuk galeri A",
+      "status": 422
+    },
+    {
+      "name": "Menulis melalui template Agency",
+      "status": 404
+    },
+    {
+      "name": "Arsip A di B · check",
+      "status": 422
+    },
+    {
+      "name": "Arsip A di B · import",
+      "status": 422
+    },
+    {
+      "name": "Sesi A di B",
+      "status": 401
+    },
+    {
+      "name": "B mengunggah byte identik",
+      "status": 200
+    },
+    {
+      "name": "A membaca salinan B",
+      "status": 404
+    },
+    {
+      "name": "B membaca gambar A dengan byte identik",
+      "status": 404
+    },
+    {
+      "name": "WebP utuh ditukar tanpa memperbarui digest",
+      "status": 422
+    },
+    {
+      "name": "Satu WebP galeri hilang",
+      "status": 422
+    },
+    {
+      "name": "Tenant berbeda di dalam gallery",
+      "status": 422
+    },
+    {
+      "name": "Tenant berbeda di dalam hero",
+      "status": 422
+    },
+    {
+      "name": "v1 berisi jalur tanpa berkas tujuan",
+      "status": 422
+    },
+    {
+      "name": "Pemulihan · Latar aktif",
+      "status": 200
+    },
+    {
+      "name": "Pemulihan · Lapisan nonaktif",
+      "status": 200
+    },
+    {
+      "name": "Pemulihan · Foto galeri",
+      "status": 200
+    },
+    {
+      "name": "Tamu setelah pemulihan · lapisan nonaktif",
+      "status": 404
+    },
+    {
+      "name": "Halaman setelah rollback",
+      "status": 404
+    },
+    {
+      "name": "WebP galeri setelah rollback",
+      "status": 404
+    },
+    {
+      "name": "WebP hero setelah rollback",
+      "status": 404
+    },
+    {
+      "name": "Latar cadangan dan peneduh",
+      "status": 200
+    },
+    {
+      "name": "Latar nonaktif setelah penggantian",
+      "status": 404
+    },
+    {
+      "name": "Galeri tetap dapat diakses",
+      "status": 200
+    },
+    {
+      "name": "Nonaktifkan hero",
+      "status": 200
+    },
+    {
+      "name": "Hapus tanpa konfirmasi",
+      "status": 403
+    },
+    {
+      "name": "Hapus blok galeri saja",
+      "status": 200
+    },
+    {
+      "name": "Galeri terakhir dihapus",
+      "status": 404
+    },
+    {
+      "name": "Aset tanpa referensi dipangkas",
+      "status": 404
+    }
+  ],
+  "shots": {
+    "after-media": "7ffa49d5e2d41c3d4fb523d75f1b867271626e69812fdb7cbf972c25356d7c64",
+    "presets": "2a1eff31ad9eed91d4e99fd23f8bfe9db66f1ddb6942dfc0fac0fa22faa5d6b6",
+    "hero-editor": "7f855072d989de7537186eb28ac9410c9a6d824593e4931b2415f865e948c766",
+    "after-a1280": "2cddcb95fb84e324400698988fbb8188ec4781af1024e1a1743ca5a69b72c3d6",
+    "after-a390": "87eaccc1a44abb2888a2ec05a1460bbf7ca37cb21a0ed8c440c758ee1dd7180b",
+    "after-b1280": "8e9f9a4f553da037f915b1a2ee086a03455992099274090884b44ec2a120a67f",
+    "after-b390": "c3ec81597c491db305ca58356122d385faf1f4de754a308ba64e6cc88e9c487f",
+    "after-gallery1280": "41075db1f70a5aa9927aa9f1c0f41b3fcd388426facc8ca3044ef3dc15b1e81a",
+    "after-gallery390": "142a2b0c788087c0161143f217008b7511c8d090d85547ccf4eb1f5585f65c96",
+    "lightbox390": "f3cbb2f0d3b40aee16fd125f59cd57f19e1d41d1ce153e7cd361e69a1eaf0aa7",
+    "restored-a1280": "2cddcb95fb84e324400698988fbb8188ec4781af1024e1a1743ca5a69b72c3d6",
+    "restored-b1280": "8e9f9a4f553da037f915b1a2ee086a03455992099274090884b44ec2a120a67f",
+    "restored-gallery1280": "41075db1f70a5aa9927aa9f1c0f41b3fcd388426facc8ca3044ef3dc15b1e81a"
+  },
+  "layouts": [
+    {
+      "name": "Editor hero",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "Editor hero",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "name": "Editor galeri",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "Editor galeri",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "name": "a",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "name": "a",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "name": "a",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "name": "a",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "name": "a",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "name": "a",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "b",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "name": "b",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "name": "b",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "name": "b",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "name": "b",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "name": "b",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "gallery",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "name": "gallery",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "name": "gallery",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "name": "gallery",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "name": "gallery",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "name": "gallery",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "Pembesar",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    }
+  ],
+  "audits": [
+    {
+      "name": "Pemilih 28 gambar",
+      "pass": 14,
+      "incomplete": [],
+      "violations": []
+    },
+    {
+      "name": "Penyunting hero",
+      "pass": 28,
+      "incomplete": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "violations": []
+    },
+    {
+      "name": "Editor galeri",
+      "pass": 28,
+      "incomplete": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "violations": []
+    },
+    {
+      "name": "A · 1280",
+      "pass": 17,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "A · 390",
+      "pass": 19,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "A · 320, teks 200%",
+      "pass": 19,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "B · 1280",
+      "pass": 22,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "B · 390",
+      "pass": 23,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "B · 320, teks 200%",
+      "pass": 23,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "Galeri · 1280",
+      "pass": 19,
+      "incomplete": [],
+      "violations": []
+    },
+    {
+      "name": "Pembesar · 1280",
+      "pass": 12,
+      "incomplete": [],
+      "violations": []
+    },
+    {
+      "name": "Galeri · 390",
+      "pass": 20,
+      "incomplete": [],
+      "violations": []
+    },
+    {
+      "name": "Pembesar · 390",
+      "pass": 12,
+      "incomplete": [],
+      "violations": []
+    },
+    {
+      "name": "Galeri · 320, teks 200%",
+      "pass": 20,
+      "incomplete": [],
+      "violations": []
+    },
+    {
+      "name": "Pembesar · 320",
+      "pass": 12,
+      "incomplete": [],
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "recovery": {
+    "size": 245861,
+    "exported": "ccce556d9d2c7cd1363ed590c9d412c138a2458859aec82d2c511fbbd79bd76f",
+    "restored": "ccce556d9d2c7cd1363ed590c9d412c138a2458859aec82d2c511fbbd79bd76f",
+    "initial": "05587a034c5b23f43cd6408cd40da06dd4d27be24522abf658e28b9449dad093",
+    "rollback": "05587a034c5b23f43cd6408cd40da06dd4d27be24522abf658e28b9449dad093",
+    "rows": [
+      {
+        "table": "chatMessages",
+        "count": 1,
+        "sha256": "4ef9ded0f8e9f84da462f7e84d65834e1621ee6180eb8529d9761d47077db964"
+      },
+      {
+        "table": "chatSessions",
+        "count": 1,
+        "sha256": "d945824f55b27d83d8a57c48bbf9f9d36d75d59c9de8499a10c5f0f5559741f3"
+      },
+      {
+        "table": "comments",
+        "count": 1,
+        "sha256": "54da2d00e39fba49296568766749198cadd41f73abb8f433bb1c1c0a52c230c7"
+      },
+      {
+        "table": "landingSections",
+        "count": 1,
+        "sha256": "3d34078189e6acc3b8327ff394d2d0aec13705378bef3feb3afe6c4d6e32d82a"
+      },
+      {
+        "table": "leads",
+        "count": 1,
+        "sha256": "947eb9d80a5d9f7ab6601d680717a612dae6a68a76f15ae0c60719d4c7a47f49"
+      },
+      {
+        "table": "notion_docs",
+        "count": 2,
+        "sha256": "d21fb872b8013f24a2fe968f7693c79e66d2ddf82b7dc2bdfcc96fc68a78a451"
+      },
+      {
+        "table": "pages",
+        "count": 2,
+        "sha256": "0b3da69a67b0cc3e5aa171065a8b3413a35dfe720a1c100eac30ee1b81980f94"
+      },
+      {
+        "table": "paymentOrders",
+        "count": 1,
+        "sha256": "f589ba1f1a7291fa9128a53fa70e3d980ca600e9f4814742c23850e36ebf17b4"
+      },
+      {
+        "table": "paymentWebhookEvents",
+        "count": 1,
+        "sha256": "e7367683856c4b8fb3ac5b3807f5df7c6d810b3cb7d8cfbdd1eed56c3912ee1f"
+      },
+      {
+        "table": "pbOrders",
+        "count": 1,
+        "sha256": "691e12739243ac4c21909cabb612c3c7a9fd03442f77dfb2f1962e683ce07a75"
+      },
+      {
+        "table": "portfolio",
+        "count": 3,
+        "sha256": "c68940344069093bdb87947998a069316453d883bd288f9525e2c4bffab8edd6"
+      },
+      {
+        "table": "posts",
+        "count": 4,
+        "sha256": "9786225380cdf26e48c518a0c57039d772496886106193e9dca50ac8dbae8e0c"
+      },
+      {
+        "table": "resources",
+        "count": 2,
+        "sha256": "3ad2f9abd2a58738794924615444c529b544d0d6140f79f12b689b7499867066"
+      },
+      {
+        "table": "services",
+        "count": 3,
+        "sha256": "af17f9dcf227b0062257fb67c0ea76fe25b2d5da5921dceaf399139f01bfa650"
+      },
+      {
+        "table": "siteSettings",
+        "count": 1,
+        "sha256": "daa6e77a8e24f4ce163eb7763098fdc734445735f97470e698a429e183d48918"
+      },
+      {
+        "table": "subscribers",
+        "count": 1,
+        "sha256": "368e18270de2b7a46861845e23a6184961dce921c41e6006f24d800956b95607"
+      }
+    ],
+    "assets": [
+      {
+        "label": "Latar aktif",
+        "bytes": 99788,
+        "sha256": "67740cb818180239ffc8548a9067930ef89b5794e0f79e72d60fde06503e8cb0"
+      },
+      {
+        "label": "Lapisan nonaktif",
+        "bytes": 9376,
+        "sha256": "5dfc8f0ae6fcc201fdc5e8622ee21818bb679f40aec6e6bab359b5fce02afcca"
+      },
+      {
+        "label": "Foto galeri",
+        "bytes": 8996,
+        "sha256": "f832f5caa9136992a8a15ad8dc570bdf9371cdcf80575454ea612635a3611278"
+      }
+    ]
+  },
+  "hero": [
+    {
+      "key": "a",
+      "w": 1280,
+      "heading": "Memberi bentuk\npada gagasan.",
+      "href": "/portfolio",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    },
+    {
+      "key": "a",
+      "w": 390,
+      "heading": "Memberi bentuk\npada gagasan.",
+      "href": "/portfolio",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    },
+    {
+      "key": "a",
+      "w": 768,
+      "heading": "Memberi bentuk\npada gagasan.",
+      "href": "/portfolio",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    },
+    {
+      "key": "a",
+      "w": 1440,
+      "heading": "Memberi bentuk\npada gagasan.",
+      "href": "/portfolio",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    },
+    {
+      "key": "a",
+      "w": 320,
+      "heading": "Memberi bentuk\npada gagasan.",
+      "href": "/portfolio",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    },
+    {
+      "key": "b",
+      "w": 1280,
+      "heading": "Pendar Kopi.",
+      "href": "/portfolio/pendar-kopi",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    },
+    {
+      "key": "b",
+      "w": 390,
+      "heading": "Pendar Kopi.",
+      "href": "/portfolio/pendar-kopi",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    },
+    {
+      "key": "b",
+      "w": 768,
+      "heading": "Pendar Kopi.",
+      "href": "/portfolio/pendar-kopi",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    },
+    {
+      "key": "b",
+      "w": 1440,
+      "heading": "Pendar Kopi.",
+      "href": "/portfolio/pendar-kopi",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    },
+    {
+      "key": "b",
+      "w": 320,
+      "heading": "Pendar Kopi.",
+      "href": "/portfolio/pendar-kopi",
+      "paints": [
+        [
+          "background",
+          "image",
+          "1"
+        ],
+        [
+          "background",
+          "color",
+          "0.06"
+        ],
+        [
+          "foreground",
+          "html",
+          "1"
+        ]
+      ],
+      "copyHash": "433cad145dd11864f186be097d5960dc8b6d92051c121b4ddf1f79ae4e6c7489"
+    }
+  ],
+  "gallery": [
+    {
+      "w": 1280,
+      "cols": 3,
+      "images": 6
+    },
+    {
+      "w": 390,
+      "cols": 1,
+      "images": 6
+    },
+    {
+      "w": 768,
+      "cols": 2,
+      "images": 6
+    },
+    {
+      "w": 1440,
+      "cols": 3,
+      "images": 6
+    },
+    {
+      "w": 320,
+      "cols": 1,
+      "images": 6
+    }
+  ],
+  "browser": "156.0.8078.79",
+  "presetCount": 28
+}

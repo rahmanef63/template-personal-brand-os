@@ -1,0 +1,4 @@
+$ node tests/notion-view.mjs && node tests/riset-import.mjs && node tests/wirausaha-supplier.mjs
+PASS Notion open, done and all filters, exact A-Z and manual sorting, keyboard, touch, axe and 320px layout
+PASS Riset owner/guest/editor; keyboard create; touch duplicate; reload and note link; public privacy; 320/390/768/1440; 200% root text; axe.
+PASS: Wirausaha supplier creation, validation, private/public views, keyboard, touch, reflow and axe

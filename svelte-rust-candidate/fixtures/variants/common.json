@@ -1,0 +1,12 @@
+{
+  "pages":[{"_id":"local-page","entryId":"page-1","slug":"ketentuan","data":{"title":"Ketentuan lokal","blocks":[{"id":"intro","text":"Contoh data sintetis."}]}}],
+  "landingSections":[{"_id":"local-landing","sectionId":"opening","data":{"kind":"hero","order":0}}],
+  "subscribers":[{"_id":"local-subscriber","email":"reader@example.invalid","status":"pending","source":"fixture","ts":1000}],
+  "comment_threads":[
+    {"_id":"thread-parent","tenantId":null,"actorId":"fixture-author","targetKind":"page","targetId":"page-1","body":"Pesan privat","createdAt":1000,"updatedAt":1000},
+    {"_id":"thread-reply","tenantId":null,"actorId":"fixture-reply","targetKind":"page","targetId":"page-1","body":"Tanggapan privat","parentId":"thread-parent","createdAt":1200,"updatedAt":1250}
+  ],
+  "notion_docs":[{"_id":"local-note","slug":"catatan-internal","kind":"page","data":{"title":"Catatan tim","blocks":[{"id":"block-1","type":"text","text":"Privat"}],"locked":false},"updatedAt":1000}],
+  "paymentOrders":[{"_id":"local-order","orderId":"WU-DEMO-1","amount":48000,"currency":"IDR","provider":"doku","status":"paid","createdAt":1000,"paidAt":1200,"metadata":{"fixture":true}}],
+  "paymentWebhookEvents":[{"_id":"local-event","provider":"doku","requestId":"demo-event-1","eventType":"payment","receivedAt":1200,"payload":{"orderId":"WU-DEMO-1","fixture":true},"processed":true}]
+}

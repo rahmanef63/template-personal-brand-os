@@ -1,0 +1,21 @@
+{
+  "pages": [
+    {
+      "kind": "portfolio",
+      "path": "/os/agency-studio-os/portfolio/ruang-sela",
+      "status": 200,
+      "threads": 0,
+      "heading": "Ruang Sela"
+    },
+    {
+      "kind": "journal",
+      "path": "/os/agency-studio-os/journal/menguji-di-kertas",
+      "status": 200,
+      "threads": 0,
+      "heading": "Menguji di kertas bekas"
+    }
+  ],
+  "browser": "156.0.8078.79",
+  "threadRows": 1,
+  "queueInDesk": false
+}

@@ -1,0 +1,14 @@
+$ node tests/fleet.mjs
+PASS 90 unique published routes resolve with canonical metadata
+PASS personal-brand-os · A/B, mobile touch, Escape and focus return
+PASS riset-kit · A/B, mobile touch, Escape and focus return
+PASS wirausaha-os · A/B, mobile touch, Escape and focus return
+PASS konsultan-os · A/B, mobile touch, Escape and focus return
+PASS agency-studio-os · A/B, mobile touch, Escape and focus return
+PASS kreator-studio-os · A/B, mobile touch, Escape and focus return
+PASS saas-marketing-os · A/B, mobile touch, Escape and focus return
+PASS notion-page-clone-os · A/B, mobile touch, Escape and focus return
+PASS Personal Brand · local order simulation
+PASS 8 owner-only v2 byte comparisons over HTTP, v1 inventories, Brand Kit replay and rollback
+PASS Agency · draft 404, publish twice, fresh metadata and dynamic sitemap, guest detail
+PASS All checks passed

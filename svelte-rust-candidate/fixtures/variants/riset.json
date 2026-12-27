@@ -1,0 +1,278 @@
+{
+  "siteSettings": [
+    {
+      "siteName": "Riset Kit",
+      "tagline": "Arsip terbuka untuk metode dan hasil riset.",
+      "ownerName": "Studio Riset Contoh",
+      "seoDescription": "Jelajahi publikasi dan catatan metode dari studio riset contoh."
+    }
+  ],
+  "risetDocuments": [
+    {
+      "_id": "rk-doc-atlas",
+      "title": "Lembar pengamatan teduh",
+      "authors": "Studio Riset Contoh",
+      "year": 2025,
+      "fileLabel": "Catatan lapangan · 4 halaman",
+      "abstract": "Dokumen kerja internal dari latihan observasi.",
+      "tag": "lapangan",
+      "status": "reviewed",
+      "uploadedAt": 1700000000000,
+      "pages": 4,
+      "highlights": 2
+    }
+  ],
+  "risetNotes": [
+    {
+      "_id": "rk-note-atlas",
+      "title": "Memo penelaah internal",
+      "body": "Catatan privat untuk pengecekan sampel simulasi.",
+      "tags": [
+        "audit"
+      ],
+      "linkedDocIds": [
+        "rk-doc-atlas"
+      ],
+      "updatedAt": 1700000001000
+    }
+  ],
+  "risetCitations": [
+    {
+      "_id": "rk-cite-atlas",
+      "docId": "rk-doc-atlas",
+      "style": "APA",
+      "rendered": "Rujukan kerja yang belum dibagikan.",
+      "bibKey": "studio2025privat",
+      "addedAt": 1700000001000
+    }
+  ],
+  "risetLitReviews": [
+    {
+      "_id": "rk-review-atlas",
+      "topic": "Naungan di ruang baca",
+      "question": "Bagaimana membandingkan dua rute?",
+      "docIds": [
+        "rk-doc-atlas"
+      ],
+      "matrix": [
+        {
+          "docId": "rk-doc-atlas",
+          "method": "Observasi contoh",
+          "finding": "Dua jalur dapat dicatat dengan skala yang sama.",
+          "gap": "Waktu pengamatan berbeda."
+        }
+      ],
+      "updatedAt": 1700000002000
+    }
+  ],
+  "risetAiSessions": [
+    {
+      "_id": "rk-session-atlas",
+      "docId": "rk-doc-atlas",
+      "question": "Apa satuan pencatatan?",
+      "answer": "Satu ruas jalan contoh.",
+      "ts": 1700000003000
+    }
+  ],
+  "risetProjects": [
+    {
+      "_id": "rk-project-atlas",
+      "title": "Atlas ruang baca contoh",
+      "hypothesis": "Rute pendek memudahkan pengulangan.",
+      "status": "writing",
+      "startedAt": 1700000000000,
+      "updatedAt": 1700000004000,
+      "targetVenue": "Buletin metode",
+      "linkedDocIds": [
+        "rk-doc-atlas"
+      ],
+      "linkedNoteIds": [
+        "rk-note-atlas"
+      ],
+      "collaboratorIds": [
+        "rk-person-atlas"
+      ],
+      "progress": 60
+    }
+  ],
+  "risetDatasets": [
+    {
+      "_id": "rk-data-atlas",
+      "name": "Grid simulasi",
+      "source": "Studio Riset Contoh",
+      "format": "csv",
+      "rows": 12,
+      "sizeMB": 0.02,
+      "license": "Contoh internal",
+      "lastUpdated": 1700000000000,
+      "description": "Dua belas baris sintetis.",
+      "url": ""
+    }
+  ],
+  "risetCollaborators": [
+    {
+      "_id": "rk-person-atlas",
+      "name": "Mitra Contoh",
+      "affiliation": "Studio Riset Contoh",
+      "role": "RA",
+      "orcid": "",
+      "email": "mitra@example.invalid",
+      "expertise": [
+        "observasi"
+      ],
+      "projectIds": [
+        "rk-project-atlas"
+      ],
+      "initials": "MC"
+    }
+  ],
+  "risetPublications": [
+    {
+      "_id": "rk-pub-atlas",
+      "slug": "atlas-ruang-teduh",
+      "title": "Atlas ruang teduh",
+      "authors": "Studio Riset Contoh",
+      "year": 2025,
+      "venue": "Buletin Metode",
+      "type": "report",
+      "doi": "",
+      "abstract": "Sebuah latihan pemetaan untuk mencatat perubahan naungan di sepanjang jalur pejalan kaki. Lembar pengamatan memasangkan sketsa rute dengan waktu pencatatan.",
+      "keywords": [
+        "observasi",
+        "ruang publik"
+      ],
+      "pages": "1–8",
+      "status": "published"
+    },
+    {
+      "_id": "rk-pub-walk",
+      "slug": "protokol-jalan-kaki",
+      "title": "Protokol jalan kaki berulang",
+      "authors": "Tim Arsip Contoh",
+      "year": 2024,
+      "venue": "Catatan Studio",
+      "type": "chapter",
+      "doi": "",
+      "abstract": "Panduan menyusun rute pendek yang dapat diulang oleh dua pengamat pada waktu berbeda.",
+      "keywords": [
+        "metode",
+        "pemetaan"
+      ],
+      "pages": "9–13",
+      "status": "published"
+    },
+    {
+      "_id": "rk-pub-draft",
+      "slug": "indeks-ruang-baca",
+      "title": "Indeks ruang baca",
+      "authors": "Tim Arsip Contoh",
+      "year": 2025,
+      "venue": "Buletin Metode",
+      "type": "preprint",
+      "doi": "",
+      "abstract": "Naskah contoh yang menunggu pemeriksaan pemilik.",
+      "keywords": [
+        "arsip"
+      ],
+      "status": "draft"
+    }
+  ],
+  "risetInsights": [
+    {
+      "_id": "rk-insight-atlas",
+      "slug": "mencatat-perubahan-naungan",
+      "title": "Mencatat perubahan naungan",
+      "author": "Meja Metode",
+      "publishedAt": 1700000000000,
+      "readMinutes": 3,
+      "category": "field-notes",
+      "excerpt": "Satu rute, dua waktu pencatatan, dan satu cara agar lembar pengamatan bisa dibandingkan.",
+      "body": "Pilih dua penanda yang mudah ditemukan kembali. Catat waktu mulai dan kondisi langit pada setiap kunjungan.\n\nJika satu ruas tidak dapat diakses, tandai alasan pengecualiannya sebelum melanjutkan.",
+      "tags": [
+        "metode lapangan"
+      ],
+      "status": "published"
+    }
+  ],
+  "risetReadingList": [
+    {
+      "_id": "rk-reading-atlas",
+      "title": "Atlas ruang teduh",
+      "source": "Buletin Metode",
+      "year": 2025,
+      "category": "report",
+      "href": "/publications/atlas-ruang-teduh",
+      "why": "Contoh lembar observasi yang bisa dibaca bersama protokol jalan kaki.",
+      "addedAt": 1700000000000,
+      "status": "published"
+    }
+  ],
+  "risetAboutPrinciples": [
+    {
+      "_id": "rk-principle",
+      "text": "Catat keputusan pengamatan agar metode dapat ditelusuri kembali.",
+      "order": 1,
+      "status": "published"
+    }
+  ],
+  "risetAboutTimeline": [
+    {
+      "_id": "rk-timeline",
+      "year": "2025",
+      "milestone": "Edisi contoh pertama menghimpun dua publikasi dan satu catatan metode.",
+      "order": 1,
+      "status": "published"
+    }
+  ],
+  "pages": [
+    {
+      "_id": "rk-page-home",
+      "entryId": "sys-home",
+      "slug": "",
+      "data": {
+        "id": "sys-home",
+        "slug": "",
+        "title": "Beranda",
+        "description": "Arsip riset studio.",
+        "blocks": [],
+        "status": "published",
+        "systemPage": true,
+        "isLanding": true,
+        "createdAt": 1700000000000,
+        "updatedAt": 1700000000000
+      }
+    },
+    {
+      "_id": "rk-page-method",
+      "entryId": "custom-methodology",
+      "slug": "methodology",
+      "data": {
+        "id": "custom-methodology",
+        "slug": "methodology",
+        "title": "Metodologi",
+        "description": "Bagaimana studio menyusun satu lembar pengamatan.",
+        "blocks": [
+          {
+            "kind": "hero",
+            "headline": "Mulai dari satu ruas",
+            "sub": "Tetapkan titik awal, titik akhir, dan waktu pencatatan."
+          },
+          {
+            "kind": "faq",
+            "heading": "Saat mengulang rute",
+            "items": [
+              {
+                "q": "Bagaimana jika sebagian rute ditutup?",
+                "a": "Catat titik terakhir yang terbuka dan alasan berhenti."
+              }
+            ]
+          }
+        ],
+        "status": "published",
+        "systemPage": false,
+        "createdAt": 1700000000000,
+        "updatedAt": 1700000000000
+      }
+    }
+  ]
+}

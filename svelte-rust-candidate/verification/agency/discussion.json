@@ -1,0 +1,419 @@
+{
+  "checks": [
+    "Editor, error 503, retry with retained input, edit, and no public pending HTML",
+    "Owner search, approval, spam, nested reply, Escape and keyboard focus return",
+    "Journal and portfolio stay separate in both designs at 320, 390, 640 and 1280 CSS px",
+    "Resolve, reopen and confirmed soft deletion suppress descendants",
+    "16 tables, moderated replies survive exact HTTP recovery and rollback",
+    "No external requests, page errors, hydration warnings, horizontal overflow or axe violations"
+  ],
+  "layouts": [
+    {
+      "role": "editor",
+      "root": 200,
+      "width": 320,
+      "scroll": 320,
+      "font": "32px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "editor",
+      "root": 100,
+      "width": 320,
+      "scroll": 320,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "owner pending",
+      "root": 200,
+      "width": 320,
+      "scroll": 320,
+      "font": "32px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "owner pending",
+      "root": 100,
+      "width": 320,
+      "scroll": 320,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "owner pending",
+      "root": 100,
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest portfolio",
+      "root": 100,
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest portfolio",
+      "root": 100,
+      "width": 320,
+      "scroll": 320,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest portfolio",
+      "root": 200,
+      "width": 320,
+      "scroll": 320,
+      "font": "32px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest portfolio",
+      "root": 100,
+      "width": 640,
+      "scroll": 640,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest portfolio",
+      "root": 100,
+      "width": 390,
+      "scroll": 390,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest portfolio B",
+      "root": 100,
+      "width": 320,
+      "scroll": 320,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest journal",
+      "root": 100,
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest journal",
+      "root": 100,
+      "width": 320,
+      "scroll": 320,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest journal",
+      "root": 200,
+      "width": 320,
+      "scroll": 320,
+      "font": "32px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest journal",
+      "root": 100,
+      "width": 640,
+      "scroll": 640,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest journal",
+      "root": 100,
+      "width": 390,
+      "scroll": 390,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    },
+    {
+      "role": "guest journal B",
+      "root": 100,
+      "width": 320,
+      "scroll": 320,
+      "font": "16px",
+      "over": [],
+      "shortTargets": []
+    }
+  ],
+  "audits": [
+    {
+      "name": "Editor 320 · 200% font",
+      "violations": [],
+      "incomplete": [
+        "label-content-name-mismatch"
+      ],
+      "passes": 26
+    },
+    {
+      "name": "Owner 320 · 200% font",
+      "violations": [],
+      "incomplete": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "passes": 26
+    },
+    {
+      "name": "portfolio guest 1280",
+      "violations": [],
+      "incomplete": [
+        "label-content-name-mismatch"
+      ],
+      "passes": 22
+    },
+    {
+      "name": "portfolio guest 320",
+      "violations": [],
+      "incomplete": [
+        "label-content-name-mismatch"
+      ],
+      "passes": 22
+    },
+    {
+      "name": "journal guest 1280",
+      "violations": [],
+      "incomplete": [
+        "label-content-name-mismatch"
+      ],
+      "passes": 22
+    },
+    {
+      "name": "journal guest 320",
+      "violations": [],
+      "incomplete": [
+        "label-content-name-mismatch"
+      ],
+      "passes": 22
+    }
+  ],
+  "shots": [
+    {
+      "name": "owner-review",
+      "sha256": "bde342f48863d30953d4c7a937db2a792012d42f54328357465d2990f342adac",
+      "viewport": {
+        "width": 1280,
+        "height": 880
+      },
+      "path": "/os/agency-studio-os/portfolio/ruang-sela"
+    },
+    {
+      "name": "after-portfolio-1280",
+      "sha256": "33383abd08a60e923ad4125d21bb0d2b690a9dcd88446252681e3631932b6c36",
+      "viewport": {
+        "width": 1280,
+        "height": 880
+      },
+      "path": "/os/agency-studio-os/portfolio/ruang-sela"
+    },
+    {
+      "name": "after-portfolio-320",
+      "sha256": "d668976bf052b16b87455b42625ce3f3ce02d94b0b9ec889642cdc53c41c1e8a",
+      "viewport": {
+        "width": 320,
+        "height": 780
+      },
+      "path": "/os/agency-studio-os/portfolio/ruang-sela"
+    },
+    {
+      "name": "double-portfolio",
+      "sha256": "3ddc26c5a57c9edde4442d5b61132543ba0e7e7a1d82b006b6518b13b7a94e60",
+      "viewport": {
+        "width": 320,
+        "height": 780
+      },
+      "path": "/os/agency-studio-os/portfolio/ruang-sela"
+    },
+    {
+      "name": "after-journal-1280",
+      "sha256": "1981d8e944b23b4044e9c542c472df9ad0c1cb444acd6c0db2b92151b8577df7",
+      "viewport": {
+        "width": 1280,
+        "height": 880
+      },
+      "path": "/os/agency-studio-os/journal/menguji-di-kertas"
+    },
+    {
+      "name": "after-journal-320",
+      "sha256": "45897a0f9fe0c45b831b05c1e5d50f53421e5ff363d05e0c57b273c29a0d48a4",
+      "viewport": {
+        "width": 320,
+        "height": 780
+      },
+      "path": "/os/agency-studio-os/journal/menguji-di-kertas"
+    },
+    {
+      "name": "double-journal",
+      "sha256": "07845a517cf20915ac839e44493d9578eccece3cb1ab2d0b997a1ffa7c991ac9",
+      "viewport": {
+        "width": 320,
+        "height": 780
+      },
+      "path": "/os/agency-studio-os/journal/menguji-di-kertas"
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "routes": [
+    {
+      "path": "/os/agency-studio-os/portfolio/ruang-sela",
+      "status": 200
+    },
+    {
+      "path": "/os/agency-studio-os/journal/menguji-di-kertas",
+      "status": 200
+    },
+    {
+      "path": "/os/agency-studio-os/portfolio/rancangan-internal",
+      "status": 404
+    },
+    {
+      "path": "/os/agency-studio-os/journal/proses-belum-terbit",
+      "status": 404
+    },
+    {
+      "path": "/api/agency-studio-os/admin",
+      "status": 401
+    },
+    {
+      "path": "/api/agency-studio-os/archive",
+      "status": 401
+    }
+  ],
+  "browser": "156.0.8078.79",
+  "recovery": {
+    "baseline": "c0c7583894f649f857ebf7fe30f73241f3a9f2c7e2a296acf5018c233d358bb4",
+    "baseThreads": 1,
+    "threads": 4,
+    "tableCount": 16,
+    "rows": 24,
+    "active": "efa2e8ab05156a4a9c97344c0b7aacf047651500328916edb3e7422a0365ab72",
+    "restored": "efa2e8ab05156a4a9c97344c0b7aacf047651500328916edb3e7422a0365ab72",
+    "deleted": "570fb4e06bf2f8939501bdac037007afa06c99b385a6af8bf95c7455d1fd78bd",
+    "rolled": "570fb4e06bf2f8939501bdac037007afa06c99b385a6af8bf95c7455d1fd78bd",
+    "sums": [
+      {
+        "table": "agencyAiConfig",
+        "count": 1,
+        "original": "baf6e6b0cf1794d0cb7d040b8c8ebd306d94e15a44c3d3d45137fdca42b16fb8",
+        "restored": "baf6e6b0cf1794d0cb7d040b8c8ebd306d94e15a44c3d3d45137fdca42b16fb8"
+      },
+      {
+        "table": "agencyArticles",
+        "count": 2,
+        "original": "a3c79055a28b30952227f20a8867a762d0cb1a4be78b34cc6537ca4e7f53b197",
+        "restored": "a3c79055a28b30952227f20a8867a762d0cb1a4be78b34cc6537ca4e7f53b197"
+      },
+      {
+        "table": "agencyClients",
+        "count": 1,
+        "original": "bf63af7b5f0d1b356cf7b8a8304ace702fcc0cdfc0637ccc63b1abfb4829a27c",
+        "restored": "bf63af7b5f0d1b356cf7b8a8304ace702fcc0cdfc0637ccc63b1abfb4829a27c"
+      },
+      {
+        "table": "agencyComments",
+        "count": 1,
+        "original": "11e3c958ae13833c8121774b0b0fb6a02a1e73ff99906ba9ed5e903c609aa549",
+        "restored": "11e3c958ae13833c8121774b0b0fb6a02a1e73ff99906ba9ed5e903c609aa549"
+      },
+      {
+        "table": "agencyLeads",
+        "count": 1,
+        "original": "d4eee7a60e9bd7230720264d352eabc68370d845fa0264daf95b9e1208804edf",
+        "restored": "d4eee7a60e9bd7230720264d352eabc68370d845fa0264daf95b9e1208804edf"
+      },
+      {
+        "table": "agencyNewsletters",
+        "count": 1,
+        "original": "1070045a4507a0dcdad264032eeb7773fa3bd3ca01bf9f1495f4228aeab285bd",
+        "restored": "1070045a4507a0dcdad264032eeb7773fa3bd3ca01bf9f1495f4228aeab285bd"
+      },
+      {
+        "table": "agencyProcessSteps",
+        "count": 3,
+        "original": "062de3eb8a3e30f71035b9ecf41eea5f49c67053a96925884938677f8494beb6",
+        "restored": "062de3eb8a3e30f71035b9ecf41eea5f49c67053a96925884938677f8494beb6"
+      },
+      {
+        "table": "agencyProjects",
+        "count": 3,
+        "original": "6087cf329ca63135d4c4e06b956f871a19256870759614cde841f45e6c048772",
+        "restored": "6087cf329ca63135d4c4e06b956f871a19256870759614cde841f45e6c048772"
+      },
+      {
+        "table": "agencyServices",
+        "count": 1,
+        "original": "6399b855c3a75461791707a2f288281ee29de562d9a13cc95b98928c6fe8efb9",
+        "restored": "6399b855c3a75461791707a2f288281ee29de562d9a13cc95b98928c6fe8efb9"
+      },
+      {
+        "table": "agencySubscribers",
+        "count": 1,
+        "original": "d37a5b944c371116944b9539c97cd72df8cbbfb2eadc5e8113725a34afee4eed",
+        "restored": "d37a5b944c371116944b9539c97cd72df8cbbfb2eadc5e8113725a34afee4eed"
+      },
+      {
+        "table": "agencyTeam",
+        "count": 1,
+        "original": "6fd494703fd482b83aa4ccbe07eb6b51c6c17b1c3d6b6a87f3e5e924ee33c266",
+        "restored": "6fd494703fd482b83aa4ccbe07eb6b51c6c17b1c3d6b6a87f3e5e924ee33c266"
+      },
+      {
+        "table": "comment_threads",
+        "count": 4,
+        "original": "aee5d0d87500bbd4ab224d114e65fefc4cf27048a907f6e44dc459a171629ef8",
+        "restored": "aee5d0d87500bbd4ab224d114e65fefc4cf27048a907f6e44dc459a171629ef8"
+      },
+      {
+        "table": "landingSections",
+        "count": 1,
+        "original": "8ecee9d3d8b55a1ec2f5548883425c51d6d93f4b047572817e5357e6e2c2b2cd",
+        "restored": "8ecee9d3d8b55a1ec2f5548883425c51d6d93f4b047572817e5357e6e2c2b2cd"
+      },
+      {
+        "table": "notion_docs",
+        "count": 1,
+        "original": "a5a8d8c96c030b1f445525f57d69a3d7f5f34e4301205040a4f5c96b2034746f",
+        "restored": "a5a8d8c96c030b1f445525f57d69a3d7f5f34e4301205040a4f5c96b2034746f"
+      },
+      {
+        "table": "pages",
+        "count": 1,
+        "original": "11ba7ed327cb5a227be3a48ad2408475814a7f24a1a1236cbc3f950f8b465786",
+        "restored": "11ba7ed327cb5a227be3a48ad2408475814a7f24a1a1236cbc3f950f8b465786"
+      },
+      {
+        "table": "siteSettings",
+        "count": 1,
+        "original": "1d713b7731506ac022d63c92d7d6834648a08339f679668f8a4356eb23f8a733",
+        "restored": "1d713b7731506ac022d63c92d7d6834648a08339f679668f8a4356eb23f8a733"
+      }
+    ]
+  }
+}

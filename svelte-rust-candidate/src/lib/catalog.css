@@ -1,0 +1,338 @@
+.catalog {
+  max-width: 1380px;
+  margin: auto;
+  padding: 0 clamp(18px, 4vw, 56px) 80px;
+  color: #20201f;
+  font:
+    17px/1.45 Arial,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.catalog :is(header, .toolbar, nav, ul) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.catalog header {
+  min-height: 82px;
+  border-bottom: 2px solid;
+  padding: 14px 0;
+  line-height: 1;
+}
+.catalog h1 {
+  font-size: clamp(42px, 7.2vw, 108px);
+  letter-spacing: -0.072em;
+  line-height: 0.94;
+  margin: 48px 0 24px;
+  font-weight: 600;
+}
+.catalog h1 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.catalog :is(input, button, nav a) {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #272725;
+  padding: 10px 16px;
+  background: white;
+  border-radius: 6px;
+  min-height: 46px;
+}
+.catalog button {
+  cursor: pointer;
+}
+.catalog label {
+  flex: 1 1 260px;
+  font-size: 15px;
+  font-weight: bold;
+}
+.catalog input {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  font-size: 16px;
+  font-weight: 400;
+  margin-top: 5px;
+}
+.catalog .toolbar {
+  align-items: flex-end;
+  margin-top: 34px;
+}
+.catalog a {
+  color: inherit;
+  text-underline-offset: 5px;
+}
+.catalog nav {
+  justify-content: start;
+  gap: 8px;
+}
+.catalog nav a {
+  display: block;
+  text-decoration: none;
+}
+.catalog nav :is(.primary, [aria-current='page']),
+.catalog nav a:hover {
+  color: white;
+  background: #20201f;
+}
+.catalog :focus-visible {
+  outline: 3px solid #1649c2;
+  outline-offset: 4px;
+}
+.catalog .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 28px;
+}
+.catalog article,
+.catalog .feature {
+  display: flex;
+  gap: 28px;
+  padding: 28px 0;
+  border-top: 1px solid #787974;
+  position: relative;
+  align-items: center;
+}
+.catalog .feature {
+  align-items: start;
+  border: 0;
+}
+.catalog .feature h1 {
+  font-size: clamp(46px, 6vw, 84px);
+  margin-top: 18px;
+}
+.catalog .feature .catalog-print {
+  width: min(40%, 440px);
+}
+.catalog .catalog-print {
+  display: block;
+  width: 168px;
+  flex-shrink: 0;
+  border-radius: 6px;
+}
+.catalog .gallery article {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: start;
+  padding: 0 0 20px;
+  gap: 14px;
+  border: 0;
+}
+.catalog .gallery .catalog-print {
+  width: 100%;
+}
+.catalog small {
+  font:
+    600 12px/1.35 Arial,
+    sans-serif;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.catalog h2 {
+  margin: 7px 0;
+  font-size: clamp(28px, 2.6vw, 46px);
+  letter-spacing: -0.046em;
+  line-height: 1.06;
+}
+.catalog h2 a {
+  text-decoration: none;
+}
+.catalog h2 a:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.catalog article:hover a,
+.catalog article:focus-within a {
+  text-decoration: underline;
+}
+.catalog article p {
+  margin: 7px 0 12px;
+}
+.catalog ul {
+  list-style: none;
+  justify-content: start;
+  gap: 6px;
+  margin: 8px 0 16px;
+  padding: 0;
+}
+.catalog li {
+  font-size: 13px;
+  padding: 4px 9px;
+  background: #eeede8;
+  border-radius: 4px;
+}
+@media (max-width: 680px) {
+  .catalog .feature {
+    flex-direction: column;
+  }
+  .catalog .feature .catalog-print {
+    width: min(100%, 310px);
+  }
+  .catalog article {
+    align-items: start;
+    gap: 12px;
+  }
+  .catalog .catalog-print {
+    width: 20%;
+  }
+  .catalog h2 {
+    font-size: 25px;
+  }
+  .catalog .gallery {
+    display: block;
+  }
+  .catalog .gallery article {
+    margin-bottom: 16px;
+  }
+  .catalog .gallery .catalog-print {
+    width: 100%;
+  }
+  .catalog .toolbar input {
+    max-width: none;
+  }
+}
+.catalog .try {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  padding: 10px 17px;
+  border: 1px solid #20201f;
+  border-radius: 24px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.catalog .try:hover,
+.catalog .try:focus-visible {
+  background: #20201f;
+  color: #fff;
+}
+.catalog .copy {
+  min-width: 0;
+}
+.index .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  letter-spacing: -0.035em;
+}
+.index header nav {
+  gap: 2px;
+}
+.index header nav a {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 13px;
+  border: 0;
+  background: transparent;
+}
+.index header nav a:hover {
+  background: #edf0e8;
+  color: #162921;
+}
+.index header > a:last-child {
+  font-size: 0.91rem;
+}
+.index .mast {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: clamp(32px, 4.6vw, 74px) 0 34px;
+}
+.index .mast h1 {
+  margin: 0;
+  letter-spacing: -0.068em;
+  font-size: clamp(3.15rem, 7.9vw, 7.7rem);
+}
+.index .mast p {
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  margin: 0;
+  max-width: 31ch;
+  text-wrap: pretty;
+  line-height: 1.45;
+}
+.index .toolbar input::placeholder {
+  font-weight: 400;
+  color: #5b625e;
+}
+.index .toolbar label {
+  font-size: 14px;
+}
+.index article ul {
+  justify-content: flex-start;
+  gap: 5px;
+}
+.index .gallery article .copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+}
+.index .gallery article .try {
+  margin-top: auto;
+}
+.index .gallery article h2 {
+  font-size: clamp(25px, 2.5vw, 40px);
+  line-height: 1.12;
+}
+.index header {
+  min-height: 84px;
+}
+.index .catalog-print {
+  transition: transform 0.25s ease;
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .index article:hover .catalog-print {
+    transform: translateY(-4px);
+  }
+}
+@media (max-width: 800px) {
+  .index header {
+    gap: 8px;
+  }
+  .index header nav {
+    width: 100%;
+    order: 3;
+    justify-content: space-between;
+    gap: 2px;
+  }
+  .index header nav a {
+    font-size: 15px;
+    padding: 7px 5px;
+  }
+  .index .mast {
+    gap: 12px;
+    margin: 30px 0 20px;
+  }
+  .index .mast p {
+    max-width: none;
+  }
+  .index .toolbar {
+    margin-top: 14px;
+  }
+  .index .toolbar nav {
+    gap: 3px;
+  }
+  .index .toolbar nav a {
+    padding: 10px 14px;
+    font-size: 15px;
+  }
+  .index .brand {
+    font-size: 1rem;
+  }
+  .index header > a:last-child {
+    font-size: 0.8rem;
+  }
+  .index header {
+    padding-bottom: 5px;
+  }
+}

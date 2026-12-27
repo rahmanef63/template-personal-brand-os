@@ -1,0 +1,56 @@
+{
+  "machine": {
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "host": "x86_64",
+    "libc": "glibc 2.41",
+    "cc": "cc (Debian 14.2.0-19) 14.2.0"
+  },
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-unknown-linux-gnu\nrelease: 1.100.1\nLLVM version: 23.1.5",
+  "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)\nrelease: 1.100.1\ncommit-hash: 3acc79c0c841844675bc53a605922dbfc441e750\ncommit-date: 2026-11-05\nhost: x86_64-unknown-linux-gnu\nlibgit2: 1.9.6 (sys:0.21.0 vendored)\nlibcurl: 8.21.0-DEV (sys:0.4.90+curl-8.21.0 vendored ssl:OpenSSL/3.6.3)\nssl: OpenSSL 3.6.3 9 Jun 2026\nos: Debian 13.0.0 (trixie) [64-bit]",
+  "rustup": "rustup 1.29.4 (373310ae7 2026-12-15)",
+  "toolchain": "1.100.1-x86_64-unknown-linux-gnu",
+  "profile": "minimal",
+  "components": [
+    "cargo-x86_64-unknown-linux-gnu",
+    "clippy-x86_64-unknown-linux-gnu",
+    "rust-std-x86_64-unknown-linux-gnu",
+    "rustc-x86_64-unknown-linux-gnu",
+    "rustfmt-x86_64-unknown-linux-gnu"
+  ],
+  "distributionManifest": {
+    "date": "2026-11-27",
+    "sha256": "b204f61c687c86eaf5940ceb0d338c8438c40e84e028d01ff0cc83c1767acb58",
+    "rustcUrl": "https://static.rust-lang.org/dist/2026-11-27/rustc-1.100.1-x86_64-unknown-linux-gnu.tar.xz"
+  },
+  "provenance": "info: downloading installer\ninfo: profile set to minimal\ninfo: default host tuple is x86_64-unknown-linux-gnu\ninfo: syncing channel updates for 1.100.1-x86_64-unknown-linux-gnu\ninfo: latest update on 2026-11-27 for version 1.100.1 (20ddd0171 2026-11-25)\ninfo: downloading 5 components\ninfo: default toolchain set to 1.100.1-x86_64-unknown-linux-gnu\n\n  1.100.1-x86_64-unknown-linux-gnu installed - rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "evidence": {
+    "baselineCode": "c9f3774f65ccc509ae989a138c6597cfbfee1ee533be1314218dcc3543a610dd",
+    "baselineRustcInfoMatches": true,
+    "baselineLog": "cc2e48816916d5379b17e75521d6d58ff0c5b76b15c7961752b5af9454d43db5",
+    "executables": [
+      {
+        "name": "brand_pilot-7f49378a64270868",
+        "format": "ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV)"
+      },
+      {
+        "name": "api-5e28db65272b08d3",
+        "format": "ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV)"
+      }
+    ],
+    "cargoLock": "d14650d6e7f2754e35da71056bbe015fa2d65751c1f83529625e96aca346b54f",
+    "checkedCrateArchives": 57,
+    "registryPackages": 57,
+    "baselineRun": [
+      "$ cargo test --manifest-path backend/Cargo.toml --locked -j1",
+      "test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+      "test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.40s"
+    ],
+    "newRun": [
+      "$ cargo test --manifest-path backend/Cargo.toml --locked -j1",
+      "test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+      "test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.34s"
+    ]
+  },
+  "replay": "# Use only the runner's own provisioned Rust environment and its own cache.\n# TOOLCHAIN_ROOT contains cargo/ and rustup/. WORK_DIR is a writable scratch directory.\nexport CARGO_HOME=\"$TOOLCHAIN_ROOT/cargo\" RUSTUP_HOME=\"$TOOLCHAIN_ROOT/rustup\"\nexport PATH=\"$CARGO_HOME/bin:$PATH\"\nexport CARGO_TARGET_DIR=\"$WORK_DIR/target\" CARGO_NET_OFFLINE=true\nrustc -vV\ncargo -vV\ncargo test --manifest-path backend/Cargo.toml --locked -j1",
+  "limitations": "Local per-workspace rustup toolchain from the earlier session. No new installs or binary transfer. Rustc version matched the persisted build metadata. Cargo version read from that same active toolchain now. The prior test log does not include cargo -vV. External runners require their own approved compiler, linker and dependencies matching their own lock. No other project was accessed or tested."
+}

@@ -1,0 +1,16 @@
+{
+  "siteSettings":[{"siteName":"Nosion OS","tagline":"Meja kerja halaman dan koleksi.","ownerName":"Studio Contoh","seoDescription":"Buka buku kerja contoh, edit blok, atau susun koleksi."}],
+  "notion_docs":[
+    {"_id":"ns-private","slug":"workspace","kind":"workspace","updatedAt":1700000000000,"data":{
+      "pages":[],"snippets":[],"landingSections":[],"workspaces":[{"id":"ws-studio","name":"Studio Pribadi","icon":"◈"}],"activeWorkspaceId":"ws-studio",
+      "docs":[
+        {"id":"owner-brief","parentId":null,"title":"Agenda redaksi pribadi","icon":"◈","blocks":[{"id":"ob-1","type":"h2","text":"Agenda pekan depan"},{"id":"ob-2","type":"paragraph","text":"Isi khusus meja kerja pemilik."}],"favorite":false,"trashed":false,"createdAt":1700000000000,"updatedAt":1700000000000},
+        {"id":"owner-task-1","parentId":null,"title":"Periksa draf internal","icon":"·","blocks":[],"rowOfDatabaseId":"owner-db","rowProps":{"title":"Periksa draf internal","status":"todo"},"favorite":false,"trashed":false,"createdAt":1700000000000,"updatedAt":1700000000000}
+      ],
+      "databases":[{"id":"owner-db","name":"Tugas redaksi","icon":"◩","properties":[{"id":"title","name":"Judul","type":"text"},{"id":"status","name":"Status","type":"status","options":[{"id":"todo","name":"Belum","color":"gray"},{"id":"done","name":"Selesai","color":"green"}]}],"rowIds":["owner-task-1"],"views":[{"id":"v-table","name":"Daftar","type":"table","filters":[],"sorts":[],"search":""}],"activeViewId":"v-table","createdAt":1700000000000,"updatedAt":1700000000000}]
+    }},
+    {"_id":"ns-note","slug":"notes","kind":"page","updatedAt":1700000000100,"data":{"icon":"◌","title":"Buku kerja tambahan","blocks":[{"id":"standalone-p","type":"paragraph","text":"Catatan terpisah milik pemilik."}],"font":"default","fullWidth":false,"smallText":false,"locked":false}},
+    {"_id":"ns-db","slug":"database","kind":"database","updatedAt":1700000000200,"data":{"db":{"id":"catalog-private","name":"Indeks internal","icon":"◩","properties":[{"id":"title","name":"Judul","type":"text"}],"rowIds":[],"views":[{"id":"view-1","type":"table","name":"Daftar","filters":[],"sorts":[],"search":""}],"activeViewId":"view-1","createdAt":1700000000000,"updatedAt":1700000000000},"rows":[]}}
+  ],
+  "comment_threads":[{"_id":"ns-comment","tenantId":null,"actorId":"owner-synthetic","targetKind":"page","targetId":"owner-brief","targetSubId":"ob-1","body":"Komentar privat contoh.","createdAt":1700000000200,"updatedAt":1700000000200},{"_id":"ns-reply","tenantId":null,"actorId":"owner-synthetic","targetKind":"page","targetId":"owner-brief","targetSubId":"ob-1","parentId":"ns-comment","body":"Sudah saya cek.","createdAt":1700000000400,"updatedAt":1700000000400}]
+}

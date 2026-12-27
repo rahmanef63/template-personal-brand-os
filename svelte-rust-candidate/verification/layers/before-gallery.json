@@ -1,0 +1,32 @@
+{
+  "route": "/ruang-warna",
+  "captures": [
+    {
+      "file": "before-gallery1280.jpg",
+      "status": 404,
+      "screenshotSha256": "55e3a06bc7e5bdfad8f946256fd75d9bcc0b10d39e5f229b65d1bfcaaf3d9a93",
+      "title": "Halaman tidak tersedia · Studio template",
+      "h1": "Halaman tidak ditemukan.",
+      "scrollWidth": 1280,
+      "viewport": 1280
+    },
+    {
+      "file": "before-gallery390.jpg",
+      "status": 404,
+      "screenshotSha256": "c45c53657ba0a9246994f5a89ed73e6bf14429c913a20cdd381e1d16f027088c",
+      "title": "Halaman tidak tersedia · Studio template",
+      "h1": "Halaman tidak ditemukan.",
+      "scrollWidth": 390,
+      "viewport": 390
+    }
+  ],
+  "externalRequests": [],
+  "sitemap": {
+    "status": 200,
+    "containsRoute": false
+  },
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

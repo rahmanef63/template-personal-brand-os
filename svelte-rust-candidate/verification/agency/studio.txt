@@ -1,0 +1,13 @@
+axe /os/agency-studio-os/a []
+axe /os/agency-studio-os/b []
+axe /os/kreator-studio-os/a []
+axe /os/kreator-studio-os/b []
+A/B same CMS content, both images, zero horizontal overflow at 16 states
+axe agency/contact []
+Preserved public routes, 404s for drafts, private archive filtering, local quote, guest touch inquiry passed.
+axe agency/owner []
+Agency owner keyboard save retained route, emitted real CMS detail, reordered process.
+axe kreator/owner []
+Creator draft, publish, withdraw, future schedule passed.
+Editor changed an existing draft without gaining publication controls.
+No browser errors, hydration warnings, external requests.

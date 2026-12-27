@@ -1,4 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run build:auto"
+  "buildCommand": "parent=$(git rev-parse --verify HEAD^1) && test \"$parent\" != \"ab16bf14c8ccc0171d165cde78d219066f9239c8\" && npm run build:auto",
+  "ignoreCommand": "test \"$(git rev-parse --verify HEAD^1)\" = \"ab16bf14c8ccc0171d165cde78d219066f9239c8\" && test \"$(git rev-parse --verify HEAD:svelte-rust-candidate)\" = \"eacf9561c0a68686cb1a764fe1dae269230511bf\""
 }

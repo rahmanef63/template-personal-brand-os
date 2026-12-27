@@ -1,0 +1,109 @@
+$ cargo test --manifest-path backend/Cargo.toml --locked -j1
+   Compiling brand-pilot v0.1.0 (<project>/backend)
+    Finished `test` profile [unoptimized] target(s) in 5.35s
+     Running unittests src/lib.rs (<target>/debug/build/brand-pilot/7f49378a64270868/out/brand_pilot-7f49378a64270868)
+
+running 27 tests
+test variants::agency::tests::ag_contact_is_local_private_server_stamped_and_bounded ... ok
+test variants::agency::tests::ag_projection_preserves_legacy_published_articles_and_filters_nonpublic_records ... ok
+test variants::agency::tests::ag_draft_edit_release_withdraw_roles_and_retry ... ok
+test variants::konsultan::tests::billing_requires_owner_and_matching_signed_relationships ... ok
+test variants::konsultan::tests::draft_and_inbox_are_private ... ok
+test variants::konsultan::tests::legacy_case_name_slug ... ok
+test variants::konsultan::tests::orphaned_legacy_ids_survive_archiving_but_cannot_issue_bills ... ok
+test variants::agency::tests::ag_journal_and_permutation_are_atomic_and_replayable ... ok
+test variants::kreator::tests::kr_public_projection_has_sent_issues_and_separate_channels_without_private_fields ... ok
+test variants::kreator::tests::kr_legacy_rows_without_ids_edit_and_publish_from_desk ... ok
+test variants::kreator::tests::kr_content_schedule_has_exact_visibility_boundary_and_role_checks ... ok
+test variants::notion::tests::empty_workspace_and_private_thread_replies ... ok
+test variants::notion::tests::private_blobs_and_comments_never_reach_the_demo ... ok
+test variants::notion::tests::tree_cycles_and_missing_rows_reject_without_partial_changes ... ok
+test variants::notion::tests::rows_and_blocks_retry_lock_and_move ... ok
+test variants::riset::tests::builder_projects_published_display_fields_only ... ok
+test variants::riset::tests::draft_edit_retains_metadata_and_requires_unpublishing ... ok
+test variants::saas::tests::legacy_link_and_projection ... ok
+test variants::riset::tests::private_notes_and_citations_verify_links_and_preserve_retries ... ok
+test variants::riset::tests::published_projection_and_closed_detail_routes ... ok
+test variants::saas::tests::publication_respects_schedule_and_legacy_state ... ok
+test variants::wirausaha::tests::reprices_and_consumes_stock_once_per_line ... ok
+test variants::wirausaha::tests::legacy_prices_and_links_do_not_guess ... ok
+test variants::wirausaha::tests::second_line_failure_and_duplicate_oversell_are_atomic ... ok
+test variants::saas::tests::reordering_is_complete_atomic_and_owner_only ... ok
+test variants::wirausaha::tests::stock_roles_and_projection ... ok
+test variants::wirausaha::tests::services_group_actual_units_and_private_contact_accepts_either_channel ... ok
+
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs (<target>/debug/build/brand-pilot/352d3c829c136b39/out/brand_pilot-352d3c829c136b39)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/api.rs (<target>/debug/build/brand-pilot/5e28db65272b08d3/out/api-5e28db65272b08d3)
+
+running 31 tests
+test agency_discussion::closed_threads_block_replies_and_reopen_once ... ok
+test agency_discussion::legacy_parent_without_system_id_thread_and_ancestor_visibility ... ok
+test agency_discussion::author_roles_revision_and_retry ... ok
+test agency_discussion::import_rejects_foreign_tenant_anchor_cycle_or_missing_parent_atomically ... ok
+test agency_discussion::published_journal_withdrawal_and_legacy_v1_preserves_discussion ... ok
+test creation_cannot_replace_another_story_with_the_same_slug ... ok
+test agency_discussion::target_identity_and_cross_profile_guard ... ok
+test editor_draft_owner_publish_retract_and_revision_conflict ... ok
+test agency_discussion::v2_thread_recovery_rollback_restart_and_retry ... ok
+test future_timestamp_is_private_even_with_published_label ... ok
+test guest_submissions_do_not_leak_and_newsletter_is_idempotent ... ok
+test check_import_restart_and_exact_rollback ... ok
+test malformed_slug_and_schedule_guard ... ok
+test malformed_v2_and_payment_fixtures_fail_closed_no_checkpoint_or_revision ... ok
+test every_table_required_every_profile_pinned_and_field_closed ... ok
+test media_access_tracks_publication_and_retraction ... ok
+test media_owner_retry_dedup_remove_and_last_reference ... ok
+test media_restore_rejects_missing_modified_or_detached_bytes ... ok
+test media_tenant_binding_even_with_identical_image ... ok
+test media_restore_rollback_and_restart ... ok
+test portal_brand_kit_preserves_optional_fields_and_never_publishes_contacts ... ok
+test public_omits_drafts_schedules_and_private_fields ... ok
+test roles_deny_anonymous_and_restrict_editor ... ok
+test media_validation_never_partially_updates ... ok
+test rollback_cannot_erase_later_leads ... ok
+test malformed_backup_never_mutates_even_with_confirmation ... ok
+test scoped_agency_creation_publication_stale_revision_and_state_isolation ... ok
+test setup_validates_brand_and_projects_site ... ok
+test simulated_order_reprices_idempotently_and_cannot_set_paid ... ok
+test storage_failure_keeps_previous_revision ... ok
+test entire_fleet_restores_each_table_into_empty_domain_then_rolls_back_exactly ... ok
+
+test result: ok. 31 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.46s
+
+     Running tests/composition.rs (<target>/debug/build/brand-pilot/6fd07847fa4648fa/out/composition-6fd07847fa4648fa)
+
+running 7 tests
+test owner_hero_retry_is_idempotent_and_stale_revision_conflicts ... ok
+test legacy_placeholder_keeps_default_but_explicit_false_hides_hero ... ok
+test gallery_update_targets_parent_page_and_preserves_other_block_data ... ok
+test editor_may_save_only_draft_gallery_and_cannot_edit_hero_or_publish ... ok
+test rejects_bad_layer_contract_markup_and_reserved_gallery_slug_atomically ... ok
+test public_filters_draft_gallery_and_disabled_hero ... ok
+test v1_import_keeps_composition_and_restart_rollback_restores_exact_archive ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/storage.rs (<target>/debug/build/brand-pilot/c590d949b95b4342/out/storage-c590d949b95b4342)
+
+running 6 tests
+test accepts_legacy_v1_and_preserves_unmatched_local_content_with_manual_count ... ok
+test preserves_unsupported_slots_and_rejects_unmapped_storage_in_supported_slots ... ok
+test rejects_duplicate_ids_aliases_orphan_assets_and_unreferenced_files ... ok
+test rejects_missing_bad_digest_and_invalid_webp_bytes ... ok
+test rejects_foreign_tenant_commit_and_template_scope ... ok
+test check_and_import_map_exact_aliases_to_verified_local_media ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+   Doc-tests brand_pilot
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

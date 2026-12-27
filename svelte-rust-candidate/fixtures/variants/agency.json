@@ -1,0 +1,228 @@
+{
+  "agencyProjects": [
+    {
+      "_id": "ag-proyek-ruang",
+      "slug": "ruang-sela",
+      "title": "Ruang Sela",
+      "client": "Koperasi Ruang Sela",
+      "category": "Identitas visual",
+      "cover": "",
+      "blurb": "Identitas untuk ruang baca yang berpindah dari satu kampung ke kampung lain.",
+      "brief": "Pengunjung perlu mengenali satu perpustakaan di enam lokasi yang berbeda. Materi harus bisa dicetak ulang di percetakan terdekat.",
+      "outcome": "Satu sistem tanda, kartu peminjaman, dan panduan cetak kini dipakai bersama oleh enam pengelola.",
+      "status": "delivered",
+      "publishedAt": 1714708800000,
+      "featured": true
+    },
+    {
+      "_id": "ag-proyek-lajur",
+      "slug": "lajur-pagi",
+      "title": "Lajur Pagi",
+      "client": "Kolektif Lajur",
+      "category": "Produk digital",
+      "cover": "",
+      "blurb": "Peta rute jalan kaki yang bisa dibaca di layar kecil sebelum matahari terbit.",
+      "brief": "Para pemandu membawa catatan rute sendiri. Kami menyusun legenda peta dan alur pilihan rute dari jarak serta tingkat kesulitan.",
+      "outcome": "Panduan rute bisa dibuka di ponsel dan dicetak sebagai lembar lipat.",
+      "status": "build",
+      "publishedAt": 1712102400000,
+      "featured": false
+    },
+    {
+      "slug": "rancangan-internal",
+      "title": "Konsep internal",
+      "client": "Studio contoh",
+      "category": "Sistem desain",
+      "cover": "",
+      "blurb": "Materi pra-rilis.",
+      "brief": "Isi draf.",
+      "outcome": "",
+      "status": "discovery",
+      "publishedAt": 0,
+      "featured": false
+    }
+  ],
+  "agencyClients": [
+    {
+      "_id": "ag-klien-ruang",
+      "name": "Koperasi Ruang Sela",
+      "industry": "Pendidikan",
+      "contact": "Kontak simulasi",
+      "email": "ruang@example.invalid",
+      "status": "active",
+      "startedAt": 1700000000000,
+      "notes": "CATATAN_KLIEN_PRIVAT"
+    }
+  ],
+  "agencyServices": [
+    {
+      "slug": "identitas-visual",
+      "name": "Identitas visual",
+      "blurb": "Strategi, tipografi, dan perangkat cetak yang dapat dirawat tim Anda sendiri.",
+      "priceLabel": "Sesuai lingkup",
+      "duration": "4–6 minggu",
+      "bullets": [
+        "Lokakarya bersama tim",
+        "Sistem visual dan pedoman pemakaian"
+      ],
+      "featured": true
+    }
+  ],
+  "agencyLeads": [
+    {
+      "name": "Pengirim simulasi",
+      "company": "Koperasi contoh",
+      "email": "lead@example.invalid",
+      "topic": "UPAYA_PRIVAT",
+      "source": "contact",
+      "status": "new",
+      "ts": 1714000000000
+    }
+  ],
+  "agencyArticles": [
+    {
+      "_id": "ag-tulisan-kertas",
+      "slug": "menguji-di-kertas",
+      "title": "Menguji di kertas bekas",
+      "excerpt": "Cara kami menemukan masalah kontras sebelum sebuah identitas sampai ke jalan.",
+      "body": "Untuk Ruang Sela, pengujian pertama memakai kertas fotokopi dan tinta satu warna.\n\nKami menggantung hasilnya di tiga ketinggian. Huruf yang terbaca di meja belum tentu terbaca saat orang berjalan. Hasil pengamatan itu mengubah ukuran judul dan jarak antarbaris.",
+      "category": "field-notes",
+      "author": "Tim Atelier",
+      "readMinutes": 2,
+      "publishedAt": 1714204800000
+    },
+    {
+      "slug": "proses-belum-terbit",
+      "title": "Catatan belum terbit",
+      "excerpt": "Pratinjau internal.",
+      "body": "DRAF_AGENSI_PRIVAT",
+      "category": "essay",
+      "author": "Editor simulasi",
+      "readMinutes": 1,
+      "publishedAt": 1714204800000,
+      "status": "draft"
+    }
+  ],
+  "agencyTeam": [
+    {
+      "name": "Ayu Utami",
+      "role": "Desainer grafis",
+      "bio": "Ayu bekerja dengan tipografi dan sistem informasi untuk ruang publik.",
+      "avatar": "",
+      "initials": "AU",
+      "location": "Bandung",
+      "order": 1
+    }
+  ],
+  "agencyComments": [
+    {
+      "postId": "ag-tulisan-kertas",
+      "postTitle": "Menguji di kertas bekas",
+      "author": "Pembaca simulasi",
+      "email": "reader@example.invalid",
+      "body": "KOMENTAR_TERTUNDA",
+      "status": "pending",
+      "ts": 1714300000000
+    }
+  ],
+  "agencySubscribers": [
+    {
+      "email": "subscriber@example.invalid",
+      "status": "confirmed",
+      "source": "fixture",
+      "ts": 1714300000000
+    }
+  ],
+  "agencyNewsletters": [
+    {
+      "subject": "Buletin internal",
+      "preheader": "Materi simulasi",
+      "body": "BULETIN_AGENSI_PRIVAT",
+      "status": "draft",
+      "sentAt": 0,
+      "recipients": 0,
+      "ts": 1714300000000
+    }
+  ],
+  "agencyAiConfig": [
+    {
+      "model": "local-fixture",
+      "tone": "singkat",
+      "temperature": 0.5,
+      "systemPrompt": "INSTRUKSI_PRIVAT",
+      "playgroundDraft": "",
+      "playgroundResponse": ""
+    }
+  ],
+  "pages": [],
+  "landingSections": [],
+  "siteSettings": [
+    {
+      "siteName": "Atelier Studio",
+      "tagline": "Identitas, sistem, dan ruang digital.",
+      "aboutHeadline": "Sebuah studio desain independen.",
+      "seoDescription": "Atelier Studio merancang identitas dan produk digital bersama tim kecil di Indonesia."
+    }
+  ],
+  "agencyProcessSteps": [
+    {
+      "_id": "ag-tahap-dengar",
+      "index": 1,
+      "phase": "Mendengar",
+      "blurb": "Kami memetakan kebutuhan pengguna bersama orang yang akan menjalankan sistemnya.",
+      "duration": "Pekan 1",
+      "deliverables": [
+        "Peta kebutuhan",
+        "Ringkasan arah kerja"
+      ],
+      "order": 1
+    },
+    {
+      "_id": "ag-tahap-rakit",
+      "index": 2,
+      "phase": "Merakit",
+      "blurb": "Dua arah desain dipertemukan dengan bahan dan batas penggunaan nyata.",
+      "duration": "Pekan 2–3",
+      "deliverables": [
+        "Prototipe",
+        "Catatan pengujian"
+      ],
+      "order": 2
+    },
+    {
+      "_id": "ag-tahap-serah",
+      "index": 3,
+      "phase": "Serah terima",
+      "blurb": "Tim Anda berlatih memakai perangkat dengan bahan produksinya sendiri.",
+      "duration": "Pekan 4",
+      "deliverables": [
+        "Berkas produksi",
+        "Panduan penggunaan"
+      ],
+      "order": 3
+    }
+  ],
+  "comment_threads": [
+    {
+      "tenantId": null,
+      "actorId": "visitor-fixture",
+      "targetKind": "portfolio",
+      "targetId": "ruang-sela",
+      "body": "Tanggapan simulasi",
+      "status": "pending",
+      "createdAt": 1714300000000,
+      "updatedAt": 1714300000000
+    }
+  ],
+  "notion_docs": [
+    {
+      "slug": "catatan-studio",
+      "kind": "page",
+      "data": {
+        "title": "Catatan simulasi",
+        "blocks": []
+      },
+      "updatedAt": 1714300000000
+    }
+  ]
+}

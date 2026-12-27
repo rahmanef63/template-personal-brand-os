@@ -1,0 +1,31 @@
+{
+  "commit": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+  "tree": "270047e800ccc49196ddaab6ee5251f12014bb6d",
+  "blobs": {
+    "convex/files.ts": "1006476e9c7e20fcebbbffbd3ac904d6d52bde95",
+    "convex/_shared/auth.ts": "4dde8e639fa64f384f0a57d0681ef7c541c63d5a",
+    "components/image-field.tsx": "e5bcb9b00d746ea9c697aac8828f4ac199a15853",
+    "components/image-picker/components/image-picker/UploadTab.tsx": "c4a83bb51f0dab5e9a7833edae538a2982ed9218",
+    "lib/optimize-image.ts": "9ea2a2e3d69bee061938dc9a49f9b7a78f4beb52",
+    "frontend/slices/admin/posts/PostEditorSidebar.tsx": "851e2998ad60b42e6a6fe1a0cc306bee71d035de",
+    "frontend/slices/admin/portfolio/PortfolioEditor.tsx": "628bc721e7fc14dc9590daa659a3e51b1e665f6a",
+    "frontend/slices/admin/settings/SiteSettingsForm.tsx": "fab3ef1301e383f081ae4cd96c4fc924d3e83393",
+    "convex/backup.ts": "eb14b195cfccab0dc53e6256cac80a8e2994f1c8",
+    "convex/schema.ts": "5858ad94f3a8051545722cae1ce824a33c240308",
+    "frontend/slices/blog/BlogDetail.tsx": "1c22ba5610f22f27ff02e96735ec8832568f1394",
+    "frontend/slices/_shared/landing/hero-layers-field.tsx": "581c445925dcc027ae96043cd63f5a3007279546"
+  },
+  "simulated": [
+    "getAuthUserId",
+    "storage",
+    "mutation",
+    "v.id"
+  ],
+  "checks": [
+    "Guest generate denied",
+    "Guest read denied",
+    "Signed-in generate",
+    "Signed-in read",
+    "Missing returns null"
+  ]
+}

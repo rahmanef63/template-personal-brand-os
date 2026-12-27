@@ -1,0 +1,957 @@
+{
+  "checks": [
+    "Alat luring menolak hash sumber yang salah, lalu menghasilkan lima WebP untuk 16 referensi.",
+    "Pemetaan manual dan daftar yang disediakan menghasilkan WebP yang sama tanpa permintaan jaringan.",
+    "Penolakan peran, template, versi, tenant, ID, alias, berkas dan konfirmasi tetap atomik.",
+    "Hanya 16 bidang gambar berubah. Empat tabel tambahan, video, satu gambar eksternal dan lapisan privat tetap terlindungi.",
+    "Dua proses terpisah menolak sesi, paket, v2 dan URL lintas tenant, termasuk setelah pemulihan byte yang sama.",
+    "Arsip v2, lima WebP dan delapan tangkapan layar identik di proses baru. Kedua rollback mengembalikan byte semula."
+  ],
+  "requests": [
+    {
+      "label": "Alat statis",
+      "status": 200
+    },
+    {
+      "label": "Pratinjau pemilik",
+      "status": 200
+    },
+    {
+      "label": "Paket manual",
+      "status": 200
+    },
+    {
+      "label": "Tamu mengimpor paket",
+      "status": 401
+    },
+    {
+      "label": "Editor mengimpor paket",
+      "status": 403
+    },
+    {
+      "label": "Editor memeriksa paket pemilik",
+      "status": 403
+    },
+    {
+      "label": "Impor melalui Agency",
+      "status": 422
+    },
+    {
+      "label": "Konfirmasi tidak ada",
+      "status": 422
+    },
+    {
+      "label": "Revisi sudah berubah",
+      "status": 409
+    },
+    {
+      "label": "File tidak lengkap",
+      "status": 422
+    },
+    {
+      "label": "WebP valid tertukar",
+      "status": 422
+    },
+    {
+      "label": "ID ganda",
+      "status": 422
+    },
+    {
+      "label": "Alias ganda",
+      "status": 422
+    },
+    {
+      "label": "Tenant lapisan berbeda",
+      "status": 422
+    },
+    {
+      "label": "Commit sumber salah",
+      "status": 422
+    },
+    {
+      "label": "URL Convex tanpa pasangan",
+      "status": 422
+    },
+    {
+      "label": "storage: tanpa pasangan",
+      "status": 422
+    },
+    {
+      "label": "Jalur tenant lain",
+      "status": 422
+    },
+    {
+      "label": "Pemilik membaca sample-1",
+      "status": 200
+    },
+    {
+      "label": "Tamu membaca sample-1",
+      "status": 200
+    },
+    {
+      "label": "Pemilik membaca sample-2",
+      "status": 200
+    },
+    {
+      "label": "Tamu membaca sample-2",
+      "status": 200
+    },
+    {
+      "label": "Pemilik membaca sample-3",
+      "status": 200
+    },
+    {
+      "label": "Tamu membaca sample-3",
+      "status": 200
+    },
+    {
+      "label": "Pemilik membaca sample-4",
+      "status": 200
+    },
+    {
+      "label": "Tamu membaca sample-4",
+      "status": 200
+    },
+    {
+      "label": "Pemilik membaca sample-5",
+      "status": 200
+    },
+    {
+      "label": "Tamu membaca sample-5",
+      "status": 404
+    },
+    {
+      "label": "Editor membaca lapisan nonaktif",
+      "status": 404
+    },
+    {
+      "label": "Paket A di B · check",
+      "status": 422
+    },
+    {
+      "label": "Arsip v2 A di B · check",
+      "status": 422
+    },
+    {
+      "label": "Paket A di B · import",
+      "status": 422
+    },
+    {
+      "label": "Arsip v2 A di B · import",
+      "status": 422
+    },
+    {
+      "label": "Pemilik B membuka URL A",
+      "status": 404
+    },
+    {
+      "label": "Sesi A di B",
+      "status": 401
+    },
+    {
+      "label": "B memulihkan salinan sintetis sendiri",
+      "status": 200
+    },
+    {
+      "label": "B memiliki byte yang sama tetapi URL A ditolak",
+      "status": 404
+    },
+    {
+      "label": "A tidak dapat membaca URL B",
+      "status": 404
+    },
+    {
+      "label": "Lapisan privat setelah pemulihan",
+      "status": 404
+    },
+    {
+      "label": "Pulih · sample-1",
+      "status": 200
+    },
+    {
+      "label": "Pulih · sample-2",
+      "status": 200
+    },
+    {
+      "label": "Pulih · sample-3",
+      "status": 200
+    },
+    {
+      "label": "Pulih · sample-4",
+      "status": 200
+    },
+    {
+      "label": "Pulih · sample-5",
+      "status": 200
+    },
+    {
+      "label": "URL setelah rollback v2",
+      "status": 404
+    },
+    {
+      "label": "Galeri setelah rollback v1",
+      "status": 404
+    },
+    {
+      "label": "Aset privat setelah rollback v1",
+      "status": 404
+    }
+  ],
+  "layouts": [
+    {
+      "stage": "Siap",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "stage": "Siap",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "stage": "Siap",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "stage": "Siap",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "stage": "Siap",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "stage": "Siap",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "stage": "Konfirmasi",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "stage": "Konfirmasi",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=a",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=a",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=a",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=a",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=a",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=a",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=b",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=b",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=b",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=b",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=b",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "stage": "/os/personal-brand-os?variant=b",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "stage": "/koleksi",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "stage": "/koleksi",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "stage": "/koleksi",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "stage": "/koleksi",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "stage": "/koleksi",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "stage": "/koleksi",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "stage": "/about",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "stage": "/about",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "stage": "/about",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "stage": "/about",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "stage": "/about",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "stage": "/about",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "stage": "/blog/mulai-dari-percakapan",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "stage": "/blog/mulai-dari-percakapan",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "stage": "/blog/mulai-dari-percakapan",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "stage": "/blog/mulai-dari-percakapan",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "stage": "/blog/mulai-dari-percakapan",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "stage": "/blog/mulai-dari-percakapan",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    }
+  ],
+  "audits": [
+    {
+      "label": "Alat sebelum memilih data",
+      "violations": [],
+      "passed": 18,
+      "manual": []
+    },
+    {
+      "label": "Siap 320 px dan huruf 200%",
+      "violations": [],
+      "passed": 25,
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "Siap desktop",
+      "violations": [],
+      "passed": 25,
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "/os/personal-brand-os?variant=a · 320 huruf 200%",
+      "violations": [],
+      "passed": 24,
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "/os/personal-brand-os?variant=a · 1280",
+      "violations": [],
+      "passed": 23,
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "/os/personal-brand-os?variant=b · 320 huruf 200%",
+      "violations": [],
+      "passed": 24,
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "/os/personal-brand-os?variant=b · 1280",
+      "violations": [],
+      "passed": 23,
+      "manual": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "/koleksi · 320 huruf 200%",
+      "violations": [],
+      "passed": 20,
+      "manual": []
+    },
+    {
+      "label": "/koleksi · 1280",
+      "violations": [],
+      "passed": 19,
+      "manual": []
+    },
+    {
+      "label": "/about · 320 huruf 200%",
+      "violations": [],
+      "passed": 19,
+      "manual": []
+    },
+    {
+      "label": "/about · 1280",
+      "violations": [],
+      "passed": 18,
+      "manual": []
+    },
+    {
+      "label": "/blog/mulai-dari-percakapan · 320 huruf 200%",
+      "violations": [],
+      "passed": 19,
+      "manual": []
+    },
+    {
+      "label": "/blog/mulai-dari-percakapan · 1280",
+      "violations": [],
+      "passed": 18,
+      "manual": []
+    }
+  ],
+  "shots": [
+    {
+      "key": "tool1280",
+      "file": "tool1280.jpg",
+      "sha256": "58907affbf5755f9a808165227187a7f0b156d6b7716d3e37b2d22c837a941bc"
+    },
+    {
+      "file": "tool-result.jpg",
+      "sha256": "94052772e574d6ccaa5d21b0c6b12753a3fb8ac5a9ea678368972281668c8a11",
+      "key": "tool-result"
+    },
+    {
+      "key": "tool-ready1280",
+      "file": "tool-ready1280.jpg",
+      "sha256": "3b68fef3c0b4854d97a82043b12d93acc6da1b4f868390bc92b2dd153844a5fd"
+    },
+    {
+      "key": "tool-ready390",
+      "file": "tool-ready390.jpg",
+      "sha256": "0ac420de4dbf08eae0c770cc1a6cca2bdaf0ea66fba66ebc735ee7d3c7bb8f1b"
+    },
+    {
+      "file": "check.jpg",
+      "sha256": "773557f432e1bcaaf3a9c9f9b5d8960171a6bb53593d6c17a342e146dacaac9c",
+      "key": "check"
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "recovery": {
+    "bytes": 141516,
+    "exported": "8bbb95a513bb4c83901e587dd7a807ef35e0162e5a4d60e09418acf1602e21bb",
+    "restored": "8bbb95a513bb4c83901e587dd7a807ef35e0162e5a4d60e09418acf1602e21bb",
+    "initial": "05587a034c5b23f43cd6408cd40da06dd4d27be24522abf658e28b9449dad093",
+    "rolled": "05587a034c5b23f43cd6408cd40da06dd4d27be24522abf658e28b9449dad093",
+    "sourceInitial": "05587a034c5b23f43cd6408cd40da06dd4d27be24522abf658e28b9449dad093",
+    "rolledSource": "05587a034c5b23f43cd6408cd40da06dd4d27be24522abf658e28b9449dad093",
+    "tables": [
+      {
+        "name": "chatMessages",
+        "rows": 1,
+        "sha256": "4ef9ded0f8e9f84da462f7e84d65834e1621ee6180eb8529d9761d47077db964"
+      },
+      {
+        "name": "chatSessions",
+        "rows": 1,
+        "sha256": "d945824f55b27d83d8a57c48bbf9f9d36d75d59c9de8499a10c5f0f5559741f3"
+      },
+      {
+        "name": "comments",
+        "rows": 1,
+        "sha256": "54da2d00e39fba49296568766749198cadd41f73abb8f433bb1c1c0a52c230c7"
+      },
+      {
+        "name": "landingSections",
+        "rows": 1,
+        "sha256": "adc881bef6661ebc3712664f8d5b4423a8e437e18e2ee26a77cca86f924e7be4"
+      },
+      {
+        "name": "leads",
+        "rows": 1,
+        "sha256": "947eb9d80a5d9f7ab6601d680717a612dae6a68a76f15ae0c60719d4c7a47f49"
+      },
+      {
+        "name": "notion_docs",
+        "rows": 2,
+        "sha256": "d21fb872b8013f24a2fe968f7693c79e66d2ddf82b7dc2bdfcc96fc68a78a451"
+      },
+      {
+        "name": "pages",
+        "rows": 2,
+        "sha256": "476f4198d3a872fc486123acb8d7da241b46cba266e562ff3135f9c859f61637"
+      },
+      {
+        "name": "paymentOrders",
+        "rows": 1,
+        "sha256": "f589ba1f1a7291fa9128a53fa70e3d980ca600e9f4814742c23850e36ebf17b4"
+      },
+      {
+        "name": "paymentWebhookEvents",
+        "rows": 1,
+        "sha256": "e7367683856c4b8fb3ac5b3807f5df7c6d810b3cb7d8cfbdd1eed56c3912ee1f"
+      },
+      {
+        "name": "pbOrders",
+        "rows": 1,
+        "sha256": "691e12739243ac4c21909cabb612c3c7a9fd03442f77dfb2f1962e683ce07a75"
+      },
+      {
+        "name": "portfolio",
+        "rows": 3,
+        "sha256": "5a1f7a3c812d4c3f1eb57c6a1a35e702f916de4ced6ce9cee94680dd5ac6ecc4"
+      },
+      {
+        "name": "posts",
+        "rows": 4,
+        "sha256": "52875196cbb4937d826e9f8838dbc0606b30ccc1fa7d2c04c4a37a536c5b6051"
+      },
+      {
+        "name": "resources",
+        "rows": 2,
+        "sha256": "3ad2f9abd2a58738794924615444c529b544d0d6140f79f12b689b7499867066"
+      },
+      {
+        "name": "services",
+        "rows": 3,
+        "sha256": "af17f9dcf227b0062257fb67c0ea76fe25b2d5da5921dceaf399139f01bfa650"
+      },
+      {
+        "name": "siteSettings",
+        "rows": 1,
+        "sha256": "2c14841fc2cfe48ea3a90721b35d5c968be42ea339a5ab77c55bb6c4b7927bfc"
+      },
+      {
+        "name": "subscribers",
+        "rows": 1,
+        "sha256": "368e18270de2b7a46861845e23a6184961dce921c41e6006f24d800956b95607"
+      }
+    ],
+    "mapped": [
+      {
+        "path": "posts[0].cover",
+        "id": "sample-1"
+      },
+      {
+        "path": "posts[1].cover",
+        "id": "sample-2"
+      },
+      {
+        "path": "posts[2].cover",
+        "id": "sample-2"
+      },
+      {
+        "path": "portfolio[0].cover",
+        "id": "sample-1"
+      },
+      {
+        "path": "siteSettings[0].logoUrl",
+        "id": "sample-4"
+      },
+      {
+        "path": "siteSettings[0].profileImageUrl",
+        "id": "sample-2"
+      },
+      {
+        "path": "siteSettings[0].faviconUrl",
+        "id": "sample-4"
+      },
+      {
+        "path": "landingSections[0].data.imageUrl",
+        "id": "sample-1"
+      },
+      {
+        "path": "landingSections[0].data.bgImageUrl",
+        "id": "sample-4"
+      },
+      {
+        "path": "landingSections[0].data.layers[0].url",
+        "id": "sample-3"
+      },
+      {
+        "path": "landingSections[0].data.layers[1].url",
+        "id": "sample-5"
+      },
+      {
+        "path": "pages[1].data.sections[0].bgImageUrl",
+        "id": "sample-4"
+      },
+      {
+        "path": "pages[1].data.sections[0].layers[0].url",
+        "id": "sample-3"
+      },
+      {
+        "path": "pages[1].data.blocks[1].images[0].src",
+        "id": "sample-3"
+      },
+      {
+        "path": "pages[1].data.blocks[1].images[1].src",
+        "id": "sample-2"
+      },
+      {
+        "path": "pages[1].data.blocks[1].images[2].src",
+        "id": "sample-1"
+      }
+    ],
+    "manual": "https://example.invalid/gambar-yang-belum-tersedia.webp",
+    "video": "https://example.invalid/catatan-cetak.mp4"
+  },
+  "chromium": "156.0.8078.79",
+  "toolSha256": "007a2bd51ada1ee76291042842d5c21907d6a5c1a54938790b415ff2854fb33d",
+  "snapshotSha256": "caeb3aae268ed8dda6597e8dae4dd7a616871092ad7fcee212ca2f627d66eb98",
+  "images": [
+    {
+      "id": "sample-1",
+      "type": "image/png",
+      "input": 49295,
+      "sourceSha256": "75c77bd6d7de7afac6961c88152359ba3f6d8cde70d3cf66bc29e7a0040ef97e",
+      "bytes": 12398,
+      "sha256": "c793d5628b0a70bd3c2978f8be57a8136055037daa052a7c6304e6f18e02cef0"
+    },
+    {
+      "id": "sample-2",
+      "type": "image/jpeg",
+      "input": 28664,
+      "sourceSha256": "c87f9b5e8bc535989953ea1691c41c1afd220c076c4924fe79dc43b6c5472b40",
+      "bytes": 19190,
+      "sha256": "1b7ef1baebca95c612eb99367baf40d1f55e984407c86e53133c179b1ae45231"
+    },
+    {
+      "id": "sample-3",
+      "type": "image/webp",
+      "input": 10108,
+      "sourceSha256": "38da598710199cb50d6e6f64209d28c0a42f6087e1437717b410be93d025acb9",
+      "bytes": 10108,
+      "sha256": "38da598710199cb50d6e6f64209d28c0a42f6087e1437717b410be93d025acb9"
+    },
+    {
+      "id": "sample-4",
+      "type": "image/png",
+      "input": 44775,
+      "sourceSha256": "18b6f8b878ab34d6863678de610d0b80227fedef051e27cd0d41d21c97a32eb5",
+      "bytes": 14262,
+      "sha256": "ca39df445fb910c9d05d0ae82de46d3c0bf3b578abdb4d201e2bff667c58a8ba"
+    },
+    {
+      "id": "sample-5",
+      "type": "image/webp",
+      "input": 9416,
+      "sourceSha256": "ec89320955ce0a98398d31df47e3a74a8ce5742332d6d1f0c75335b7c239ff14",
+      "bytes": 9416,
+      "sha256": "ec89320955ce0a98398d31df47e3a74a8ce5742332d6d1f0c75335b7c239ff14"
+    }
+  ],
+  "bundle": {
+    "bytes": 140479,
+    "sha256": "5d5b4e1b829de69b74ea63b68a843644b6eb2fca7426e3a9882b055f82a27a95"
+  },
+  "preview": {
+    "assets": 5,
+    "counts": {
+      "chatMessages": 1,
+      "chatSessions": 1,
+      "comments": 1,
+      "landingSections": 1,
+      "leads": 1,
+      "pages": 2,
+      "portfolio": 3,
+      "posts": 4,
+      "resources": 2,
+      "services": 3,
+      "siteSettings": 1,
+      "subscribers": 1
+    },
+    "images": 5,
+    "legacy": true,
+    "manual": [
+      "pbOrders",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ],
+    "manualImages": 1,
+    "mapped": 16,
+    "ok": true,
+    "records": 21,
+    "revision": 1,
+    "storageFormat": "pb-assets-1",
+    "tables": 12,
+    "templateId": "personal-brand-os"
+  },
+  "toolRequests": [],
+  "after": [
+    {
+      "key": "home1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/os/personal-brand-os?variant=a",
+      "status": 200,
+      "sha256": "7962b9f9dda9b4805b74b3d94e785d970859d987349a4bd81b6e4a76822ac93a",
+      "file": "after-home1280.jpg",
+      "images": 4
+    },
+    {
+      "key": "home390",
+      "width": 390,
+      "height": 844,
+      "route": "/os/personal-brand-os?variant=a",
+      "status": 200,
+      "sha256": "e3842f926b87e908290a74b70220d94c4a73c23f5cdb2df60b5a0ebc314a4d79",
+      "file": "after-home390.jpg",
+      "images": 4
+    },
+    {
+      "key": "koleksi1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/koleksi",
+      "status": 200,
+      "sha256": "7aa78fac3e5447a31c5f4cfb4000351df1aa93e38182666cfd8e132342e3d016",
+      "file": "after-koleksi1280.jpg",
+      "images": 5
+    },
+    {
+      "key": "koleksi390",
+      "width": 390,
+      "height": 844,
+      "route": "/koleksi",
+      "status": 200,
+      "sha256": "95f4d9b4ea486780cc0d59fa4a47e890521c90bd88b38cd1fd7b6b7848b764a9",
+      "file": "after-koleksi390.jpg",
+      "images": 5
+    },
+    {
+      "key": "about1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/about",
+      "status": 200,
+      "sha256": "35b236c04354cf25f30775c7df824a8aa0319d300afe46c97c88318259e993e9",
+      "file": "after-about1280.jpg",
+      "images": 2
+    },
+    {
+      "key": "about390",
+      "width": 390,
+      "height": 844,
+      "route": "/about",
+      "status": 200,
+      "sha256": "e2813ba085644ffe53623a3134f8c9bcc8cd615a51e8cc4eebae3269f87eb8e1",
+      "file": "after-about390.jpg",
+      "images": 2
+    },
+    {
+      "key": "post1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/blog/mulai-dari-percakapan",
+      "status": 200,
+      "sha256": "e093f7361b870afe3c74a2c70605290b817fce7da12c934bfd5048ad12608546",
+      "file": "after-post1280.jpg",
+      "images": 2
+    },
+    {
+      "key": "post390",
+      "width": 390,
+      "height": 844,
+      "route": "/blog/mulai-dari-percakapan",
+      "status": 200,
+      "sha256": "c617350001afa59cbf7a555ae22b39facd19f3ca2e27829f671193608b467a25",
+      "file": "after-post390.jpg",
+      "images": 2
+    }
+  ],
+  "restored": [
+    {
+      "key": "home1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/os/personal-brand-os?variant=a",
+      "status": 200,
+      "sha256": "7962b9f9dda9b4805b74b3d94e785d970859d987349a4bd81b6e4a76822ac93a",
+      "file": "restored-home1280.jpg",
+      "images": 4
+    },
+    {
+      "key": "home390",
+      "width": 390,
+      "height": 844,
+      "route": "/os/personal-brand-os?variant=a",
+      "status": 200,
+      "sha256": "e3842f926b87e908290a74b70220d94c4a73c23f5cdb2df60b5a0ebc314a4d79",
+      "file": "restored-home390.jpg",
+      "images": 4
+    },
+    {
+      "key": "koleksi1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/koleksi",
+      "status": 200,
+      "sha256": "7aa78fac3e5447a31c5f4cfb4000351df1aa93e38182666cfd8e132342e3d016",
+      "file": "restored-koleksi1280.jpg",
+      "images": 5
+    },
+    {
+      "key": "koleksi390",
+      "width": 390,
+      "height": 844,
+      "route": "/koleksi",
+      "status": 200,
+      "sha256": "95f4d9b4ea486780cc0d59fa4a47e890521c90bd88b38cd1fd7b6b7848b764a9",
+      "file": "restored-koleksi390.jpg",
+      "images": 5
+    },
+    {
+      "key": "about1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/about",
+      "status": 200,
+      "sha256": "35b236c04354cf25f30775c7df824a8aa0319d300afe46c97c88318259e993e9",
+      "file": "restored-about1280.jpg",
+      "images": 2
+    },
+    {
+      "key": "about390",
+      "width": 390,
+      "height": 844,
+      "route": "/about",
+      "status": 200,
+      "sha256": "e2813ba085644ffe53623a3134f8c9bcc8cd615a51e8cc4eebae3269f87eb8e1",
+      "file": "restored-about390.jpg",
+      "images": 2
+    },
+    {
+      "key": "post1280",
+      "width": 1280,
+      "height": 900,
+      "route": "/blog/mulai-dari-percakapan",
+      "status": 200,
+      "sha256": "e093f7361b870afe3c74a2c70605290b817fce7da12c934bfd5048ad12608546",
+      "file": "restored-post1280.jpg",
+      "images": 2
+    },
+    {
+      "key": "post390",
+      "width": 390,
+      "height": 844,
+      "route": "/blog/mulai-dari-percakapan",
+      "status": 200,
+      "sha256": "c617350001afa59cbf7a555ae22b39facd19f3ca2e27829f671193608b467a25",
+      "file": "restored-post390.jpg",
+      "images": 2
+    }
+  ]
+}

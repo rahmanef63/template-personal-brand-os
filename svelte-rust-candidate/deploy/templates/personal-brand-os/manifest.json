@@ -1,0 +1,49 @@
+{
+  "slug": "personal-brand-os",
+  "title": "Personal Brand OS",
+  "sourceRepo": "https://github.com/rahmanef63/template-personal-brand-os",
+  "sourceCommit": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+  "proposedTargetBranch": "staging",
+  "starterLineage": {
+    "repo": "https://github.com/rahmanef63/template-svelte-rust-starter",
+    "commit": "8ca1be2550b7b9fbfb7f972d8bcaa5c8794cd70d"
+  },
+  "portalListed": true,
+  "legacyLiveDemoSeparate": "https://personal-brand-os-ten.vercel.app",
+  "runtimeRequirements": {
+    "rustBackend": "brand-pilot",
+    "systemLibs": [
+      "libwebp7"
+    ],
+    "node": ">=26.0.0",
+    "bun": "1.5.0",
+    "singleTemplateEnv": "PILOT_TEMPLATE=personal-brand-os"
+  },
+  "schemaTables": {
+    "v1Count": 12,
+    "uncoveredCount": 4,
+    "v2TotalCount": 16,
+    "v1Tables": [
+      "posts",
+      "portfolio",
+      "services",
+      "resources",
+      "leads",
+      "comments",
+      "subscribers",
+      "chatSessions",
+      "chatMessages",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncoveredTables": [
+      "pbOrders",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ]
+  },
+  "paymentFeature": true,
+  "releaseState": "local-staging-prep-only"
+}

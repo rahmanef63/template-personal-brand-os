@@ -1,0 +1,19 @@
+$ node tests/media.mjs
+PASS Berkas rusak, SVG dan gambar di atas batas ditolak tanpa perubahan.
+PASS Pratinjau, urungkan, kegagalan 503 dan simpan ulang sampul jurnal.
+PASS Sampul karya, foto profil, logo transparan dan ikon disimpan.
+PASS Seluruh isi 16 tabel selain lima bidang media tetap identik saat unggah.
+PASS Tamu melihat tiga halaman terbit dengan lima gambar yang identik dengan arsip WebP.
+PASS Dua server tenant terpisah, sesi silang, URL silang, unggah dan impor asing ditolak.
+PASS Unduhan dan pemulihan di server baru cocok byte demi byte. Rollback mencabut kelima URL.
+PASS Berkas draf hanya terlihat dalam sesi editorial.
+{
+  tables: 16,
+  rows: 25,
+  size: 264099,
+  exported: 'bd3838addce49a0b0e2b98c9e5c6e61da2c0394d490337228ed0d01ad8ea3951',
+  restored: 'bd3838addce49a0b0e2b98c9e5c6e61da2c0394d490337228ed0d01ad8ea3951',
+  initial: '761b944dcc75815ac39d884d2e4a016dd067a52d949cc7ad292b6c7f8afac088',
+  rolledBack: '761b944dcc75815ac39d884d2e4a016dd067a52d949cc7ad292b6c7f8afac088',
+  imagesAfterRollback: 0
+}

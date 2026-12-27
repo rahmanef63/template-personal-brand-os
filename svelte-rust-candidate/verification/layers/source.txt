@@ -1,0 +1,5 @@
+$ node tests/layers-source.mjs ../scratch/sources/personal-brand-os
+(node:43902) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS 20 upstream behavior checks, 28 exact presets, 20 source associations, 25 pinned blobs
+PASS 5 source-to-candidate checks

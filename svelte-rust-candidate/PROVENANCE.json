@@ -1,0 +1,275 @@
+{
+  "stage": "Eight isolated local prototypes. Release on hold.",
+  "upstreamOwner": "rahmanef63",
+  "publicOnly": true,
+  "brand": {
+    "id": "1256521855",
+    "repo": "template-personal-brand-os",
+    "branch": "main",
+    "head": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+    "files": [
+      {
+        "path": "README.md",
+        "blob": "6c4155be4d63b6973db9312d78208dd5e327a689"
+      },
+      {
+        "path": "package.json",
+        "blob": "1d2f46d44b8c0eb72e4b77e5a5b8cc3e5983c282"
+      },
+      {
+        "path": "convex/backup.ts",
+        "blob": "eb14b195cfccab0dc53e6256cac80a8e2994f1c8"
+      },
+      {
+        "path": "convex/schema.ts",
+        "blob": "5858ad94f3a8051545722cae1ce824a33c240308"
+      },
+      {
+        "path": "convex/posts.ts",
+        "blob": "e820a0574e06d306d63abc4e0294db2924505631"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "blob": "d751541f9e86241144777d720f39c53d49d0ab70"
+      },
+      {
+        "path": "docs/CORE-ADOPTION.md",
+        "blob": "86d120b75db19bf675ec777370a637b72f4a6f5d"
+      },
+      {
+        "path": "version.json",
+        "blob": "5786fea7e1d766075bd7bd8f92a7ef2685b574cd"
+      },
+      {
+        "path": "convex/settings.ts",
+        "blob": "a063ee75ce8fba335d00b1561a775af99406bed7"
+      },
+      {
+        "path": "convex/setup.ts",
+        "blob": "57c4498a3aa079c4d8b127e21a0806e6ee0f96df"
+      },
+      {
+        "path": "convex/update.ts",
+        "blob": "460779e8c05c00e7d10b46114a74d9d0ca707d0e"
+      },
+      {
+        "path": "convex/_shared/auth.ts",
+        "blob": "4dde8e639fa64f384f0a57d0681ef7c541c63d5a"
+      },
+      {
+        "path": "app/robots.ts",
+        "blob": "b3f2517d828a5c489258fcbe018dc9eb2ffdc5b7"
+      },
+      {
+        "path": "app/sitemap.ts",
+        "blob": "327f0d0438f85e1fe84801310b074f713fdbed69"
+      },
+      {
+        "path": "lib/headless-core/version.ts",
+        "blob": "c8ef5c29f2644ac1e6a7c8e91e90e032465a474c"
+      },
+      {
+        "path": "lib/headless-core/settings.ts",
+        "blob": "8c3649b7386b90f41e3d7147d0ef28996fd8f54b"
+      },
+      {
+        "path": "convex/leads.ts",
+        "blob": "7565050fad565c4e1d84a424652fdf7ed4da11cc"
+      },
+      {
+        "path": "convex/subscribers.ts",
+        "blob": "3e89b153dfd11df7f869c2a0b23903d2f8bd8ecc"
+      },
+      {
+        "path": "convex/portfolio.ts",
+        "blob": "77df53005cf14884bb13ef947671782602231c5a"
+      },
+      {
+        "path": "convex/services.ts",
+        "blob": "24be665ab2997d5c313a1978d258368c1944400f"
+      },
+      {
+        "path": "convex/resources.ts",
+        "blob": "136352f56f28a957bc7f889e14f42a269bcb69e3"
+      },
+      {
+        "path": "convex/comments.ts",
+        "blob": "ad7301b159a3da2f5a549a959674fa5319e804a6"
+      },
+      {
+        "path": "convex/pages.ts",
+        "blob": "a0c5b972411107eff7df14b37e5aa0cdb07f1121"
+      },
+      {
+        "path": "convex/landing.ts",
+        "blob": "fea12b50900261effdabb55b46e363ec538974e9"
+      },
+      {
+        "path": "convex/users.ts",
+        "blob": "c8eed886797a0b8dff2ef65d7c12193671a34c44"
+      },
+      {
+        "path": "convex/checkout.ts",
+        "blob": "35cd3f7bc2f6de3beb56e4dc6b75ef36d121f746"
+      }
+    ]
+  },
+  "scopes": "src/lib/scopes.json",
+  "starter": {
+    "repo": "template-svelte-rust-starter",
+    "head": "8ca1be2550b7b9fbfb7f972d8bcaa5c8794cd70d",
+    "profile": "Standalone reduced candidate using the app shell, Rust lock and compatible Bun toolchain. No existing starter or consumer working tree is a patch target.",
+    "files": {
+      "src/app.html": "22a818a5e4728ea0792a95ecc0a37a12c5d50f29",
+      "backend/Cargo.lock": "7172995ad93b04082238e78c9af7418fd57f0861",
+      "bun.lock": "761f812188ba6bae5fed234fabfd58190b762571",
+      "LICENSE": "27814b414c1c2fdc755b4b931c164c4399d86715",
+      "vite.config.ts": "78c48d71d89b847a233ac54f70846b004d546eda"
+    },
+    "tree": "ce8107a67f9884b8c0a76a2903ce574f88ac840b"
+  },
+  "portal": {
+    "id": "1275662627",
+    "repo": "templates-portal",
+    "branch": "main",
+    "head": "aa5a91bb711954389acca6a4f4e64fbddc76e9f1",
+    "files": {
+      "data/templates.ts": "b5d6e59dd3911b108329f01168d2f78c329755c2",
+      "app/brand-kit/page.tsx": "395220f84dabd6f870c099f03ee538bb35f5edf5"
+    },
+    "tree": "e3e42f36adb9ad84de57e556276c3e8954321ae1"
+  },
+  "design": {
+    "repo": "vea",
+    "head": "2091193ba598a066c984eefb87d586c738c826b3",
+    "path": "skills/vea-design-ui/SKILL.md",
+    "blob": "e0176567b1510c619171085300868310e6d95888",
+    "codeFrontend": {
+      "path": "skills/vea-code-frontend/SKILL.md",
+      "blob": "00cb2cce5b6d38f24b40c41113ab1917a6942d28"
+    },
+    "tree": "c15a169e95d7c83f42261078b800e2a503dace42"
+  },
+  "pilot": {
+    "sha256": "860e9c173dcd0c6694597054bd0f85b448fef5e6958fbc2895f1efde4a8b1c32",
+    "bytes": 181661,
+    "members": 23,
+    "patch": "1531b2ba1c6b09b7772e720e1307eb0397fd78afe5e081c8a33e3b74458c83b6",
+    "files": 63
+  },
+  "profiles": {
+    "personal-brand-os": {
+      "repo": "template-personal-brand-os",
+      "commit": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+      "tree": "270047e800ccc49196ddaab6ee5251f12014bb6d",
+      "schema": "5858ad94f3a8051545722cae1ce824a33c240308",
+      "backup": "eb14b195cfccab0dc53e6256cac80a8e2994f1c8",
+      "readme": "6c4155be4d63b6973db9312d78208dd5e327a689",
+      "v1": 12,
+      "v2": 16,
+      "licenseFile": true
+    },
+    "riset-kit": {
+      "repo": "template-riset-kit",
+      "commit": "28df5e436823b8a1920fb46f4331b281b2e154b2",
+      "tree": "4269d0d568e734b41da04e556fce88dc6d7a5444",
+      "schema": "cceeef05df1a2aba3cb3c6f5c1ccd3bb89af90d3",
+      "backup": "585a2342cadba76aa852b2fd3d90bc79dde920c0",
+      "readme": "a07445699fb1efbc972c67e419ff1b45629b78fd",
+      "v1": 11,
+      "v2": 19,
+      "licenseFile": false
+    },
+    "wirausaha-os": {
+      "repo": "template-wirausaha-os",
+      "commit": "0d923daabf0bcdee3e22cf3048bcc2a03f7e6f1e",
+      "tree": "b590ab79d555203a45c83cf509937af328fa2588",
+      "schema": "39fc426961e04ab609cf36f3264c96cc76af6c5e",
+      "backup": "22c8193941ce83b1f958dab0f7e1e833f5bc6d08",
+      "readme": "14f984a66312eb3c114cdc4874d98b71b1d510d6",
+      "v1": 15,
+      "v2": 21,
+      "licenseFile": false,
+      "hero": {
+        "from": "public/hero.webp",
+        "to": "static/media/wirausaha-os.webp",
+        "sha256": "cce842a9a86174f274cadc711ca1dcc551ce71cefc38c6f2f04cb7857e1050f1"
+      }
+    },
+    "konsultan-os": {
+      "repo": "template-konsultan-os",
+      "commit": "fb4fbbadbc700e8cf1256e37319dc81cb3d751fc",
+      "tree": "d1c1cbf733acd35ae44717c4590214a0a9438eac",
+      "schema": "bae8bcb717a4a2c3da49164057b92592b939bc19",
+      "backup": "82a4d38de688e2b29e2566cc0e43748063511ddf",
+      "readme": "7e2dcdc0df34c1a62d71e0b5a6f6fe17641c6515",
+      "v1": 11,
+      "v2": 18,
+      "licenseFile": false,
+      "hero": {
+        "from": "public/hero.webp",
+        "to": "static/media/konsultan-os.webp",
+        "sha256": "96cd0f2f67b8225f58630e656f56e05acd54249fdba425995ede75e97cc54909"
+      }
+    },
+    "agency-studio-os": {
+      "repo": "template-agency-studio-os",
+      "commit": "6c55123f8bb4cf4f17f8a8c902d8f56221fa1966",
+      "tree": "509810ad3b183a0b01a889bc1d65559b3d9c5376",
+      "schema": "918c868209bb882371a9bb1c1dfa187db9d8e0d7",
+      "backup": "602832b8408dbc587569b3215116b19b0b71d2d4",
+      "readme": "04a02544a9ed16bd43df76f05fb15d158271f512",
+      "v1": 13,
+      "v2": 16,
+      "licenseFile": false,
+      "hero": {
+        "from": "public/hero.webp",
+        "to": "static/studios/agency.webp",
+        "sha256": "be0a25144f29af4044b78d0d31c26411d27455dd3755477cefaf645519f25db4"
+      }
+    },
+    "kreator-studio-os": {
+      "repo": "template-kreator-studio-os",
+      "commit": "3c314e62a5883ef8c17fea033cf2e30b2b487223",
+      "tree": "26d4b4fb954257db775ecd48f447c48dd75caa11",
+      "schema": "97c6568e70859735b2a87ba87a194ec11e705c81",
+      "backup": "93f24a2c0ec4e6ec40b3f71462fa13a554fd6659",
+      "readme": "2dda6f33b470995fa9a037a51748c0d80c52827c",
+      "v1": 19,
+      "v2": 27,
+      "licenseFile": false,
+      "hero": {
+        "from": "public/hero.webp",
+        "to": "static/studios/kreator.webp",
+        "sha256": "71d124ce31d65444276a620304e270fe57761163d4dbec5e7fd627a3bc4f408a"
+      }
+    },
+    "saas-marketing-os": {
+      "repo": "template-saas-marketing-os",
+      "commit": "1406f247cb1ea865cfbdbc11fa31fa93a22c1a20",
+      "tree": "7d37556ff717f5bbf1f6279d817881a7a266540d",
+      "schema": "66bb692424c0ae714267454d55f9fcf4f902b561",
+      "backup": "be3e15124266d18ab6c609cf59156a53d37658b0",
+      "readme": "238cac35b0def8d88592a7d1e098426c25df288d",
+      "v1": 12,
+      "v2": 19,
+      "licenseFile": false,
+      "hero": {
+        "from": "public/hero.webp",
+        "to": "static/media/saas-marketing-os.webp",
+        "sha256": "577f33bbfe2f687b0e483f857f17155538f83c5439ba1ca7bb00e60d210c46c1"
+      }
+    },
+    "notion-page-clone-os": {
+      "repo": "template-notion-page-clone-os",
+      "commit": "30dcf8eac2731aa91d2d0a5b5c919e5b7f374d1d",
+      "tree": "73d2d5597396f2a6c2f76ea576eefda080e50ab9",
+      "schema": "ac61e784960b287809961bb9b768cdf95c3ee702",
+      "backup": "b1ec6cf8cb716a902bd721d313332fd3d56001a7",
+      "readme": "57c3a7600ab3eca0d72b82a29aebfc3d688082ec",
+      "v1": 2,
+      "v2": 3,
+      "licenseFile": false
+    }
+  }
+}

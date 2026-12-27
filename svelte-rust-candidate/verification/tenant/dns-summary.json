@@ -1,0 +1,64 @@
+{
+  "domain": "free-template.rahmanef.com",
+  "before": {
+    "exactDNS": 0,
+    "wildcard": [
+      [
+        "A",
+        "*.rahmanef.com",
+        true
+      ],
+      [
+        "AAAA",
+        "*.rahmanef.com",
+        true
+      ]
+    ],
+    "cloudflareReadAt": "2026-12-26T14:50:54.403Z",
+    "vercel": {
+      "verified": true,
+      "misconfigured": true,
+      "preferred": "a246ab70ec818d00.vercel-dns-017.com."
+    },
+    "matchingCertificates": 0
+  },
+  "MSOZoneFound": true,
+  "after": {
+    "cloudflare": {
+      "name": "free-template.rahmanef.com",
+      "type": "CNAME",
+      "content": "a246ab70ec818d00.vercel-dns-017.com",
+      "proxied": false,
+      "ttl": 1
+    },
+    "createdAt": "2026-12-26T14:53:06.406188Z",
+    "exactDNS": 1,
+    "matchingRecord": true,
+    "wildcardUnchanged": true,
+    "cloudflareReadAt": "2026-12-26T15:02:50.258Z",
+    "vercel": {
+      "verified": true,
+      "misconfigured": false,
+      "observed": [
+        "a246ab70ec818d00.vercel-dns-017.com."
+      ]
+    },
+    "certificate": {
+      "created": 1798296861330,
+      "exp": 1806069347000,
+      "cns": [
+        "free-template.rahmanef.com"
+      ],
+      "autoRenew": true
+    },
+    "certCount": 1,
+    "deployment": {
+      "id": "dpl_2PeLRuHaGyoRM1kxGR5k9eyj2U8x",
+      "sha": "537854ef87bf64cf2a9c4a4b0f80a83fa3826318",
+      "ref": "main",
+      "state": "READY",
+      "name": "free-template"
+    },
+    "matchingAlias": true
+  }
+}

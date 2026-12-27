@@ -1,0 +1,149 @@
+{
+  "name": "candidate",
+  "audits": [
+    {
+      "slug": "personal-brand-os",
+      "passed": 10,
+      "violations": [],
+      "font200": [
+        349,
+        349,
+        390,
+        390
+      ]
+    },
+    {
+      "slug": "agency-studio-os",
+      "passed": 10,
+      "violations": [],
+      "font200": [
+        313,
+        313,
+        390,
+        390
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "slug": "personal-brand-os",
+      "marked": true,
+      "foreignCheck": 422,
+      "foreignImport": 422,
+      "unchanged": true,
+      "sha": "761b944dcc75815ac39d884d2e4a016dd067a52d949cc7ad292b6c7f8afac088",
+      "tables": 16,
+      "preserved": 4,
+      "restored": "761b944dcc75815ac39d884d2e4a016dd067a52d949cc7ad292b6c7f8afac088",
+      "rollback": true,
+      "ownerReview": true
+    },
+    {
+      "slug": "riset-kit",
+      "marked": true,
+      "foreignCheck": 422,
+      "foreignImport": 422,
+      "unchanged": true,
+      "sha": "1f174541459e1922954185f085f27ab786515bb13036d28ed2cd57e73c9a4c87",
+      "tables": 19,
+      "preserved": 8,
+      "restored": "1f174541459e1922954185f085f27ab786515bb13036d28ed2cd57e73c9a4c87",
+      "rollback": true,
+      "ownerReview": true
+    },
+    {
+      "slug": "wirausaha-os",
+      "marked": true,
+      "foreignCheck": 422,
+      "foreignImport": 422,
+      "unchanged": true,
+      "sha": "3e8c52bb7514b33fa65fa3c77cc70871b7e082c4e5bec61c1aa09d681a8de264",
+      "tables": 21,
+      "preserved": 6,
+      "restored": "3e8c52bb7514b33fa65fa3c77cc70871b7e082c4e5bec61c1aa09d681a8de264",
+      "rollback": true,
+      "ownerReview": true
+    },
+    {
+      "slug": "konsultan-os",
+      "marked": true,
+      "foreignCheck": 422,
+      "foreignImport": 422,
+      "unchanged": true,
+      "sha": "cb174e17dfae3c581cce730c2883865f7451277805a19b5b354b367bd0eb945f",
+      "tables": 18,
+      "preserved": 7,
+      "restored": "cb174e17dfae3c581cce730c2883865f7451277805a19b5b354b367bd0eb945f",
+      "rollback": true,
+      "ownerReview": true
+    },
+    {
+      "slug": "agency-studio-os",
+      "marked": true,
+      "foreignCheck": 422,
+      "foreignImport": 422,
+      "unchanged": true,
+      "sha": "ffc978091638625ae079012ac83a01e08b10eedbe0e4eda3cbb145c78d9804c6",
+      "tables": 16,
+      "preserved": 3,
+      "restored": "ffc978091638625ae079012ac83a01e08b10eedbe0e4eda3cbb145c78d9804c6",
+      "rollback": true,
+      "ownerReview": true
+    },
+    {
+      "slug": "kreator-studio-os",
+      "marked": true,
+      "foreignCheck": 422,
+      "foreignImport": 422,
+      "unchanged": true,
+      "sha": "5d99204d29067052eccc4dd4a93fc5a182467572b9154ba41ace72c98ebebea9",
+      "tables": 27,
+      "preserved": 8,
+      "restored": "5d99204d29067052eccc4dd4a93fc5a182467572b9154ba41ace72c98ebebea9",
+      "rollback": true,
+      "ownerReview": true
+    },
+    {
+      "slug": "saas-marketing-os",
+      "marked": true,
+      "foreignCheck": 422,
+      "foreignImport": 422,
+      "unchanged": true,
+      "sha": "69b284cad65d058322551c984aee97bc0928f2ca4adc66610eb507450505f441",
+      "tables": 19,
+      "preserved": 7,
+      "restored": "69b284cad65d058322551c984aee97bc0928f2ca4adc66610eb507450505f441",
+      "rollback": true,
+      "ownerReview": true
+    },
+    {
+      "slug": "notion-page-clone-os",
+      "marked": true,
+      "foreignCheck": 422,
+      "foreignImport": 422,
+      "unchanged": true,
+      "sha": "41884b9ed3e0c9e8422d20f10b82781c73335a53cb60f04cf2e32c9298ab73d6",
+      "tables": 3,
+      "preserved": 1,
+      "restored": "41884b9ed3e0c9e8422d20f10b82781c73335a53cb60f04cf2e32c9298ab73d6",
+      "rollback": true,
+      "ownerReview": true
+    }
+  ],
+  "shots": [
+    {
+      "file": "candidate-tables.jpg",
+      "sha": "e9c2b5149a644624fc5594a13a1875a597b64f89dcf31792bb97f0c302e312b4"
+    },
+    {
+      "file": "candidate-personal-brand-os.jpg",
+      "sha": "6df914723a59920372e85f12bc7b990ff1232dfae2d0d4e2e0a5539de426355f"
+    },
+    {
+      "file": "candidate-agency-studio-os.jpg",
+      "sha": "f825938316fd470a1a1d71d2b477f79e6b5b445dfd1df3513dff209a160b8bee"
+    }
+  ],
+  "errors": [],
+  "external": []
+}

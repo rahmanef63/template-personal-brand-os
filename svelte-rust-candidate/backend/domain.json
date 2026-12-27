@@ -1,0 +1,5726 @@
+{
+ "personal-brand-os": {
+  "posts": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "excerpt": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "cover": [
+    "string"
+   ],
+   "tag": [
+    "string"
+   ],
+   "author": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "scheduled"
+    ],
+    [
+     "literal",
+     "published"
+    ]
+   ],
+   "publishedAt": [
+    "number"
+   ],
+   "views": [
+    "number"
+   ],
+   "readMin": [
+    "number"
+   ]
+  },
+  "portfolio": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "category": [
+    "string"
+   ],
+   "cover": [
+    "string"
+   ],
+   "blurb": [
+    "string"
+   ],
+   "problem": [
+    "string"
+   ],
+   "approach": [
+    "string"
+   ],
+   "result": [
+    "string"
+   ],
+   "publishedAt": [
+    "number"
+   ]
+  },
+  "services": {
+   "slug": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "description": [
+    "string"
+   ],
+   "priceLabel": [
+    "string"
+   ],
+   "period": [
+    "string"
+   ],
+   "bullets": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "featured": [
+    "boolean"
+   ],
+   "priceNumber": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "pbOrders": {
+   "orderId": [
+    "string"
+   ],
+   "buyer": [
+    "object",
+    {
+     "name": [
+      "string"
+     ],
+     "email": [
+      "string"
+     ],
+     "phone": [
+      "optional",
+      [
+       "string"
+      ]
+     ]
+    }
+   ],
+   "items": [
+    "array",
+    [
+     "object",
+     {
+      "slug": [
+       "string"
+      ],
+      "name": [
+       "string"
+      ],
+      "qty": [
+       "number"
+      ],
+      "price": [
+       "number"
+      ],
+      "priceLabel": [
+       "string"
+      ]
+     }
+    ]
+   ],
+   "totalLabel": [
+    "string"
+   ],
+   "status": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "resources": {
+   "title": [
+    "string"
+   ],
+   "description": [
+    "string"
+   ],
+   "fileLabel": [
+    "string"
+   ],
+   "gated": [
+    "boolean"
+   ],
+   "downloads": [
+    "number"
+   ]
+  },
+  "leads": {
+   "name": [
+    "string"
+   ],
+   "email": [
+    "string"
+   ],
+   "topic": [
+    "string"
+   ],
+   "source": [
+    "string"
+   ],
+   "message": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ts": [
+    "number"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "new"
+    ],
+    [
+     "literal",
+     "contacted"
+    ],
+    [
+     "literal",
+     "closed"
+    ]
+   ]
+  },
+  "comments": {
+   "postId": [
+    "id",
+    "posts"
+   ],
+   "postTitle": [
+    "string"
+   ],
+   "author": [
+    "string"
+   ],
+   "email": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "approved"
+    ],
+    [
+     "literal",
+     "spam"
+    ]
+   ],
+   "aiFlag": [
+    "optional",
+    [
+     "union",
+     [
+      "literal",
+      "spam"
+     ],
+     [
+      "literal",
+      "toxic"
+     ],
+     [
+      "null"
+     ]
+    ]
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "subscribers": {
+   "email": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "confirmed"
+    ],
+    [
+     "literal",
+     "unsubscribed"
+    ]
+   ],
+   "source": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "chatSessions": {
+   "visitorId": [
+    "string"
+   ],
+   "startedAt": [
+    "number"
+   ],
+   "flagged": [
+    "boolean"
+   ]
+  },
+  "chatMessages": {
+   "sessionId": [
+    "id",
+    "chatSessions"
+   ],
+   "role": [
+    "union",
+    [
+     "literal",
+     "user"
+    ],
+    [
+     "literal",
+     "assistant"
+    ]
+   ],
+   "content": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "pages": {
+   "entryId": [
+    "string"
+   ],
+   "slug": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "landingSections": {
+   "sectionId": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "siteSettings": {
+   "siteName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "tagline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerRole": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerInitials": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "profileImageUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactEmail": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactPhone": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactAddress": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "brandColor": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themeDefault": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themePreset": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "logoUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "faviconUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "socials": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "seoDescription": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "analyticsId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "aboutContent": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "onboardedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "notion_docs": {
+   "slug": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "page"
+    ],
+    [
+     "literal",
+     "database"
+    ]
+   ],
+   "data": [
+    "any"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "paymentOrders": {
+   "userId": [
+    "optional",
+    [
+     "id",
+     "users"
+    ]
+   ],
+   "buyer": [
+    "optional",
+    [
+     "object",
+     {
+      "name": [
+       "string"
+      ],
+      "email": [
+       "string"
+      ],
+      "phone": [
+       "optional",
+       [
+        "string"
+       ]
+      ]
+     }
+    ]
+   ],
+   "orderId": [
+    "string"
+   ],
+   "amount": [
+    "number"
+   ],
+   "currency": [
+    "string"
+   ],
+   "provider": [
+    "union",
+    [
+     "literal",
+     "midtrans"
+    ],
+    [
+     "literal",
+     "doku"
+    ],
+    [
+     "literal",
+     "stripe"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "client_claimed"
+    ],
+    [
+     "literal",
+     "paid"
+    ],
+    [
+     "literal",
+     "failed"
+    ],
+    [
+     "literal",
+     "expired"
+    ],
+    [
+     "literal",
+     "refunded"
+    ]
+   ],
+   "providerTransactionId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "snapToken": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "checkoutUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "paymentChannel": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "paymentInstructions": [
+    "optional",
+    [
+     "any"
+    ]
+   ],
+   "metadata": [
+    "optional",
+    [
+     "any"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "paidAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "expiresAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "paymentWebhookEvents": {
+   "provider": [
+    "string"
+   ],
+   "eventType": [
+    "string"
+   ],
+   "requestId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "payload": [
+    "any"
+   ],
+   "receivedAt": [
+    "number"
+   ],
+   "processed": [
+    "boolean"
+   ]
+  }
+ },
+ "riset-kit": {
+  "risetDocuments": {
+   "title": [
+    "string"
+   ],
+   "authors": [
+    "string"
+   ],
+   "year": [
+    "number"
+   ],
+   "fileLabel": [
+    "string"
+   ],
+   "abstract": [
+    "string"
+   ],
+   "tag": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "uploaded"
+    ],
+    [
+     "literal",
+     "indexed"
+    ],
+    [
+     "literal",
+     "reviewed"
+    ]
+   ],
+   "uploadedAt": [
+    "number"
+   ],
+   "pages": [
+    "number"
+   ],
+   "highlights": [
+    "number"
+   ],
+   "icon": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "coverImage": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "risetNotes": {
+   "title": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "tags": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "linkedDocIds": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "risetCitations": {
+   "docId": [
+    "string"
+   ],
+   "style": [
+    "union",
+    [
+     "literal",
+     "APA"
+    ],
+    [
+     "literal",
+     "MLA"
+    ],
+    [
+     "literal",
+     "Chicago"
+    ],
+    [
+     "literal",
+     "IEEE"
+    ],
+    [
+     "literal",
+     "BibTeX"
+    ]
+   ],
+   "rendered": [
+    "string"
+   ],
+   "bibKey": [
+    "string"
+   ],
+   "addedAt": [
+    "number"
+   ]
+  },
+  "risetLitReviews": {
+   "topic": [
+    "string"
+   ],
+   "question": [
+    "string"
+   ],
+   "docIds": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "matrix": [
+    "array",
+    [
+     "object",
+     {
+      "docId": [
+       "string"
+      ],
+      "method": [
+       "string"
+      ],
+      "finding": [
+       "string"
+      ],
+      "gap": [
+       "string"
+      ]
+     }
+    ]
+   ],
+   "updatedAt": [
+    "number"
+   ],
+   "icon": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "risetAiSessions": {
+   "docId": [
+    "string"
+   ],
+   "question": [
+    "string"
+   ],
+   "answer": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "risetProjects": {
+   "title": [
+    "string"
+   ],
+   "hypothesis": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "exploring"
+    ],
+    [
+     "literal",
+     "active"
+    ],
+    [
+     "literal",
+     "writing"
+    ],
+    [
+     "literal",
+     "submitted"
+    ],
+    [
+     "literal",
+     "archived"
+    ]
+   ],
+   "startedAt": [
+    "number"
+   ],
+   "updatedAt": [
+    "number"
+   ],
+   "targetVenue": [
+    "string"
+   ],
+   "linkedDocIds": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "linkedNoteIds": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "collaboratorIds": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "progress": [
+    "number"
+   ]
+  },
+  "risetDatasets": {
+   "name": [
+    "string"
+   ],
+   "source": [
+    "string"
+   ],
+   "format": [
+    "union",
+    [
+     "literal",
+     "csv"
+    ],
+    [
+     "literal",
+     "json"
+    ],
+    [
+     "literal",
+     "parquet"
+    ],
+    [
+     "literal",
+     "xlsx"
+    ],
+    [
+     "literal",
+     "geojson"
+    ],
+    [
+     "literal",
+     "sav"
+    ]
+   ],
+   "rows": [
+    "number"
+   ],
+   "sizeMB": [
+    "number"
+   ],
+   "license": [
+    "string"
+   ],
+   "lastUpdated": [
+    "number"
+   ],
+   "description": [
+    "string"
+   ],
+   "url": [
+    "string"
+   ]
+  },
+  "risetCollaborators": {
+   "name": [
+    "string"
+   ],
+   "affiliation": [
+    "string"
+   ],
+   "role": [
+    "union",
+    [
+     "literal",
+     "PI"
+    ],
+    [
+     "literal",
+     "co-author"
+    ],
+    [
+     "literal",
+     "advisor"
+    ],
+    [
+     "literal",
+     "RA"
+    ],
+    [
+     "literal",
+     "external"
+    ]
+   ],
+   "orcid": [
+    "string"
+   ],
+   "email": [
+    "string"
+   ],
+   "expertise": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "projectIds": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "initials": [
+    "string"
+   ]
+  },
+  "risetPublications": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "authors": [
+    "string"
+   ],
+   "year": [
+    "number"
+   ],
+   "venue": [
+    "string"
+   ],
+   "type": [
+    "union",
+    [
+     "literal",
+     "journal"
+    ],
+    [
+     "literal",
+     "preprint"
+    ],
+    [
+     "literal",
+     "conference"
+    ],
+    [
+     "literal",
+     "report"
+    ],
+    [
+     "literal",
+     "chapter"
+    ]
+   ],
+   "doi": [
+    "string"
+   ],
+   "abstract": [
+    "string"
+   ],
+   "keywords": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "pages": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "pdfHref": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "published"
+    ]
+   ]
+  },
+  "risetInsights": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "author": [
+    "string"
+   ],
+   "publishedAt": [
+    "number"
+   ],
+   "readMinutes": [
+    "number"
+   ],
+   "category": [
+    "union",
+    [
+     "literal",
+     "methodology"
+    ],
+    [
+     "literal",
+     "tool-review"
+    ],
+    [
+     "literal",
+     "field-notes"
+    ],
+    [
+     "literal",
+     "opinion"
+    ],
+    [
+     "literal",
+     "tutorial"
+    ]
+   ],
+   "excerpt": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "tags": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "published"
+    ]
+   ]
+  },
+  "risetReadingList": {
+   "title": [
+    "string"
+   ],
+   "source": [
+    "string"
+   ],
+   "year": [
+    "number"
+   ],
+   "category": [
+    "union",
+    [
+     "literal",
+     "paper"
+    ],
+    [
+     "literal",
+     "essay"
+    ],
+    [
+     "literal",
+     "book"
+    ],
+    [
+     "literal",
+     "thread"
+    ],
+    [
+     "literal",
+     "report"
+    ]
+   ],
+   "href": [
+    "string"
+   ],
+   "why": [
+    "string"
+   ],
+   "addedAt": [
+    "number"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "published"
+    ]
+   ]
+  },
+  "subscribers": {
+   "email": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "confirmed"
+    ],
+    [
+     "literal",
+     "unsubscribed"
+    ]
+   ],
+   "source": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "risetAboutPrinciples": {
+   "text": [
+    "string"
+   ],
+   "order": [
+    "number"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "published"
+    ]
+   ]
+  },
+  "risetAboutTimeline": {
+   "year": [
+    "string"
+   ],
+   "milestone": [
+    "string"
+   ],
+   "order": [
+    "number"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "published"
+    ]
+   ]
+  },
+  "pages": {
+   "entryId": [
+    "string"
+   ],
+   "slug": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "landingSections": {
+   "sectionId": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "siteSettings": {
+   "siteName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "tagline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactEmail": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "brandColor": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themeDefault": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themePreset": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "logoUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "faviconUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "socials": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "seoDescription": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "aboutHeadline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "aboutImageUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "analyticsId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "onboardedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "comment_threads": {
+   "tenantId": [
+    "union",
+    [
+     "string"
+    ],
+    [
+     "null"
+    ]
+   ],
+   "actorId": [
+    "string"
+   ],
+   "targetKind": [
+    "string"
+   ],
+   "targetId": [
+    "string"
+   ],
+   "targetSubId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "parentId": [
+    "optional",
+    [
+     "id",
+     "comment_threads"
+    ]
+   ],
+   "body": [
+    "string"
+   ],
+   "resolvedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "deletedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "notion_docs": {
+   "slug": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "page"
+    ],
+    [
+     "literal",
+     "database"
+    ]
+   ],
+   "data": [
+    "any"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  }
+ },
+ "wirausaha-os": {
+  "wirausahaBusinesses": {
+   "name": [
+    "string"
+   ],
+   "type": [
+    "string"
+   ],
+   "city": [
+    "string"
+   ],
+   "staffCount": [
+    "number"
+   ],
+   "monthlyRevenue": [
+    "number"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "active"
+    ],
+    [
+     "literal",
+     "paused"
+    ]
+   ]
+  },
+  "wirausahaProducts": {
+   "businessId": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "sku": [
+    "string"
+   ],
+   "priceLabel": [
+    "string"
+   ],
+   "stock": [
+    "number"
+   ],
+   "unit": [
+    "string"
+   ],
+   "icon": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "image": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "wirausahaOrders": {
+   "businessId": [
+    "string"
+   ],
+   "customerId": [
+    "string"
+   ],
+   "orderId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "buyer": [
+    "optional",
+    [
+     "object",
+     {
+      "name": [
+       "string"
+      ],
+      "email": [
+       "string"
+      ],
+      "phone": [
+       "optional",
+       [
+        "string"
+       ]
+      ]
+     }
+    ]
+   ],
+   "items": [
+    "array",
+    [
+     "object",
+     {
+      "productId": [
+       "string"
+      ],
+      "qty": [
+       "number"
+      ],
+      "priceLabel": [
+       "string"
+      ],
+      "name": [
+       "optional",
+       [
+        "string"
+       ]
+      ],
+      "price": [
+       "optional",
+       [
+        "number"
+       ]
+      ]
+     }
+    ]
+   ],
+   "totalLabel": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "new"
+    ],
+    [
+     "literal",
+     "processing"
+    ],
+    [
+     "literal",
+     "shipped"
+    ],
+    [
+     "literal",
+     "delivered"
+    ],
+    [
+     "literal",
+     "cancelled"
+    ]
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "wirausahaCustomers": {
+   "name": [
+    "string"
+   ],
+   "phone": [
+    "string"
+   ],
+   "city": [
+    "string"
+   ],
+   "totalSpentLabel": [
+    "string"
+   ],
+   "orderCount": [
+    "number"
+   ]
+  },
+  "wirausahaFinance": {
+   "businessId": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "income"
+    ],
+    [
+     "literal",
+     "expense"
+    ]
+   ],
+   "category": [
+    "string"
+   ],
+   "amountLabel": [
+    "string"
+   ],
+   "note": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "wirausahaStaff": {
+   "businessId": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "role": [
+    "string"
+   ],
+   "phone": [
+    "string"
+   ],
+   "joinedAt": [
+    "number"
+   ]
+  },
+  "wirausahaCatalog": {
+   "productId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "slug": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "category": [
+    "string"
+   ],
+   "priceLabel": [
+    "string"
+   ],
+   "price": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "blurb": [
+    "string"
+   ],
+   "badge": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "emoji": [
+    "string"
+   ],
+   "gradient": [
+    "string"
+   ],
+   "image": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "wirausahaStores": {
+   "name": [
+    "string"
+   ],
+   "businessId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "city": [
+    "string"
+   ],
+   "address": [
+    "string"
+   ],
+   "phone": [
+    "string"
+   ],
+   "hours": [
+    "string"
+   ],
+   "mapsUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "emoji": [
+    "string"
+   ],
+   "gradient": [
+    "string"
+   ]
+  },
+  "wirausahaJournal": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "excerpt": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "category": [
+    "string"
+   ],
+   "author": [
+    "string"
+   ],
+   "publishedAt": [
+    "number"
+   ],
+   "emoji": [
+    "string"
+   ],
+   "gradient": [
+    "string"
+   ]
+  },
+  "wirausahaReviews": {
+   "author": [
+    "string"
+   ],
+   "city": [
+    "string"
+   ],
+   "category": [
+    "string"
+   ],
+   "storeId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "rating": [
+    "number"
+   ],
+   "body": [
+    "string"
+   ],
+   "emoji": [
+    "string"
+   ],
+   "publishedAt": [
+    "number"
+   ]
+  },
+  "wirausahaPromotions": {
+   "code": [
+    "string"
+   ],
+   "label": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "percent"
+    ],
+    [
+     "literal",
+     "rupiah"
+    ]
+   ],
+   "value": [
+    "number"
+   ],
+   "startAt": [
+    "number"
+   ],
+   "endAt": [
+    "number"
+   ],
+   "usageLimit": [
+    "number"
+   ],
+   "usedCount": [
+    "number"
+   ],
+   "targetSku": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "targetCategory": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "active"
+    ],
+    [
+     "literal",
+     "scheduled"
+    ],
+    [
+     "literal",
+     "expired"
+    ],
+    [
+     "literal",
+     "paused"
+    ]
+   ]
+  },
+  "wirausahaSuppliers": {
+   "name": [
+    "string"
+   ],
+   "contactPerson": [
+    "string"
+   ],
+   "phone": [
+    "string"
+   ],
+   "city": [
+    "string"
+   ],
+   "leadTimeDays": [
+    "number"
+   ],
+   "terms": [
+    "string"
+   ],
+   "category": [
+    "string"
+   ],
+   "linkedSkus": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "note": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "subscribers": {
+   "email": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "confirmed"
+    ],
+    [
+     "literal",
+     "unsubscribed"
+    ]
+   ],
+   "source": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "pages": {
+   "entryId": [
+    "string"
+   ],
+   "slug": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "landingSections": {
+   "sectionId": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "siteSettings": {
+   "siteName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "tagline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactEmail": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactPhone": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactAddress": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "brandColor": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themeDefault": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themePreset": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "logoUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "faviconUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "socials": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "seoDescription": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "analyticsId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "onboardedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "wirausahaLeads": {
+   "name": [
+    "string"
+   ],
+   "whatsapp": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "email": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "topic": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "message": [
+    "string"
+   ],
+   "source": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "new"
+    ],
+    [
+     "literal",
+     "contacted"
+    ],
+    [
+     "literal",
+     "closed"
+    ]
+   ]
+  },
+  "comment_threads": {
+   "tenantId": [
+    "union",
+    [
+     "string"
+    ],
+    [
+     "null"
+    ]
+   ],
+   "actorId": [
+    "string"
+   ],
+   "targetKind": [
+    "string"
+   ],
+   "targetId": [
+    "string"
+   ],
+   "targetSubId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "parentId": [
+    "optional",
+    [
+     "id",
+     "comment_threads"
+    ]
+   ],
+   "body": [
+    "string"
+   ],
+   "resolvedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "deletedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "notion_docs": {
+   "slug": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "page"
+    ],
+    [
+     "literal",
+     "database"
+    ]
+   ],
+   "data": [
+    "any"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "paymentOrders": {
+   "userId": [
+    "optional",
+    [
+     "id",
+     "users"
+    ]
+   ],
+   "buyer": [
+    "optional",
+    [
+     "object",
+     {
+      "name": [
+       "string"
+      ],
+      "email": [
+       "string"
+      ],
+      "phone": [
+       "optional",
+       [
+        "string"
+       ]
+      ]
+     }
+    ]
+   ],
+   "orderId": [
+    "string"
+   ],
+   "amount": [
+    "number"
+   ],
+   "currency": [
+    "string"
+   ],
+   "provider": [
+    "union",
+    [
+     "literal",
+     "midtrans"
+    ],
+    [
+     "literal",
+     "doku"
+    ],
+    [
+     "literal",
+     "stripe"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "client_claimed"
+    ],
+    [
+     "literal",
+     "paid"
+    ],
+    [
+     "literal",
+     "failed"
+    ],
+    [
+     "literal",
+     "expired"
+    ],
+    [
+     "literal",
+     "refunded"
+    ]
+   ],
+   "providerTransactionId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "snapToken": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "checkoutUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "paymentChannel": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "paymentInstructions": [
+    "optional",
+    [
+     "any"
+    ]
+   ],
+   "metadata": [
+    "optional",
+    [
+     "any"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "paidAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "expiresAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "paymentWebhookEvents": {
+   "provider": [
+    "string"
+   ],
+   "eventType": [
+    "string"
+   ],
+   "requestId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "payload": [
+    "any"
+   ],
+   "receivedAt": [
+    "number"
+   ],
+   "processed": [
+    "boolean"
+   ]
+  }
+ },
+ "konsultan-os": {
+  "konsultanClients": {
+   "name": [
+    "string"
+   ],
+   "company": [
+    "string"
+   ],
+   "industry": [
+    "string"
+   ],
+   "email": [
+    "string"
+   ],
+   "phone": [
+    "string"
+   ],
+   "city": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "lead"
+    ],
+    [
+     "literal",
+     "active"
+    ],
+    [
+     "literal",
+     "completed"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ]
+  },
+  "konsultanProposals": {
+   "clientId": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "scope": [
+    "string"
+   ],
+   "valueLabel": [
+    "string"
+   ],
+   "durationLabel": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "sent"
+    ],
+    [
+     "literal",
+     "accepted"
+    ],
+    [
+     "literal",
+     "rejected"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ]
+  },
+  "konsultanContracts": {
+   "proposalId": [
+    "string"
+   ],
+   "clientId": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "termsSummary": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "signed"
+    ],
+    [
+     "literal",
+     "expired"
+    ]
+   ],
+   "signedAt": [
+    "number"
+   ],
+   "endsAt": [
+    "number"
+   ]
+  },
+  "konsultanProjects": {
+   "contractId": [
+    "string"
+   ],
+   "clientId": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "description": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "kickoff"
+    ],
+    [
+     "literal",
+     "in-progress"
+    ],
+    [
+     "literal",
+     "review"
+    ],
+    [
+     "literal",
+     "delivered"
+    ]
+   ],
+   "progress": [
+    "number"
+   ],
+   "startedAt": [
+    "number"
+   ],
+   "endsAt": [
+    "number"
+   ],
+   "icon": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "image": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "konsultanInvoices": {
+   "projectId": [
+    "string"
+   ],
+   "clientId": [
+    "string"
+   ],
+   "number": [
+    "string"
+   ],
+   "amountLabel": [
+    "string"
+   ],
+   "ppnLabel": [
+    "string"
+   ],
+   "totalLabel": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "sent"
+    ],
+    [
+     "literal",
+     "paid"
+    ],
+    [
+     "literal",
+     "overdue"
+    ]
+   ],
+   "dueAt": [
+    "number"
+   ],
+   "issuedAt": [
+    "number"
+   ]
+  },
+  "konsultanDocuments": {
+   "projectId": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "deliverable"
+    ],
+    [
+     "literal",
+     "memo"
+    ],
+    [
+     "literal",
+     "minutes"
+    ],
+    [
+     "literal",
+     "report"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "shared"
+    ]
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "konsultanCalendarEvents": {
+   "title": [
+    "string"
+   ],
+   "clientId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "projectId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "session"
+    ],
+    [
+     "literal",
+     "deadline"
+    ],
+    [
+     "literal",
+     "workshop"
+    ],
+    [
+     "literal",
+     "internal"
+    ]
+   ],
+   "dayOfWeek": [
+    "number"
+   ],
+   "hour": [
+    "number"
+   ],
+   "durationHours": [
+    "number"
+   ],
+   "location": [
+    "string"
+   ],
+   "notes": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "konsultanKbArticles": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "category": [
+    "union",
+    [
+     "literal",
+     "Strategi"
+    ],
+    [
+     "literal",
+     "Operasi"
+    ],
+    [
+     "literal",
+     "Organisasi"
+    ],
+    [
+     "literal",
+     "M&A"
+    ],
+    [
+     "literal",
+     "Workshop"
+    ],
+    [
+     "literal",
+     "Template"
+    ]
+   ],
+   "summary": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "author": [
+    "string"
+   ],
+   "updatedAt": [
+    "number"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "published"
+    ],
+    [
+     "literal",
+     "archived"
+    ]
+   ],
+   "icon": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "coverImage": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "konsultanServices": {
+   "slug": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "tagline": [
+    "string"
+   ],
+   "priceLabel": [
+    "string"
+   ],
+   "durationLabel": [
+    "string"
+   ],
+   "bullets": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "outcomes": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "featured": [
+    "optional",
+    [
+     "boolean"
+    ]
+   ],
+   "accent": [
+    "union",
+    [
+     "literal",
+     "violet"
+    ],
+    [
+     "literal",
+     "amber"
+    ],
+    [
+     "literal",
+     "emerald"
+    ],
+    [
+     "literal",
+     "rose"
+    ]
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "konsultanTeam": {
+   "slug": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "role": [
+    "string"
+   ],
+   "city": [
+    "string"
+   ],
+   "initials": [
+    "string"
+   ],
+   "bio": [
+    "string"
+   ],
+   "expertise": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "yearsExp": [
+    "number"
+   ],
+   "linkedinUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "konsultanFaqs": {
+   "category": [
+    "union",
+    [
+     "literal",
+     "Umum"
+    ],
+    [
+     "literal",
+     "Pricing"
+    ],
+    [
+     "literal",
+     "Proses"
+    ],
+    [
+     "literal",
+     "Engagement"
+    ]
+   ],
+   "question": [
+    "string"
+   ],
+   "answer": [
+    "string"
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "subscribers": {
+   "email": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "confirmed"
+    ],
+    [
+     "literal",
+     "unsubscribed"
+    ]
+   ],
+   "source": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "konsultanContactSubmissions": {
+   "name": [
+    "string"
+   ],
+   "company": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "email": [
+    "string"
+   ],
+   "phone": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "topic": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "message": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "new"
+    ],
+    [
+     "literal",
+     "read"
+    ]
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "pages": {
+   "entryId": [
+    "string"
+   ],
+   "slug": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "landingSections": {
+   "sectionId": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "siteSettings": {
+   "siteName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "tagline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactEmail": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactPhone": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactAddress": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "brandColor": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themeDefault": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themePreset": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "logoUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "faviconUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "socials": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "seoDescription": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "analyticsId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "onboardedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "comment_threads": {
+   "tenantId": [
+    "union",
+    [
+     "string"
+    ],
+    [
+     "null"
+    ]
+   ],
+   "actorId": [
+    "string"
+   ],
+   "targetKind": [
+    "string"
+   ],
+   "targetId": [
+    "string"
+   ],
+   "targetSubId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "parentId": [
+    "optional",
+    [
+     "id",
+     "comment_threads"
+    ]
+   ],
+   "body": [
+    "string"
+   ],
+   "resolvedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "deletedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "notion_docs": {
+   "slug": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "page"
+    ],
+    [
+     "literal",
+     "database"
+    ]
+   ],
+   "data": [
+    "any"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  }
+ },
+ "agency-studio-os": {
+  "agencyProjects": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "client": [
+    "string"
+   ],
+   "category": [
+    "string"
+   ],
+   "cover": [
+    "string"
+   ],
+   "icon": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "blurb": [
+    "string"
+   ],
+   "brief": [
+    "string"
+   ],
+   "outcome": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "discovery"
+    ],
+    [
+     "literal",
+     "design"
+    ],
+    [
+     "literal",
+     "build"
+    ],
+    [
+     "literal",
+     "delivered"
+    ],
+    [
+     "literal",
+     "archived"
+    ]
+   ],
+   "publishedAt": [
+    "number"
+   ],
+   "featured": [
+    "boolean"
+   ]
+  },
+  "agencyClients": {
+   "name": [
+    "string"
+   ],
+   "industry": [
+    "string"
+   ],
+   "contact": [
+    "string"
+   ],
+   "email": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "active"
+    ],
+    [
+     "literal",
+     "prospect"
+    ],
+    [
+     "literal",
+     "alumni"
+    ]
+   ],
+   "startedAt": [
+    "number"
+   ],
+   "notes": [
+    "string"
+   ]
+  },
+  "agencyServices": {
+   "slug": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "blurb": [
+    "string"
+   ],
+   "priceLabel": [
+    "string"
+   ],
+   "duration": [
+    "string"
+   ],
+   "bullets": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "featured": [
+    "boolean"
+   ]
+  },
+  "agencyProcessSteps": {
+   "index": [
+    "number"
+   ],
+   "phase": [
+    "string"
+   ],
+   "blurb": [
+    "string"
+   ],
+   "duration": [
+    "string"
+   ],
+   "deliverables": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "agencyLeads": {
+   "name": [
+    "string"
+   ],
+   "company": [
+    "string"
+   ],
+   "email": [
+    "string"
+   ],
+   "phone": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "topic": [
+    "string"
+   ],
+   "source": [
+    "string"
+   ],
+   "budget": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "new"
+    ],
+    [
+     "literal",
+     "contacted"
+    ],
+    [
+     "literal",
+     "qualified"
+    ],
+    [
+     "literal",
+     "won"
+    ],
+    [
+     "literal",
+     "lost"
+    ]
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "agencyArticles": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "excerpt": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "category": [
+    "union",
+    [
+     "literal",
+     "case-study"
+    ],
+    [
+     "literal",
+     "essay"
+    ],
+    [
+     "literal",
+     "field-notes"
+    ]
+   ],
+   "author": [
+    "string"
+   ],
+   "readMinutes": [
+    "number"
+   ],
+   "publishedAt": [
+    "number"
+   ],
+   "cover": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "image": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "featured": [
+    "optional",
+    [
+     "boolean"
+    ]
+   ],
+   "heroEmoji": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "tags": [
+    "optional",
+    [
+     "array",
+     [
+      "string"
+     ]
+    ]
+   ],
+   "status": [
+    "optional",
+    [
+     "union",
+     [
+      "literal",
+      "draft"
+     ],
+     [
+      "literal",
+      "published"
+     ]
+    ]
+   ]
+  },
+  "agencyComments": {
+   "postId": [
+    "string"
+   ],
+   "postTitle": [
+    "string"
+   ],
+   "author": [
+    "string"
+   ],
+   "email": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "approved"
+    ],
+    [
+     "literal",
+     "spam"
+    ]
+   ],
+   "aiFlag": [
+    "optional",
+    [
+     "union",
+     [
+      "literal",
+      "spam"
+     ],
+     [
+      "literal",
+      "toxic"
+     ],
+     [
+      "null"
+     ]
+    ]
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "agencyTeam": {
+   "name": [
+    "string"
+   ],
+   "role": [
+    "string"
+   ],
+   "bio": [
+    "string"
+   ],
+   "avatar": [
+    "string"
+   ],
+   "initials": [
+    "string"
+   ],
+   "location": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "links": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "agencySubscribers": {
+   "email": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "confirmed"
+    ],
+    [
+     "literal",
+     "unsubscribed"
+    ]
+   ],
+   "source": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "agencyNewsletters": {
+   "subject": [
+    "string"
+   ],
+   "preheader": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "scheduled"
+    ],
+    [
+     "literal",
+     "sent"
+    ]
+   ],
+   "sentAt": [
+    "number"
+   ],
+   "recipients": [
+    "number"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "agencyAiConfig": {
+   "model": [
+    "string"
+   ],
+   "tone": [
+    "string"
+   ],
+   "temperature": [
+    "number"
+   ],
+   "systemPrompt": [
+    "string"
+   ],
+   "playgroundDraft": [
+    "string"
+   ],
+   "playgroundResponse": [
+    "string"
+   ]
+  },
+  "pages": {
+   "entryId": [
+    "string"
+   ],
+   "slug": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "landingSections": {
+   "sectionId": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "siteSettings": {
+   "siteName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "tagline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactEmail": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactPhone": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactAddress": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "brandColor": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themeDefault": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themePreset": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "logoUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "faviconUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "socials": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "seoDescription": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "aboutHeadline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "aboutImageUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "analyticsId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "onboardedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "comment_threads": {
+   "tenantId": [
+    "union",
+    [
+     "string"
+    ],
+    [
+     "null"
+    ]
+   ],
+   "actorId": [
+    "string"
+   ],
+   "targetKind": [
+    "string"
+   ],
+   "targetId": [
+    "string"
+   ],
+   "targetSubId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "parentId": [
+    "optional",
+    [
+     "id",
+     "comment_threads"
+    ]
+   ],
+   "body": [
+    "string"
+   ],
+   "resolvedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "deletedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "updatedAt": [
+    "number"
+   ],
+   "status": [
+    "optional",
+    [
+     "union",
+     [
+      "literal",
+      "pending"
+     ],
+     [
+      "literal",
+      "approved"
+     ],
+     [
+      "literal",
+      "spam"
+     ]
+    ]
+   ],
+   "aiFlag": [
+    "optional",
+    [
+     "union",
+     [
+      "literal",
+      "spam"
+     ],
+     [
+      "literal",
+      "toxic"
+     ],
+     [
+      "null"
+     ]
+    ]
+   ],
+   "authorName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "authorEmail": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "postTitle": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "notion_docs": {
+   "slug": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "page"
+    ],
+    [
+     "literal",
+     "database"
+    ]
+   ],
+   "data": [
+    "any"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  }
+ },
+ "kreator-studio-os": {
+  "kreatorContents": {
+   "title": [
+    "string"
+   ],
+   "channel": [
+    "union",
+    [
+     "literal",
+     "instagram"
+    ],
+    [
+     "literal",
+     "tiktok"
+    ],
+    [
+     "literal",
+     "youtube"
+    ],
+    [
+     "literal",
+     "twitter"
+    ],
+    [
+     "literal",
+     "newsletter"
+    ],
+    [
+     "literal",
+     "linkedin"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "idea"
+    ],
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "scheduled"
+    ],
+    [
+     "literal",
+     "published"
+    ]
+   ],
+   "hook": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "scheduledAt": [
+    "number"
+   ],
+   "views": [
+    "number"
+   ],
+   "likes": [
+    "number"
+   ]
+  },
+  "kreatorVoices": {
+   "name": [
+    "string"
+   ],
+   "description": [
+    "string"
+   ],
+   "doExamples": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "dontExamples": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "tone": [
+    "string"
+   ],
+   "trainedAt": [
+    "number"
+   ]
+  },
+  "kreatorScripts": {
+   "title": [
+    "string"
+   ],
+   "channel": [
+    "union",
+    [
+     "literal",
+     "instagram"
+    ],
+    [
+     "literal",
+     "tiktok"
+    ],
+    [
+     "literal",
+     "youtube"
+    ],
+    [
+     "literal",
+     "twitter"
+    ],
+    [
+     "literal",
+     "newsletter"
+    ],
+    [
+     "literal",
+     "linkedin"
+    ]
+   ],
+   "durationSec": [
+    "number"
+   ],
+   "hook": [
+    "string"
+   ],
+   "beats": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "cta": [
+    "string"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "kreatorCarousels": {
+   "title": [
+    "string"
+   ],
+   "slides": [
+    "array",
+    [
+     "object",
+     {
+      "heading": [
+       "string"
+      ],
+      "body": [
+       "string"
+      ]
+     }
+    ]
+   ],
+   "channel": [
+    "union",
+    [
+     "literal",
+     "instagram"
+    ],
+    [
+     "literal",
+     "tiktok"
+    ],
+    [
+     "literal",
+     "youtube"
+    ],
+    [
+     "literal",
+     "twitter"
+    ],
+    [
+     "literal",
+     "newsletter"
+    ],
+    [
+     "literal",
+     "linkedin"
+    ]
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "kreatorAssets": {
+   "title": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "photo"
+    ],
+    [
+     "literal",
+     "video"
+    ],
+    [
+     "literal",
+     "audio"
+    ],
+    [
+     "literal",
+     "graphic"
+    ]
+   ],
+   "url": [
+    "string"
+   ],
+   "fileLabel": [
+    "string"
+   ],
+   "uploadedAt": [
+    "number"
+   ]
+  },
+  "kreatorNewsletters": {
+   "subject": [
+    "string"
+   ],
+   "preview": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "scheduled"
+    ],
+    [
+     "literal",
+     "sent"
+    ]
+   ],
+   "scheduledAt": [
+    "number"
+   ],
+   "recipients": [
+    "number"
+   ],
+   "openRate": [
+    "number"
+   ]
+  },
+  "kreatorPerformance": {
+   "channel": [
+    "union",
+    [
+     "literal",
+     "instagram"
+    ],
+    [
+     "literal",
+     "tiktok"
+    ],
+    [
+     "literal",
+     "youtube"
+    ],
+    [
+     "literal",
+     "twitter"
+    ],
+    [
+     "literal",
+     "newsletter"
+    ],
+    [
+     "literal",
+     "linkedin"
+    ]
+   ],
+   "period": [
+    "string"
+   ],
+   "views": [
+    "number"
+   ],
+   "followers": [
+    "number"
+   ],
+   "engagementRate": [
+    "number"
+   ]
+  },
+  "kreatorComments": {
+   "channel": [
+    "union",
+    [
+     "literal",
+     "instagram"
+    ],
+    [
+     "literal",
+     "tiktok"
+    ],
+    [
+     "literal",
+     "youtube"
+    ],
+    [
+     "literal",
+     "twitter"
+    ],
+    [
+     "literal",
+     "newsletter"
+    ],
+    [
+     "literal",
+     "linkedin"
+    ]
+   ],
+   "postRef": [
+    "string"
+   ],
+   "comment": [
+    "string"
+   ],
+   "reply": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "draft"
+    ],
+    [
+     "literal",
+     "sent"
+    ]
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "kreatorPackages": {
+   "name": [
+    "string"
+   ],
+   "tagline": [
+    "string"
+   ],
+   "price": [
+    "string"
+   ],
+   "period": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "bullets": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "turnaroundDays": [
+    "number"
+   ],
+   "featured": [
+    "optional",
+    [
+     "boolean"
+    ]
+   ],
+   "badge": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "slug": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "priceNumber": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "kreatorOrders": {
+   "orderId": [
+    "string"
+   ],
+   "buyer": [
+    "object",
+    {
+     "name": [
+      "string"
+     ],
+     "email": [
+      "string"
+     ],
+     "phone": [
+      "optional",
+      [
+       "string"
+      ]
+     ]
+    }
+   ],
+   "items": [
+    "array",
+    [
+     "object",
+     {
+      "slug": [
+       "string"
+      ],
+      "name": [
+       "string"
+      ],
+      "qty": [
+       "number"
+      ],
+      "price": [
+       "number"
+      ],
+      "priceLabel": [
+       "string"
+      ]
+     }
+    ]
+   ],
+   "totalLabel": [
+    "string"
+   ],
+   "status": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "kreatorShowcase": {
+   "title": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "carousel"
+    ],
+    [
+     "literal",
+     "video"
+    ],
+    [
+     "literal",
+     "campaign"
+    ],
+    [
+     "literal",
+     "newsletter"
+    ]
+   ],
+   "client": [
+    "string"
+   ],
+   "blurb": [
+    "string"
+   ],
+   "metric": [
+    "string"
+   ],
+   "gradient": [
+    "string"
+   ],
+   "emoji": [
+    "string"
+   ],
+   "image": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "publishedAt": [
+    "number"
+   ]
+  },
+  "kreatorJournal": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "excerpt": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "category": [
+    "union",
+    [
+     "literal",
+     "behind-the-scenes"
+    ],
+    [
+     "literal",
+     "lesson"
+    ],
+    [
+     "literal",
+     "experiment"
+    ],
+    [
+     "literal",
+     "essay"
+    ]
+   ],
+   "readMinutes": [
+    "number"
+   ],
+   "publishedAt": [
+    "number"
+   ]
+  },
+  "kreatorTestimonials": {
+   "author": [
+    "string"
+   ],
+   "role": [
+    "string"
+   ],
+   "company": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "quote": [
+    "string"
+   ],
+   "rating": [
+    "number"
+   ],
+   "channel": [
+    "optional",
+    [
+     "union",
+     [
+      "union",
+      [
+       "literal",
+       "instagram"
+      ],
+      [
+       "literal",
+       "tiktok"
+      ],
+      [
+       "literal",
+       "youtube"
+      ],
+      [
+       "literal",
+       "twitter"
+      ],
+      [
+       "literal",
+       "newsletter"
+      ],
+      [
+       "literal",
+       "linkedin"
+      ]
+     ],
+     [
+      "literal",
+      "client"
+     ],
+     [
+      "literal",
+      "audience"
+     ]
+    ]
+   ],
+   "avatar": [
+    "string"
+   ],
+   "gradient": [
+    "string"
+   ],
+   "featured": [
+    "optional",
+    [
+     "boolean"
+    ]
+   ],
+   "receivedAt": [
+    "number"
+   ]
+  },
+  "kreatorFeaturedClients": {
+   "name": [
+    "string"
+   ],
+   "initial": [
+    "string"
+   ],
+   "gradient": [
+    "string"
+   ]
+  },
+  "kreatorPrinciples": {
+   "text": [
+    "string"
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "kreatorTimeline": {
+   "year": [
+    "string"
+   ],
+   "milestone": [
+    "string"
+   ]
+  },
+  "kreatorMonetizationSources": {
+   "kind": [
+    "union",
+    [
+     "literal",
+     "sponsor"
+    ],
+    [
+     "literal",
+     "affiliate"
+    ],
+    [
+     "literal",
+     "product"
+    ],
+    [
+     "literal",
+     "course"
+    ],
+    [
+     "literal",
+     "subscription"
+    ]
+   ],
+   "label": [
+    "string"
+   ],
+   "amountIdr": [
+    "number"
+   ],
+   "share": [
+    "number"
+   ],
+   "growth": [
+    "number"
+   ]
+  },
+  "kreatorMonetizationMonths": {
+   "period": [
+    "string"
+   ],
+   "amountIdr": [
+    "number"
+   ]
+  },
+  "kreatorPayouts": {
+   "source": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "sponsor"
+    ],
+    [
+     "literal",
+     "affiliate"
+    ],
+    [
+     "literal",
+     "product"
+    ],
+    [
+     "literal",
+     "course"
+    ],
+    [
+     "literal",
+     "subscription"
+    ]
+   ],
+   "amountIdr": [
+    "number"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "scheduled"
+    ],
+    [
+     "literal",
+     "in-review"
+    ],
+    [
+     "literal",
+     "paid"
+    ]
+   ],
+   "dueAt": [
+    "number"
+   ]
+  },
+  "subscribers": {
+   "email": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "confirmed"
+    ],
+    [
+     "literal",
+     "unsubscribed"
+    ]
+   ],
+   "source": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "pages": {
+   "entryId": [
+    "string"
+   ],
+   "slug": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "landingSections": {
+   "sectionId": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "siteSettings": {
+   "siteName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "tagline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactEmail": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "brandColor": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themeDefault": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themePreset": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "logoUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "faviconUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "socials": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "seoDescription": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "aboutHeadline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "aboutImageUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "analyticsId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "onboardedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "comment_threads": {
+   "tenantId": [
+    "union",
+    [
+     "string"
+    ],
+    [
+     "null"
+    ]
+   ],
+   "actorId": [
+    "string"
+   ],
+   "targetKind": [
+    "string"
+   ],
+   "targetId": [
+    "string"
+   ],
+   "targetSubId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "parentId": [
+    "optional",
+    [
+     "id",
+     "comment_threads"
+    ]
+   ],
+   "body": [
+    "string"
+   ],
+   "resolvedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "deletedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "notion_docs": {
+   "slug": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "page"
+    ],
+    [
+     "literal",
+     "database"
+    ]
+   ],
+   "data": [
+    "any"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "paymentOrders": {
+   "userId": [
+    "optional",
+    [
+     "id",
+     "users"
+    ]
+   ],
+   "buyer": [
+    "optional",
+    [
+     "object",
+     {
+      "name": [
+       "string"
+      ],
+      "email": [
+       "string"
+      ],
+      "phone": [
+       "optional",
+       [
+        "string"
+       ]
+      ]
+     }
+    ]
+   ],
+   "orderId": [
+    "string"
+   ],
+   "amount": [
+    "number"
+   ],
+   "currency": [
+    "string"
+   ],
+   "provider": [
+    "union",
+    [
+     "literal",
+     "midtrans"
+    ],
+    [
+     "literal",
+     "doku"
+    ],
+    [
+     "literal",
+     "stripe"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "client_claimed"
+    ],
+    [
+     "literal",
+     "paid"
+    ],
+    [
+     "literal",
+     "failed"
+    ],
+    [
+     "literal",
+     "expired"
+    ],
+    [
+     "literal",
+     "refunded"
+    ]
+   ],
+   "providerTransactionId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "snapToken": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "checkoutUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "paymentChannel": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "paymentInstructions": [
+    "optional",
+    [
+     "any"
+    ]
+   ],
+   "metadata": [
+    "optional",
+    [
+     "any"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "paidAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "expiresAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "paymentWebhookEvents": {
+   "provider": [
+    "string"
+   ],
+   "eventType": [
+    "string"
+   ],
+   "requestId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "payload": [
+    "any"
+   ],
+   "receivedAt": [
+    "number"
+   ],
+   "processed": [
+    "boolean"
+   ]
+  }
+ },
+ "saas-marketing-os": {
+  "saasPricing": {
+   "name": [
+    "string"
+   ],
+   "price": [
+    "string"
+   ],
+   "period": [
+    "string"
+   ],
+   "blurb": [
+    "string"
+   ],
+   "bullets": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "cta": [
+    "object",
+    {
+     "label": [
+      "string"
+     ],
+     "href": [
+      "string"
+     ]
+    }
+   ],
+   "featured": [
+    "boolean"
+   ],
+   "icon": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "saasFeatures": {
+   "title": [
+    "string"
+   ],
+   "blurb": [
+    "string"
+   ],
+   "icon": [
+    "string"
+   ]
+  },
+  "saasPosts": {
+   "slug": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "excerpt": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "author": [
+    "string"
+   ],
+   "publishedAt": [
+    "number"
+   ],
+   "tags": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "cover": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "status": [
+    "optional",
+    [
+     "union",
+     [
+      "literal",
+      "draft"
+     ],
+     [
+      "literal",
+      "scheduled"
+     ],
+     [
+      "literal",
+      "published"
+     ]
+    ]
+   ]
+  },
+  "saasChangelog": {
+   "version": [
+    "string"
+   ],
+   "date": [
+    "number"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "feature"
+    ],
+    [
+     "literal",
+     "fix"
+    ],
+    [
+     "literal",
+     "chore"
+    ]
+   ],
+   "title": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ]
+  },
+  "saasCustomers": {
+   "email": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "plan": [
+    "union",
+    [
+     "literal",
+     "free"
+    ],
+    [
+     "literal",
+     "team"
+    ],
+    [
+     "literal",
+     "scale"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "trial"
+    ],
+    [
+     "literal",
+     "active"
+    ],
+    [
+     "literal",
+     "churned"
+    ]
+   ],
+   "startedAt": [
+    "number"
+   ]
+  },
+  "saasSubscriptions": {
+   "customerId": [
+    "string"
+   ],
+   "customerEmail": [
+    "string"
+   ],
+   "plan": [
+    "union",
+    [
+     "literal",
+     "team"
+    ],
+    [
+     "literal",
+     "scale"
+    ]
+   ],
+   "mrrCents": [
+    "number"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "active"
+    ],
+    [
+     "literal",
+     "trialing"
+    ],
+    [
+     "literal",
+     "past_due"
+    ],
+    [
+     "literal",
+     "canceled"
+    ]
+   ],
+   "renewsAt": [
+    "number"
+   ]
+  },
+  "saasLeads": {
+   "email": [
+    "string"
+   ],
+   "name": [
+    "string"
+   ],
+   "source": [
+    "union",
+    [
+     "literal",
+     "website"
+    ],
+    [
+     "literal",
+     "referral"
+    ],
+    [
+     "literal",
+     "ad"
+    ],
+    [
+     "literal",
+     "event"
+    ]
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "new"
+    ],
+    [
+     "literal",
+     "contacted"
+    ],
+    [
+     "literal",
+     "qualified"
+    ],
+    [
+     "literal",
+     "won"
+    ],
+    [
+     "literal",
+     "lost"
+    ]
+   ],
+   "ts": [
+    "number"
+   ],
+   "message": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "saasIntegrations": {
+   "provider": [
+    "union",
+    [
+     "literal",
+     "slack"
+    ],
+    [
+     "literal",
+     "linear"
+    ],
+    [
+     "literal",
+     "hubspot"
+    ],
+    [
+     "literal",
+     "resend"
+    ],
+    [
+     "literal",
+     "stripe"
+    ],
+    [
+     "literal",
+     "github"
+    ],
+    [
+     "literal",
+     "intercom"
+    ],
+    [
+     "literal",
+     "segment"
+    ]
+   ],
+   "label": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "connected"
+    ],
+    [
+     "literal",
+     "disconnected"
+    ],
+    [
+     "literal",
+     "error"
+    ]
+   ],
+   "webhookUrl": [
+    "string"
+   ],
+   "scopes": [
+    "array",
+    [
+     "string"
+    ]
+   ],
+   "lastSyncAt": [
+    "number"
+   ],
+   "secretHint": [
+    "string"
+   ],
+   "logo": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "notes": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "saasAnalytics": {
+   "week": [
+    "string"
+   ],
+   "mrrCents": [
+    "number"
+   ],
+   "newCustomers": [
+    "number"
+   ],
+   "churnedCustomers": [
+    "number"
+   ],
+   "trials": [
+    "number"
+   ],
+   "trialsConverted": [
+    "number"
+   ]
+  },
+  "saasFeatureMatrix": {
+   "category": [
+    "string"
+   ],
+   "categoryIcon": [
+    "string"
+   ],
+   "categoryBlurb": [
+    "string"
+   ],
+   "title": [
+    "string"
+   ],
+   "body": [
+    "string"
+   ],
+   "plan": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "saasUseCases": {
+   "industry": [
+    "string"
+   ],
+   "problem": [
+    "string"
+   ],
+   "solution": [
+    "string"
+   ],
+   "outcome": [
+    "string"
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "saasPricingMatrix": {
+   "category": [
+    "string"
+   ],
+   "label": [
+    "string"
+   ],
+   "free": [
+    "string"
+   ],
+   "team": [
+    "string"
+   ],
+   "scale": [
+    "string"
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "saasPricingFaq": {
+   "q": [
+    "string"
+   ],
+   "a": [
+    "string"
+   ],
+   "order": [
+    "number"
+   ]
+  },
+  "subscribers": {
+   "email": [
+    "string"
+   ],
+   "status": [
+    "union",
+    [
+     "literal",
+     "pending"
+    ],
+    [
+     "literal",
+     "confirmed"
+    ],
+    [
+     "literal",
+     "unsubscribed"
+    ]
+   ],
+   "source": [
+    "string"
+   ],
+   "ts": [
+    "number"
+   ]
+  },
+  "pages": {
+   "entryId": [
+    "string"
+   ],
+   "slug": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "landingSections": {
+   "sectionId": [
+    "string"
+   ],
+   "data": [
+    "any"
+   ]
+  },
+  "siteSettings": {
+   "siteName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "tagline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactEmail": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactPhone": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactAddress": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "brandColor": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themeDefault": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themePreset": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "logoUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "faviconUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "socials": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "seoDescription": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "aboutHeadline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "aboutImageUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "analyticsId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "onboardedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ]
+  },
+  "comment_threads": {
+   "tenantId": [
+    "union",
+    [
+     "string"
+    ],
+    [
+     "null"
+    ]
+   ],
+   "actorId": [
+    "string"
+   ],
+   "targetKind": [
+    "string"
+   ],
+   "targetId": [
+    "string"
+   ],
+   "targetSubId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "parentId": [
+    "optional",
+    [
+     "id",
+     "comment_threads"
+    ]
+   ],
+   "body": [
+    "string"
+   ],
+   "resolvedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "deletedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "notion_docs": {
+   "slug": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "page"
+    ],
+    [
+     "literal",
+     "database"
+    ]
+   ],
+   "data": [
+    "any"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  }
+ },
+ "notion-page-clone-os": {
+  "siteSettings": {
+   "siteName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "tagline": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "ownerName": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "contactEmail": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "brandColor": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themeDefault": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "themePreset": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "logoUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "faviconUrl": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "socials": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "seoDescription": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "analyticsId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "onboardedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "signupPolicy": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "inviteKey": [
+    "optional",
+    [
+     "string"
+    ]
+   ]
+  },
+  "notion_docs": {
+   "slug": [
+    "string"
+   ],
+   "kind": [
+    "union",
+    [
+     "literal",
+     "page"
+    ],
+    [
+     "literal",
+     "database"
+    ],
+    [
+     "literal",
+     "workspace"
+    ]
+   ],
+   "data": [
+    "any"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  },
+  "comment_threads": {
+   "tenantId": [
+    "union",
+    [
+     "string"
+    ],
+    [
+     "null"
+    ]
+   ],
+   "actorId": [
+    "string"
+   ],
+   "targetKind": [
+    "string"
+   ],
+   "targetId": [
+    "string"
+   ],
+   "targetSubId": [
+    "optional",
+    [
+     "string"
+    ]
+   ],
+   "parentId": [
+    "optional",
+    [
+     "id",
+     "comment_threads"
+    ]
+   ],
+   "body": [
+    "string"
+   ],
+   "resolvedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "deletedAt": [
+    "optional",
+    [
+     "number"
+    ]
+   ],
+   "createdAt": [
+    "number"
+   ],
+   "updatedAt": [
+    "number"
+   ]
+  }
+ }
+}

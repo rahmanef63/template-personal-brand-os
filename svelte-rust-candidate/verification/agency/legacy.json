@@ -1,0 +1,187 @@
+[
+  {
+    "slug": "personal-brand-os",
+    "commit": "ab16bf14c8ccc0171d165cde78d219066f9239c8",
+    "blob": "eb14b195cfccab0dc53e6256cac80a8e2994f1c8",
+    "tables": 12,
+    "rows": 20,
+    "preserved": [
+      "pbOrders",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ],
+    "relinked": 2,
+    "staleIdFields": [],
+    "changedReferences": 0,
+    "remaining": 0
+  },
+  {
+    "slug": "riset-kit",
+    "commit": "28df5e436823b8a1920fb46f4331b281b2e154b2",
+    "blob": "585a2342cadba76aa852b2fd3d90bc79dde920c0",
+    "tables": 11,
+    "rows": 12,
+    "preserved": [
+      "risetPublications",
+      "risetInsights",
+      "risetReadingList",
+      "subscribers",
+      "risetAboutPrinciples",
+      "risetAboutTimeline",
+      "comment_threads",
+      "notion_docs"
+    ],
+    "relinked": 0,
+    "staleIdFields": [
+      "risetNotes.linkedDocIds.0",
+      "risetCitations.docId",
+      "risetLitReviews.docIds.0",
+      "risetLitReviews.matrix.0.docId",
+      "risetAiSessions.docId",
+      "risetProjects.collaboratorIds.0",
+      "risetProjects.linkedDocIds.0",
+      "risetProjects.linkedNoteIds.0",
+      "risetCollaborators.projectIds.0"
+    ],
+    "changedReferences": 9,
+    "remaining": 0
+  },
+  {
+    "slug": "wirausaha-os",
+    "commit": "0d923daabf0bcdee3e22cf3048bcc2a03f7e6f1e",
+    "blob": "22c8193941ce83b1f958dab0f7e1e833f5bc6d08",
+    "tables": 15,
+    "rows": 17,
+    "preserved": [
+      "subscribers",
+      "wirausahaLeads",
+      "comment_threads",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ],
+    "relinked": 0,
+    "staleIdFields": [
+      "wirausahaProducts.businessId",
+      "wirausahaOrders.businessId",
+      "wirausahaOrders.customerId",
+      "wirausahaOrders.items.0.productId",
+      "wirausahaFinance.businessId",
+      "wirausahaStaff.businessId",
+      "wirausahaCatalog.productId",
+      "wirausahaStores.businessId",
+      "wirausahaReviews.storeId"
+    ],
+    "changedReferences": 11,
+    "remaining": 0
+  },
+  {
+    "slug": "konsultan-os",
+    "commit": "fb4fbbadbc700e8cf1256e37319dc81cb3d751fc",
+    "blob": "82a4d38de688e2b29e2566cc0e43748063511ddf",
+    "tables": 11,
+    "rows": 13,
+    "preserved": [
+      "konsultanServices",
+      "konsultanTeam",
+      "konsultanFaqs",
+      "subscribers",
+      "konsultanContactSubmissions",
+      "comment_threads",
+      "notion_docs"
+    ],
+    "relinked": 0,
+    "staleIdFields": [
+      "konsultanProposals.clientId",
+      "konsultanContracts.clientId",
+      "konsultanContracts.proposalId",
+      "konsultanProjects.clientId",
+      "konsultanProjects.contractId",
+      "konsultanInvoices.clientId",
+      "konsultanInvoices.projectId",
+      "konsultanDocuments.projectId",
+      "konsultanCalendarEvents.clientId",
+      "konsultanCalendarEvents.projectId"
+    ],
+    "changedReferences": 12,
+    "remaining": 0
+  },
+  {
+    "slug": "agency-studio-os",
+    "commit": "6c55123f8bb4cf4f17f8a8c902d8f56221fa1966",
+    "blob": "602832b8408dbc587569b3215116b19b0b71d2d4",
+    "tables": 13,
+    "rows": 16,
+    "preserved": [
+      "agencyProcessSteps",
+      "comment_threads",
+      "notion_docs"
+    ],
+    "relinked": 0,
+    "staleIdFields": [
+      "agencyComments.postId"
+    ],
+    "changedReferences": 1,
+    "remaining": 0
+  },
+  {
+    "slug": "kreator-studio-os",
+    "commit": "3c314e62a5883ef8c17fea033cf2e30b2b487223",
+    "blob": "93f24a2c0ec4e6ec40b3f71462fa13a554fd6659",
+    "tables": 19,
+    "rows": 22,
+    "preserved": [
+      "kreatorOrders",
+      "kreatorPrinciples",
+      "kreatorTimeline",
+      "subscribers",
+      "comment_threads",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ],
+    "relinked": 0,
+    "staleIdFields": [
+      "kreatorComments.postRef"
+    ],
+    "changedReferences": 1,
+    "remaining": 0
+  },
+  {
+    "slug": "saas-marketing-os",
+    "commit": "1406f247cb1ea865cfbdbc11fa31fa93a22c1a20",
+    "blob": "be3e15124266d18ab6c609cf59156a53d37658b0",
+    "tables": 12,
+    "rows": 15,
+    "preserved": [
+      "saasFeatureMatrix",
+      "saasUseCases",
+      "saasPricingMatrix",
+      "saasPricingFaq",
+      "subscribers",
+      "comment_threads",
+      "notion_docs"
+    ],
+    "relinked": 0,
+    "staleIdFields": [
+      "saasSubscriptions.customerId"
+    ],
+    "changedReferences": 1,
+    "remaining": 0
+  },
+  {
+    "slug": "notion-page-clone-os",
+    "commit": "30dcf8eac2731aa91d2d0a5b5c919e5b7f374d1d",
+    "blob": "b1ec6cf8cb716a902bd721d313332fd3d56001a7",
+    "tables": 2,
+    "rows": 4,
+    "preserved": [
+      "comment_threads"
+    ],
+    "relinked": 0,
+    "staleIdFields": [],
+    "changedReferences": 0,
+    "remaining": 0
+  }
+]

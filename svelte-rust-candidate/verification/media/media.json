@@ -1,0 +1,366 @@
+{
+  "checks": [
+    "Berkas rusak, SVG dan gambar di atas batas ditolak tanpa perubahan.",
+    "Pratinjau, urungkan, kegagalan 503 dan simpan ulang sampul jurnal.",
+    "Sampul karya, foto profil, logo transparan dan ikon disimpan.",
+    "Seluruh isi 16 tabel selain lima bidang media tetap identik saat unggah.",
+    "Tamu melihat tiga halaman terbit dengan lima gambar yang identik dengan arsip WebP.",
+    "Dua server tenant terpisah, sesi silang, URL silang, unggah dan impor asing ditolak.",
+    "Unduhan dan pemulihan di server baru cocok byte demi byte. Rollback mencabut kelima URL.",
+    "Berkas draf hanya terlihat dalam sesi editorial."
+  ],
+  "uploads": [
+    {
+      "field": "posts.cover",
+      "type": "image/png",
+      "inputBytes": 261205,
+      "from": "2400×1200",
+      "to": "2048×1024"
+    },
+    {
+      "field": "portfolio/pendar-kopi",
+      "type": "image/jpeg",
+      "inputBytes": 113566
+    },
+    {
+      "field": "profileImageUrl",
+      "type": "image/webp",
+      "inputBytes": 18384
+    },
+    {
+      "field": "logoUrl",
+      "type": "image/png",
+      "inputBytes": 41944
+    },
+    {
+      "field": "faviconUrl",
+      "type": "image/png",
+      "inputBytes": 4213
+    }
+  ],
+  "assets": [
+    {
+      "bytes": 56908,
+      "hash": "e08439dac4e6bbca71850b8d70e62a0d548a3f4b7de41371aa34ee60eeaee441"
+    },
+    {
+      "bytes": 43118,
+      "hash": "840fdd798226dd233c870cd508045f026b7fd66c801214ac7a2efc4b6065a17f"
+    },
+    {
+      "bytes": 10950,
+      "hash": "63f69e750b390f6f92797ac4508b142b20fb664b79efe46a31f950204adf053a"
+    },
+    {
+      "bytes": 14688,
+      "hash": "ee43c201190c60eb88bad495fd437201e40933f7eefc69660a960747a7593ace"
+    },
+    {
+      "bytes": 2270,
+      "hash": "dd8148af5e4794f253cc1b5a4e1c89f125a63b1aa7727ad5fd97ed12cf807896"
+    }
+  ],
+  "requests": [],
+  "errors": [],
+  "audits": [
+    {
+      "name": "Pemilik",
+      "passes": 27,
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "Pemilik 320 / 200%",
+      "passes": 27,
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "post 320 / 200%",
+      "passes": 19,
+      "manual": [],
+      "violations": []
+    },
+    {
+      "name": "work 320 / 200%",
+      "passes": 19,
+      "manual": [],
+      "violations": []
+    },
+    {
+      "name": "profile 320 / 200%",
+      "passes": 19,
+      "manual": [],
+      "violations": []
+    },
+    {
+      "name": "Editor draf",
+      "passes": 25,
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Editor",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "name": "Editor",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "name": "Editor",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "name": "Editor",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "name": "Editor",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "Editor",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "name": "post",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "name": "post",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "name": "post",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "name": "post",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "name": "post",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "name": "post",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "post menu",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "work",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "name": "work",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "name": "work",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "name": "work",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "name": "work",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "name": "work",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "work menu",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "profile",
+      "width": 1280,
+      "scroll": 1280,
+      "font": "16px"
+    },
+    {
+      "name": "profile",
+      "width": 390,
+      "scroll": 390,
+      "font": "16px"
+    },
+    {
+      "name": "profile",
+      "width": 768,
+      "scroll": 768,
+      "font": "16px"
+    },
+    {
+      "name": "profile",
+      "width": 1440,
+      "scroll": 1440,
+      "font": "16px"
+    },
+    {
+      "name": "profile",
+      "width": 320,
+      "scroll": 320,
+      "font": "16px"
+    },
+    {
+      "name": "profile",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    },
+    {
+      "name": "profile menu",
+      "width": 320,
+      "scroll": 320,
+      "font": "32px"
+    }
+  ],
+  "shots": {
+    "after-admin": "45a44eb777565977b9772d32dd0f7e35a6cde32405fc518a1700a587b414dee2",
+    "after-panel": "70c68f4a534464580d6d20c343cab2589ff749d340fc2d8477a1c5710551fac0",
+    "touch": "186cf36d586028acaf112012e09febe6723e6a1fd306ca896b9fbfc72c5aa34b",
+    "after-post1280": "9b249ef7b42751cb2750e3b3b8596dab44a7ff41cd2eade976b987ee3287909e",
+    "after-post390": "21f52c0552eb179072a56784c69b43bc9473310f6a95895915721b3e33cb10a6",
+    "double-post": "f7bd10e0138cfa416bd3dd7cf29ad5789456252db996dc986c630430d51c5e78",
+    "after-work1280": "3f570af1a39bff6fa2ff7255c685ccfa237985c89274b607717d4be020f45930",
+    "after-work390": "796eb4a0b5811212a7f9a13464507542fd69397669e09437b73d70d35b0ee66c",
+    "after-profile1280": "59c1c8c5e4a61af28f8900e34f46f1fc1da9680723a78c75b562e7cd59cf321e",
+    "after-profile390": "a2973a9c07a40039900ce03e934ffde7a6640cc4ca621a8ba95c365bfa3aff5c",
+    "restored-post1280": "9b249ef7b42751cb2750e3b3b8596dab44a7ff41cd2eade976b987ee3287909e"
+  },
+  "http": [
+    {
+      "label": "Tamu mengunggah",
+      "status": 401
+    },
+    {
+      "label": "B menulis sebagai A",
+      "status": 403
+    },
+    {
+      "label": "Template lain menulis media",
+      "status": 404
+    },
+    {
+      "label": "Pemilik B membaca URL A",
+      "status": 404
+    },
+    {
+      "label": "Pemilik A membaca jalur B",
+      "status": 404
+    },
+    {
+      "label": "B menerima arsip A · check",
+      "status": 422
+    },
+    {
+      "label": "B menerima arsip A · import",
+      "status": 422
+    },
+    {
+      "label": "v1 tanpa berkas tujuan",
+      "status": 422
+    },
+    {
+      "label": "B mengunggah salinan sendiri",
+      "status": 200
+    },
+    {
+      "label": "A membaca gambar identik milik B",
+      "status": 404
+    },
+    {
+      "label": "B membaca gambar identik milik A",
+      "status": 404
+    },
+    {
+      "label": "Sesi A dipakai di B",
+      "status": 401
+    },
+    {
+      "label": "Gambar valid ditukar tanpa mengubah hash",
+      "status": 422
+    },
+    {
+      "label": "Editor membaca draf",
+      "status": 200
+    },
+    {
+      "label": "Tamu membaca media draf",
+      "status": 404
+    },
+    {
+      "label": "Tamu membaca artikel draf",
+      "status": 404
+    },
+    {
+      "label": "Editor mengubah profil",
+      "status": 403
+    }
+  ],
+  "recovery": {
+    "tables": 16,
+    "rows": 25,
+    "size": 264071,
+    "exported": "e8e1b50e8dda5177088792d9258cca788d4ef9e23898e28aad8bfd9c3eee2604",
+    "restored": "e8e1b50e8dda5177088792d9258cca788d4ef9e23898e28aad8bfd9c3eee2604",
+    "initial": "05587a034c5b23f43cd6408cd40da06dd4d27be24522abf658e28b9449dad093",
+    "rolledBack": "05587a034c5b23f43cd6408cd40da06dd4d27be24522abf658e28b9449dad093",
+    "imagesAfterRollback": 0
+  }
+}

@@ -1,0 +1,8 @@
+PASS personal-brand-os 422 422 true
+PASS riset-kit 422 422 true
+PASS wirausaha-os 422 422 true
+PASS konsultan-os 422 422 true
+PASS agency-studio-os 422 422 true
+PASS kreator-studio-os 422 422 true
+PASS saas-marketing-os 422 422 true
+PASS notion-page-clone-os 422 422 true

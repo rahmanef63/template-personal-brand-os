@@ -1,0 +1,10 @@
+$ node tests/layers.mjs
+PASS 28 pilihan tampil luring, Escape mengembalikan fokus dan pembatalan menjaga arsip.
+PASS Empat lapisan tersimpan setelah galat 503, urutan dan opasitas tepat, satu gambar nonaktif privat.
+PASS Galeri enam gambar melalui draf, terbit, penarikan, terbit ulang. Sitemap dan izin WebP mengikuti publikasi.
+PASS Dua beranda, tautan utama dan galeri 1–3 kolom pada lima lebar. Pembesar diuji dengan sentuh dan papan ketik.
+PASS Dua tenant terpisah menolak sesi, jalur, referensi dan impor silang, termasuk salinan gambar identik.
+PASS Pemulihan identik untuk 16 tabel, tiga WebP dan tiga tangkapan layar. Rollback mengembalikan arsip awal.
+PASS Isi teks profil dan karya sama di A/B pada lima lebar. Beranda tanpa hero menampilkan karya yang sama.
+PASS Latar cadangan, peneduh, penonaktifan dan penghapusan terkonfirmasi mempertahankan halaman induk.
+OK 45 HTTP 23 layouts 15 axe 13 photos

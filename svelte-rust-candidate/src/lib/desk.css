@@ -1,0 +1,250 @@
+.desk {
+  min-height: 100svh;
+  background: #f6f4ec;
+  color: #202b26;
+  font:
+    16px/1.55 Arial,
+    sans-serif;
+  padding: 0 clamp(18px, 5vw, 90px);
+  overflow-wrap: anywhere;
+}
+.desk :is(header, main) {
+  max-width: 1160px;
+  margin: auto;
+}
+.desk :is(header, nav, .word, .headline, .actions, .story) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.desk header {
+  border-bottom: 1px solid #bebdb2;
+  min-height: 84px;
+  padding: 14px 0;
+}
+.desk main {
+  padding-bottom: 70px;
+}
+.desk .word {
+  font:
+    bold 21px Georgia,
+    serif;
+  text-decoration: none;
+  gap: 9px;
+}
+.desk .word span {
+  font: 37px/1 Arial;
+  color: #aa3219;
+}
+.desk a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+.desk :is(nav, a, button) {
+  min-height: 44px;
+  align-content: center;
+}
+.desk .overline,
+.desk label,
+.desk small {
+  font: bold 12px/1.4 Arial;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.desk .overline {
+  color: #95371e;
+}
+.desk :is(h1, h2) {
+  font:
+    400 clamp(42px, 5.2vw, 82px)/1 Georgia,
+    serif;
+  letter-spacing: -0.048em;
+  margin: 12px 0 24px;
+}
+.desk h2 {
+  font-size: clamp(28px, 2.6vw, 36px);
+  margin: 24px 0 18px;
+}
+.desk .desk-message {
+  position: sticky;
+  z-index: 4;
+  top: 0;
+  background: #f6f4ec;
+  color: #26573f;
+  padding: 8px 0;
+  min-height: 44px;
+}
+.desk .desk-message strong {
+  color: #9f2c15;
+}
+.desk :is(.split, .two) {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
+  gap: clamp(32px, 5vw, 80px);
+  align-items: start;
+}
+.desk .two {
+  gap: 16px;
+}
+.desk :is(input, textarea, button) {
+  font: inherit;
+  color: inherit;
+}
+.desk :is(input, textarea) {
+  font:
+    16px/1.45 Arial,
+    sans-serif;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px;
+  margin-top: 6px;
+  background: #fffffb;
+  border: 1px solid #8d9288;
+  border-radius: 4px;
+  resize: vertical;
+}
+.desk input[type='color'] {
+  padding: 4px;
+}
+.desk input[readonly] {
+  background: #efece6;
+}
+.desk label {
+  display: block;
+  margin: 12px 0;
+}
+.desk button,
+.desk .download {
+  display: inline-block;
+  padding: 11px 18px;
+  border: 1px solid #233a2e;
+  border-radius: 24px;
+  color: white;
+  background: #233a2e;
+  cursor: pointer;
+  font: 600 15px/1.25 Arial;
+  text-decoration: none;
+}
+.desk button.quiet {
+  background: transparent;
+  color: #263a2e;
+}
+.desk :is(a, button, input, textarea, summary):focus-visible {
+  outline: 3px solid #ab3719;
+  outline-offset: 4px;
+  scroll-margin: 66px;
+}
+.desk button:hover:enabled,
+.desk .download:hover {
+  background: #95371e;
+  color: white;
+}
+.desk button:disabled {
+  cursor: default;
+  color: #545952;
+  background: transparent;
+}
+.desk .actions {
+  justify-content: flex-start;
+  margin-top: 20px;
+}
+.desk .paper {
+  padding: clamp(18px, 3vw, 42px);
+  background: #fffef9;
+  border: 1px solid #deded2;
+  border-radius: 8px;
+}
+.desk .paper h2 {
+  margin-top: 0;
+}
+.desk ul {
+  list-style: none;
+  margin: 0 0 40px;
+  padding: 0;
+}
+.desk .story {
+  display: flex;
+  border: 0;
+  border-top: 1px solid #c4c7bb;
+  border-radius: 0;
+  min-height: 68px;
+  width: 100%;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  flex-wrap: nowrap;
+  padding: 12px 6px;
+  font:
+    21px/1.25 Georgia,
+    serif;
+}
+.desk .story small {
+  font-size: 10px;
+}
+.desk details {
+  border-top: 1px solid #c4c7bb;
+}
+.desk summary {
+  cursor: pointer;
+  padding: 12px 0;
+}
+.desk .signin {
+  max-width: 510px;
+  margin: 9vh auto;
+}
+.desk :is(.backup, footer) {
+  border-top: 1px solid #c4c7bb;
+  margin: 42px 0 0;
+  padding-top: 28px;
+}
+.desk .backup > * {
+  max-width: 632px;
+}
+.desk .proof {
+  padding: 40px;
+  background: #20392e;
+  color: #fffdf1;
+  display: grid;
+  gap: 16px;
+}
+.desk .proof .overline {
+  color: inherit;
+}
+.desk .proof div {
+  width: min(140px, 80%);
+  aspect-ratio: 1;
+  border-radius: 50% 50% 0;
+  transform: rotate(8deg);
+  margin: 30px auto;
+}
+.desk .proof h2 {
+  font-size: clamp(44px, 5vw, 76px);
+}
+@media (max-width: 730px) {
+  .desk :is(.split, .two) {
+    grid-template-columns: 1fr;
+  }
+  .desk .two {
+    gap: 0;
+  }
+  .desk .headline {
+    margin-bottom: 15px;
+  }
+  .desk .story {
+    font-size: 18px;
+  }
+  .desk nav {
+    gap: 16px;
+    font-size: 14px;
+  }
+  .desk .paper label {
+    margin: 8px 0;
+  }
+  .desk input[type='file'] {
+    font-size: 14px;
+  }
+}

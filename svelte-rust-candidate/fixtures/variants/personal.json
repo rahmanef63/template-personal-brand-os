@@ -1,0 +1,36 @@
+{
+  "pbOrders": [
+    {
+      "_id": "local-order-1", "_creationTime": 1789219210000,
+      "orderId": "PB-FIXTURE-A",
+      "buyer": { "name": "Pembeli Contoh", "email": "private-buyer@example.invalid", "phone": "0000" },
+      "items": [{ "slug":"kemasan", "name":"Desain kemasan", "qty":2, "price":3000000, "priceLabel":"Rp3 juta" }],
+      "totalLabel": "Rp 6.000.000", "status": "new", "ts": 1789219210000
+    }
+  ],
+  "paymentOrders": [
+    {
+      "_id": "local-payment-1", "_creationTime": 1789219209900,
+      "orderId": "PB-FIXTURE-A", "amount":6000000, "currency":"IDR", "provider":"doku",
+      "status":"paid", "createdAt":1789219209900, "paidAt":1789219800000,
+      "providerTransactionId":"offline-payment-1", "metadata":{"fixture":true}
+    }
+  ],
+  "paymentWebhookEvents":[
+    {
+      "_id":"event-1", "_creationTime":1789219800000,
+      "provider":"doku","eventType":"payment","requestId":"offline-event-1",
+      "payload":{"orderId":"PB-FIXTURE-A","fixture":true},"receivedAt":1789219800000,"processed":true
+    }
+  ],
+  "notion_docs":[
+    {
+      "_id":"note-1", "_creationTime":1789219200000, "slug":"catatan-internal", "kind":"page",
+      "data":{"title":"Catatan privat pemilik","blocks":[{"id":"block-1","type":"text","text":"Rencana pribadi"}],"font":"default","locked":true},
+      "updatedAt":1789219200000
+    },
+    {
+      "_id":"note-2","slug":"referensi","kind":"database","data":{"db":{"id":"db-1","title":"Daftar internal"},"rows":[{"id":"row-1","values":{"label":"Üji"}}]},"updatedAt":1789219200000
+    }
+  ]
+}

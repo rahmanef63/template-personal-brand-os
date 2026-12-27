@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "Dua baris pages dan satu baris landingSections dari fungsi asli dimuat persis via v1. Empat tabel tambahan tetap utuh.",
+    "Rute bertingkat memberi HTTP 200. Referensi eksternal tidak dikirim ke pembaca. Hero bawaan memakai kunci /hero.webp.",
+    "Setelah pembalikan urutan, alt kosong, spasi Unicode, URL lama, blok teks, FAQ dan halaman tetangga tetap sama.",
+    "Referensi eksternal baru ditolak. Semua 28 nilai sumber melewati Rust dan proyeksi publik dalam urutan asli.",
+    "Perubahan opasitas tersimpan tanpa mengganti ID, judul, urutan atau konfigurasi hero dari sumber."
+  ],
+  "sourceRows": 3,
+  "sourceRowsSHA256": "9d0346b7a404e7a62f090f516550cd4db6f9494e3d14a1bde2720dca6b7b2e6f",
+  "presets": 28,
+  "legacyTables": 12,
+  "v2Tables": 16
+}

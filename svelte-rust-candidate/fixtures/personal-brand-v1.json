@@ -1,0 +1,268 @@
+{
+  "snapshotVersion": 1,
+  "exportedAt": 1798200000000,
+  "tables": {
+    "posts": [
+      {
+        "_id": "demo_posts_1",
+        "_creationTime": 1789219200000,
+        "slug": "mulai-dari-percakapan",
+        "title": "Mulai dari percakapan, bukan logo",
+        "excerpt": "Pertanyaan pertama untuk toko kopi kecil di sudut kota.",
+        "body": "Kebiasaan orang di balik meja kasir memberi saya arah sebelum sketsa pertama dibuat.\n\nDi Pendar, sapaan singkat di pagi hari menjadi dasar rancangan huruf yang hangat. Uji cetaknya kami lakukan di gelas kecil, tempat desain ini paling sering dilihat.",
+        "tag": "Proses",
+        "status": "published",
+        "author": "Amara Sari",
+        "cover": "",
+        "publishedAt": 1789219200000,
+        "views": 0,
+        "readMin": 2
+      },
+      {
+        "_id": "demo_posts_2",
+        "_creationTime": 1789132800000,
+        "slug": "ruang-di-layar-kecil",
+        "title": "Mengatur jarak untuk layar kecil",
+        "excerpt": "Membaca ulang ritme halaman di layar ponsel.",
+        "body": "Saat lebar layar menyusut, satu baris tambahan bisa mengubah urutan baca. Saya mulai dari judul terpanjang, lalu memeriksa label dan tombol dengan ukuran teks yang lebih besar.",
+        "tag": "Tipografi",
+        "status": "published",
+        "author": "Amara Sari",
+        "cover": "",
+        "publishedAt": 1788355200000,
+        "views": 0,
+        "readMin": 3
+      },
+      {
+        "_id": "demo_posts_3",
+        "_creationTime": 1789046400000,
+        "slug": "lokakarya",
+        "title": "Rencana lokakarya internal",
+        "excerpt": "Catatan untuk pekan depan.",
+        "body": "Draf contoh yang hanya tersedia di meja editor.",
+        "tag": "Catatan",
+        "status": "draft",
+        "author": "Amara Sari",
+        "cover": "",
+        "publishedAt": 1787491200000,
+        "views": 0,
+        "readMin": 4
+      },
+      {
+        "_id": "demo_posts_4",
+        "_creationTime": 1788960000000,
+        "slug": "poster",
+        "title": "Poster musim depan",
+        "excerpt": "Uji penjadwalan.",
+        "body": "Contoh terjadwal.",
+        "tag": "Cetak",
+        "status": "scheduled",
+        "author": "Amara Sari",
+        "cover": "",
+        "publishedAt": 2100000000000,
+        "views": 0,
+        "readMin": 5
+      }
+    ],
+    "portfolio": [
+      {
+        "_id": "demo_portfolio_1",
+        "_creationTime": 1789219200000,
+        "slug": "pendar-kopi",
+        "title": "Pendar Kopi",
+        "category": "Identitas",
+        "blurb": "Tanda pagi di sudut kota.",
+        "problem": "Ruang cetak di atas gelas sangat kecil.",
+        "approach": "Huruf bulat dan tanda matahari diuji langsung di tiga ukuran gelas.",
+        "result": "Sistem label, stempel dan papan toko yang berbagi satu tanda.",
+        "cover": "",
+        "publishedAt": 1789219200000
+      },
+      {
+        "_id": "demo_portfolio_2",
+        "_creationTime": 1789132800000,
+        "slug": "ruang-temu",
+        "title": "Ruang Temu",
+        "category": "Editorial",
+        "blurb": "Catatan sebuah ruang bersama.",
+        "problem": "Beragam suara perlu terbaca dalam satu buku.",
+        "approach": "Grid dua kolom memberi ruang jeda di antara cerita.",
+        "result": "Buku program dan poster dengan ritme yang konsisten.",
+        "cover": "",
+        "publishedAt": 1789132800000
+      },
+      {
+        "_id": "demo_portfolio_3",
+        "_creationTime": 1789046400000,
+        "slug": "kebun-sore",
+        "title": "Kebun Sore",
+        "category": "Kemasan",
+        "blurb": "Satu keluarga rasa untuk panen kecil.",
+        "problem": "Tiga rasa harus bisa dibedakan dari jauh.",
+        "approach": "Bentuk daun dan kombinasi warna memandu pemilihan produk.",
+        "result": "Tiga label kemasan dengan satu sistem visual.",
+        "cover": "",
+        "publishedAt": 1789046400000
+      }
+    ],
+    "services": [
+      {
+        "_id": "demo_services_1",
+        "_creationTime": 1789219200000,
+        "slug": "identitas",
+        "name": "Identitas visual",
+        "description": "Dari arah visual hingga panduan penggunaan.",
+        "priceLabel": "Mulai Rp6 juta",
+        "bullets": [
+          "Lokakarya",
+          "Sistem logo",
+          "Panduan merek"
+        ],
+        "period": "per proyek",
+        "featured": true
+      },
+      {
+        "_id": "demo_services_2",
+        "_creationTime": 1789132800000,
+        "slug": "kemasan",
+        "name": "Desain kemasan",
+        "description": "Rancangan label yang bisa diterapkan di rak.",
+        "priceLabel": "Mulai Rp3 juta",
+        "bullets": [
+          "Konsep",
+          "Label dan variasi",
+          "Berkas cetak"
+        ],
+        "period": "per proyek",
+        "featured": false
+      },
+      {
+        "_id": "demo_services_3",
+        "_creationTime": 1789046400000,
+        "slug": "editorial",
+        "name": "Desain editorial",
+        "description": "Ritme huruf dan gambar untuk publikasi.",
+        "priceLabel": "Sesuai lingkup",
+        "bullets": [
+          "Sistem grid",
+          "Tata letak",
+          "Pracetak"
+        ],
+        "period": "per proyek",
+        "featured": false
+      }
+    ],
+    "resources": [
+      {
+        "_id": "demo_resources_1",
+        "_creationTime": 1789219200000,
+        "title": "Panduan brief identitas",
+        "description": "Daftar pertanyaan untuk menyiapkan proyek identitas.",
+        "fileLabel": "PDF · 4 halaman",
+        "gated": true,
+        "downloads": 0
+      },
+      {
+        "_id": "demo_resources_2",
+        "_creationTime": 1789132800000,
+        "title": "Checklist sebelum cetak",
+        "description": "Ukuran, warna, margin dan berkas akhir.",
+        "fileLabel": "PDF · 2 halaman",
+        "gated": true,
+        "downloads": 0
+      }
+    ],
+    "leads": [
+      {
+        "_id": "demo_leads_1",
+        "_creationTime": 1789219200000,
+        "name": "Rani Contoh",
+        "email": "rani@example.invalid",
+        "topic": "Identitas",
+        "source": "fixture",
+        "ts": 1789219200000,
+        "status": "new"
+      }
+    ],
+    "comments": [
+      {
+        "_id": "demo_comments_1",
+        "_creationTime": 1789219200000,
+        "postId": "demo_posts_1",
+        "postTitle": "Mulai dari percakapan, bukan logo",
+        "author": "Adi Contoh",
+        "email": "adi@example.invalid",
+        "body": "Bagaimana memilih ukuran cetak?",
+        "status": "pending",
+        "ts": 1789219200000
+      }
+    ],
+    "subscribers": [
+      {
+        "_id": "demo_subscribers_1",
+        "_creationTime": 1789219200000,
+        "email": "demo@example.invalid",
+        "status": "pending",
+        "source": "fixture",
+        "ts": 1789219200000
+      }
+    ],
+    "chatSessions": [
+      {
+        "_id": "demo_chatSessions_1",
+        "_creationTime": 1789219200000,
+        "visitorId": "demo-visitor",
+        "startedAt": 1789219200000,
+        "flagged": false
+      }
+    ],
+    "chatMessages": [
+      {
+        "_id": "demo_chatMessages_1",
+        "_creationTime": 1789219200000,
+        "sessionId": "demo_chatSessions_1",
+        "role": "user",
+        "content": "Contoh percakapan internal",
+        "ts": 1789219200000
+      }
+    ],
+    "pages": [
+      {
+        "_id": "demo_pages_1",
+        "_creationTime": 1789219200000,
+        "entryId": "faq-1",
+        "slug": "pertanyaan",
+        "data": {
+          "title": "Pertanyaan umum",
+          "blocks": []
+        }
+      }
+    ],
+    "landingSections": [
+      {
+        "_id": "demo_landingSections_1",
+        "_creationTime": 1789219200000,
+        "sectionId": "opening",
+        "data": {
+          "kind": "hero",
+          "order": 0
+        }
+      }
+    ],
+    "siteSettings": [
+      {
+        "_id": "demo_siteSettings_1",
+        "_creationTime": 1789219200000,
+        "siteName": "Amara Sari",
+        "ownerName": "Amara Sari",
+        "ownerInitials": "AS",
+        "ownerRole": "Desainer identitas visual",
+        "tagline": "Identitas yang tumbuh bersama bisnis lokal.",
+        "brandColor": "#b43c24",
+        "themeDefault": "light",
+        "seoDescription": "Portofolio dan catatan Amara Sari, desainer identitas visual untuk bisnis lokal.",
+        "socials": "{}"
+      }
+    ]
+  }
+}

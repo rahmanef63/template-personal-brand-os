@@ -1,0 +1,2 @@
+Checking brand-pilot v0.1.0 (<project>/backend)
+    Finished `dev` profile [unoptimized] target(s) in 0.33s

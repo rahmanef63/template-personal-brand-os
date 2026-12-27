@@ -1,0 +1,28 @@
+$ node tests/qa-business.mjs && node tests/studios-browser.mjs && node tests/research-browser.mjs
+PASS wirausaha-os 8 responsive A/B states, content parity, image load, two axe roots
+PASS konsultan-os 8 responsive A/B states, content parity, image load, two axe roots
+PASS saas-marketing-os 8 responsive A/B states, content parity, image load, two axe roots
+PASS Wirausaha keyboard overstock rejection, preserved input and reservation
+PASS Matched public business units, three keyboard inquiry forms, private projection
+PASS Editor stock, both draft saves and owner-only publishing controls
+PASS Owner invoice, insight and post publication, price matrix reorder
+PASS No hydration, browser exceptions or external HTTP requests
+axe /os/agency-studio-os/a []
+axe /os/agency-studio-os/b []
+axe /os/kreator-studio-os/a []
+axe /os/kreator-studio-os/b []
+A/B same CMS content, both images, zero horizontal overflow at 16 states
+axe agency/contact []
+Preserved public routes, 404s for drafts, private archive filtering, local quote, guest touch inquiry passed.
+axe agency/owner []
+Agency owner keyboard save retained route, emitted real CMS detail, reordered process.
+axe kreator/owner []
+Creator draft, publish, withdraw, future schedule passed.
+Editor changed an existing draft without gaining publication controls.
+No browser errors, hydration warnings, external requests.
+PASS Two variants × two workspaces × four widths, exact no-overflow, four guest axe states
+PASS Keyboard search to detail, B-link retention, private 404s and public sitemap
+PASS Touch and keyboard demo edits, persistence, board checkbox and mobile axe
+PASS Editor draft, owner publication, note and citation through the normal UI
+PASS Owner document, block, database row and private thread persisted separately from two browser contexts
+PASS browser exceptions 0, external requests 0
